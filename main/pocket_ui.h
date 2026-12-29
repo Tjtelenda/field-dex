@@ -37,6 +37,7 @@ static bool pocketInflate(uint8_t *dst){
  }
  return crc==h.crc&&to==CART_SIZE&&cartCRC(0,dst,CART_SIZE)==ACTIVE_CRC;
 }
+#include "cart_sleep.h"
 #include "cart_menu.h"
 #include "trade_view.h"
 static void pocketMenu(int choice){
@@ -80,9 +81,12 @@ picker:
  if(!pocketRestore(ram)){msg="CHECK GAME SAVE";goto done;}
  bool resume=pocketSlot>=0&&readPoint(RAM_BASE+65536*pocketSlot,pocketSeq);
  cartLevel=0; // Discard legacy resume volume. ROM audio is opt-in each launch.
- int selected=cartPicker(resume);
+ bool automatic=resume&&matchTicket(wakingGame,ACTIVE_CRC,pocketSeq);
+ wakingGame=(SleepTicket){0};
+ int selected=automatic?1:cartPicker(resume);
  if(selected==2){tradeView(cart,ram,resume);goto picker;}
  if(selected<0){msg=NULL;goto done;}
+ if(!selected&&pocketSlot<0)pocketNewDefaults(cart,ram,isYellow);
  if(!pocketInit(cart,ram,fb)){msg="CORE ERROR";goto done;}
  if(selected&&!pocketThaw(quickPoint,quickSize)){msg="OLD RESUME / RESET";goto done;}
  bool amp=false,saved=false;
@@ -123,6 +127,7 @@ picker:
    int dest=cartOverlay(ram,saved);saved=false;
    if(dest==1){pocketClose();goto picker;}
    if(dest==2)break;
+   if(dest==3&&!suspendGame()){footer("SLEEP UNAVAILABLE");flush();WAIT(900);}
    pad=(PocketKeys){.dir=pad.dir};typ=(CartType){0};
    wasMenu=1;activity=now();due=esp_timer_get_time();
   }

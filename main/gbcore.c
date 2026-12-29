@@ -21,6 +21,13 @@ static uint8_t romRead(struct gb_s*g,uint_fast32_t a){return a<CART_SIZE?image[a
 static uint8_t ramRead(struct gb_s*g,uint_fast32_t a){return a<CART_SAVE?sram[a]:255;}
 static void ramWrite(struct gb_s*g,uint_fast32_t a,uint8_t v){if(a<CART_SAVE)sram[a]=v;}
 static void fault(struct gb_s*g,enum gb_error_e e,uint16_t a){longjmp(failed,1);}
+// Apply the options initializer only in the private, verified RAM image.
+// Existing SRAM, original files, installed cartridge and menu choices stay intact.
+void pocketNewDefaults(uint8_t *imageCopy,const uint8_t *ram,bool yellow){
+ for(unsigned i=0;i<CART_SAVE;i++)if(ram[i]!=255)return;
+ unsigned offset=yellow?0x5cb7:0x5c05;
+ if(imageCopy[offset]==3)imageCopy[offset]=1;
+}
 static bool drawing;
 static uint8_t shades[160];
 static void scan(struct gb_s*g,const uint8_t *p,uint_fast8_t row){

@@ -52,7 +52,7 @@ static void flush(void){
 #include "panorama.h"
 #include "idle_visit.h"
 static void panel(void){
- rtc_gpio_deinit(1);
+ rtc_gpio_hold_dis(GPIO_NUM_10);rtc_gpio_deinit(1);
  rtc_gpio_init(10);rtc_gpio_set_direction(10,RTC_GPIO_MODE_OUTPUT_ONLY);rtc_gpio_set_level(10,1);
  gpio_config_t cfg={.pin_bit_mask=(1ULL<<42)|(1ULL<<1),.mode=GPIO_MODE_INPUT,.pull_up_en=1};
  ESP_ERROR_CHECK(gpio_config(&cfg));
@@ -367,6 +367,7 @@ static const uint8_t *teamData;
 #include "team.h"
 #include "pocket_ui.h"
 void app_main(void){
+ takeTicket();
  resetAction=resetDialog;showHomePartner=showCompanion;
  gpio_deep_sleep_hold_dis();gpio_hold_dis(GPIO_NUM_3);gpio_hold_dis(GPIO_NUM_9);
  panel();srand(esp_random());
@@ -388,15 +389,19 @@ void app_main(void){
  printf("FIELD TEAM %d\n",!!teamData);
  refreshJourney=refreshSavedGuide;readParty=importCart;drawTeam=teamDraw;keyTeam=teamKey;openTeam=teamOpen;invokeTeam=teamVoice;
  bool audio=init_audio();printf("FIELD CODEC %d\n",audio);
- ident(false,audio);
+ if(!wakingGame.magic)ident(false,audio);
  bool voice=init_model();printf("FIELD VOICE %d\n",voice);
- if(voice)soundcheck();
- installedEdition=cartEdition();if(usb_serial_jtag_is_connected())pocketCheck();
+ if(voice&&!wakingGame.magic)soundcheck();
+ installedEdition=cartEdition();if(!wakingGame.magic&&usb_serial_jtag_is_connected())pocketCheck();
  openIndex();setupStory();loggedCount=indexed(1);masterCount=indexed(3);
  if(!audio||!voice)notify="BROWSE ONLY";else notify=NULL;
  uint32_t bootReady=now();bool dockReported=false;
  uint32_t active=now(),downAt=0,lastUp=0,painted=0;int taps=0;
  bool was=false,consumed=false,dirty=true,leftArmed=false;
+ if(wakingGame.magic){
+  launchCart=!storageFault&&onboardingDone&&installedEdition;
+  if(!launchCart)wakingGame=(SleepTicket){0};
+ }
  puts("FIELD READY");
  while(1){
   uint32_t t=now();bool b=button();

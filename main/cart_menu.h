@@ -100,24 +100,24 @@ static void journeyOverlay(uint8_t*ram){
 }
 static int cartOverlay(uint8_t *ram,bool saved){
  int row=0;
- const char *choices[]={"Continue","What's Next","Team Dex","ROM sound","Victory Road","Save and Quit"};
+ const char *choices[]={"Continue","What's Next","Team Dex","ROM sound","Sleep","Victory Road","Save and Quit"};
  const char *levels[]={"OFF","1","2","3","4","5"};
  cartRelease();
  for(;;){
   header(saved?"GAME SAVED":"VICTORY ROAD");
-  for(int i=0;i<6;i++){
-   int y=22+i*13;rect(4,y-2,120,12,i==row?SUN:DIM);
+  for(int i=0;i<7;i++){
+   int y=19+i*12;rect(4,y-2,120,12,i==row?SUN:DIM);
    text(9,y,choices[i],1,i==row?BG:IVORY);
    if(i==3)text(98,y,levels[cartLevel],1,i==row?BG:TEAL);
   }
   text(-1,102,quiet?"DEX SOUND OFF":CART_NAME,1,TEAL);keysBar("Next",row==3?"Change":"Pick");flush();
   int k=cartEvent();
   if(k==3||(k==2&&!row))return 0;
-  if(k==1){row=(row+1)%6;continue;}
+  if(k==1){row=(row+1)%7;continue;}
   if(k==2&&row==1){journeyOverlay(ram);return 0;}
   if(k==2&&row==2){cartTeam();return 0;}
   if(k==2&&row==3){cartLevel=(cartLevel+1)%6;continue;}
-  if(cartFreeze(ram))return row==4&&k==2?1:2;
+  if(cartFreeze(ram))return k==2&&row==4?3:k==2&&row==5?1:2;
   footer("WRITE ERROR / RETRY");flush();WAIT(1100);cartActive=now();
  }
 }

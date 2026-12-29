@@ -47,6 +47,7 @@ static inline int pocketPoll(PocketKeys *s,int input,uint32_t ms){
  return 0;
 }
 bool pocketInit(const uint8_t *cart,uint8_t *ram,uint16_t *out);
+void pocketNewDefaults(uint8_t *,const uint8_t *,bool);
 void pocketAudio(bool enable);
 bool pocketFrame(int buttons,bool draw);
 void pocketClose(void);
