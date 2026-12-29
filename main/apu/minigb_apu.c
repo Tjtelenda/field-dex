@@ -120,6 +120,18 @@ static void update_sweep(struct chan *c)
 	}
 }
 
+/* Time-weight the portions on either side of each edge. Convert the
+ * phase to Q8 coarser units before multiplying to fit the S3's 32-bit ALU.
+ * A transition with no remaining area contributes nothing to this sample. */
+static inline int area(uint32_t pos, uint32_t prev, int amplitude)
+{
+ return (int)((pos >> 8) - (prev >> 8)) * amplitude;
+}
+static inline int average(int sum, uint32_t prev, uint32_t end, int value)
+{
+ if (!prev || end<256) return value;
+ return (sum + area(end,prev,value))/(int)(end>>8);
+}
 static void update_square(struct minigb_apu_ctx *ctx, audio_sample_t *samples,
 		const bool ch2)
 {
@@ -148,14 +160,14 @@ static void update_square(struct minigb_apu_ctx *ctx, audio_sample_t *samples,
 
 		while (update_freq(c, &pos)) {
 			c->square.duty_counter = (c->square.duty_counter + 1) & 7;
-			sample += ((pos - prev_pos) / c->freq_inc) * c->val;
+			sample += area(pos, prev_pos, c->val);
 			c->val = (c->square.duty & (1 << c->square.duty_counter)) ?
 				VOL_INIT_MAX / MAX_CHAN_VOLUME :
 				VOL_INIT_MIN / MAX_CHAN_VOLUME;
 			prev_pos = pos;
 		}
 
-		sample += c->val;
+		sample = average(sample, prev_pos, c->freq_inc, c->val);
 		sample *= c->volume;
 		sample /= 4;
 
@@ -175,7 +187,7 @@ static uint8_t wave_sample(struct minigb_apu_ctx *ctx,
 	} else {
 		sample >>= 4;
 	}
-	return volume ? (sample >> (volume - 1)) : 0;
+	return sample;
 }
 
 static void update_wave(struct minigb_apu_ctx *ctx, audio_sample_t *samples)
@@ -195,28 +207,20 @@ static void update_wave(struct minigb_apu_ctx *ctx, audio_sample_t *samples)
 
 		uint32_t pos = 0;
 		uint32_t prev_pos = 0;
-		audio_sample_t sample = 0;
+		int32_t sample = 0;
 
 		c->wave.sample = wave_sample(ctx, c->val, c->volume);
 
 		while (update_freq(c, &pos)) {
 			c->val = (c->val + 1) & 31;
-			sample += ((pos - prev_pos) / c->freq_inc) *
-				((audio_sample_t)c->wave.sample - 8) *
-					(AUDIO_SAMPLE_MAX/64);
-			c->wave.sample = wave_sample(ctx, c->val, c->volume);
+			sample += area(pos, prev_pos, ((int)c->wave.sample - 8)*128);
+            c->wave.sample = wave_sample(ctx, c->val, c->volume);
 			prev_pos  = pos;
 		}
 
-		sample += ((audio_sample_t)c->wave.sample - 8) *
-				(audio_sample_t)(AUDIO_SAMPLE_MAX/64);
-		{
-			/* First element is unused. */
-			audio_sample_t div[] = { AUDIO_SAMPLE_MAX, 1, 2, 4 };
-			sample = sample / (div[c->volume]);
-		}
-
-		sample /= 4;
+		sample = average(sample,prev_pos,c->freq_inc,((int)c->wave.sample-8)*128)*4;
+        sample /= 1 << (c->volume-1);
+        sample /= 4;
 		samples[i + 0] += sample * c->on_left * ctx->vol_l;
 		samples[i + 1] += sample * c->on_right * ctx->vol_r;
 	}
@@ -271,11 +275,11 @@ static void update_noise(struct minigb_apu_ctx *ctx, audio_sample_t *samples)
 					VOL_INIT_MIN / MAX_CHAN_VOLUME;
 			}
 
-			sample += ((pos - prev_pos) / c->freq_inc) * c->val;
+			sample += area(pos, prev_pos, c->val);
 			prev_pos = pos;
 		}
 
-		sample += c->val;
+		sample = average(sample, prev_pos, c->freq_inc, c->val);
 		sample *= c->volume;
 		sample /= 4;
 

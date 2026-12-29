@@ -100,7 +100,7 @@ static void journeyOverlay(uint8_t*ram){
 }
 static int cartOverlay(uint8_t *ram,bool saved){
  int row=0;
- const char *choices[]={"Continue","What's Next","Team Dex","Volume","Victory Road","Save and Quit"};
+ const char *choices[]={"Continue","What's Next","Team Dex","ROM sound","Victory Road","Save and Quit"};
  const char *levels[]={"OFF","1","2","3","4","5"};
  cartRelease();
  for(;;){

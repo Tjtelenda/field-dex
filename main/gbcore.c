@@ -7,7 +7,9 @@ static struct minigb_apu_ctx soundChip;
 static uint8_t audio_read(uint16_t addr){return minigb_apu_audio_read(&soundChip,addr);}
 static void audio_write(uint16_t addr,uint8_t v){minigb_apu_audio_write(&soundChip,addr,v);}
 #include "peanut_gb.h"
-static int16_t pcm[536];
+static int16_t pcm[AUDIO_SAMPLES_TOTAL];
+static bool synth=true;
+void pocketAudio(bool enable){synth=enable;}
 const int16_t *pocketPCM(void){return pcm;}
 int pocketBytes(void){return AUDIO_SAMPLES_TOTAL*sizeof(int16_t);}
 static const uint8_t *image;
@@ -41,7 +43,7 @@ static void scan(struct gb_s*g,const uint8_t *p,uint_fast8_t row){
 void pocketClose(void){free(core);core=NULL;image=NULL;sram=NULL;display=NULL;}
 bool pocketInit(const uint8_t *cart,uint8_t *ram,uint16_t *out){
  if(!cart||!ram||!out||(cart[0x147]!=19&&cart[0x147]!=27)||cart[0x148]!=5||cart[0x149]!=3)return false;
- pocketClose();image=cart;sram=ram;display=out;
+ pocketClose();synth=true;image=cart;sram=ram;display=out;
  core=calloc(1,sizeof *core);
  if(!core||setjmp(failed))return false;
  memset(&soundChip,0,sizeof soundChip);minigb_apu_audio_init(&soundChip);
@@ -52,9 +54,10 @@ bool pocketInit(const uint8_t *cart,uint8_t *ram,uint16_t *out){
 bool pocketFrame(int buttons,bool draw){
  if(!core||setjmp(failed))return false;
  core->direct.joypad=~buttons;
+ core->display.lcd_draw_line=draw?scan:NULL;
  drawing=draw;core->gb_frame=false;
  for(unsigned n=0;n<35000&&!core->gb_frame;n++)__gb_step_cpu(core);
- minigb_apu_audio_callback(&soundChip,pcm);
+ if(synth)minigb_apu_audio_callback(&soundChip,pcm);
  return core->gb_frame;
 }
 #ifdef SNAP

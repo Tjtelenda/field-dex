@@ -49,6 +49,24 @@ static void pocketMenu(int choice){
  }
  text(-1,102,"HOLD BOTH / DEX MENU",1,TEAL);keysBar("Next","Pick");flush();
 }
+// Submit only the pixel payload asynchronously. The following non-rendered
+// frame can run while DMA reads fb. Always fence before any UI redraw.
+static spi_transaction_t gamePixels;
+static bool pixelsPending;
+static void gameFence(void){
+ if(!pixelsPending)return;
+ spi_transaction_t *done=NULL;
+ ESP_ERROR_CHECK(spi_device_get_trans_result(lcd,&done,portMAX_DELAY));
+ pixelsPending=false;
+}
+static void gamePresent(void){
+ uint8_t xy[]={0,0,0,127};
+ cmd(0x2a);send_bytes(true,xy,4);cmd(0x2b);send_bytes(true,xy,4);cmd(0x2c);
+ gpio_set_level(7,1);
+ gamePixels=(spi_transaction_t){.length=32768*8,.tx_buffer=fb};
+ pixelsPending=spi_device_queue_trans(lcd,&gamePixels,0)==ESP_OK;
+ if(!pixelsPending)send_bytes(true,fb,32768);
+}
 static const char *playPocket(void){
  uint8_t *cart=heap_caps_malloc(CART_SIZE,MALLOC_CAP_SPIRAM|MALLOC_CAP_8BIT);
  uint8_t *ram=heap_caps_malloc(CART_SAVE,MALLOC_CAP_SPIRAM|MALLOC_CAP_8BIT);
@@ -59,9 +77,9 @@ static const char *playPocket(void){
  if(!pocketInflate(cart)){msg="CHECK CARTRIDGE";goto done;}
  cartRelease();
 picker:
- cartLevel=soundMode()?0:2;
  if(!pocketRestore(ram)){msg="CHECK GAME SAVE";goto done;}
  bool resume=pocketSlot>=0&&readPoint(RAM_BASE+65536*pocketSlot,pocketSeq);
+ cartLevel=0; // Discard legacy resume volume. ROM audio is opt-in each launch.
  int selected=cartPicker(resume);
  if(selected==2){tradeView(cart,ram,resume);goto picker;}
  if(selected<0){msg=NULL;goto done;}
@@ -72,9 +90,11 @@ picker:
  PocketKeys pad={0};CartType typ={0};
  const char *heading[]={"UP","RIGHT","DOWN","LEFT"};
  int64_t due=esp_timer_get_time();
+ int lastDraw=-2;unsigned shown=0;
  int frames=0;uint32_t activity=now(),changed=0,gameHash=cartCRC(0,ram+8192,8192);
  while(!pad.quit){
   uint32_t ms=now();int keys=left_key()+button()*2;
+  if(keys==3)gameFence();
   if(keys)activity=ms;
   bool usb=dockUpdate(ms,usb_serial_jtag_is_connected());
   if(ms-activity>=(usb?300000:idleLimit(false,batteryPercent()))){
@@ -98,6 +118,7 @@ picker:
   int grid=pocketGrid();
   int mask=pad.quit?0:(grid>=0||typ.visible)?typePoll(&typ,&pad,keys,ms,grid):pocketPoll(&pad,keys,ms);
   if(pad.quit||saved){
+   gameFence();
    gpio_set_level(9,0);amp=false;
    int dest=cartOverlay(ram,saved);saved=false;
    if(dest==1){pocketClose();goto picker;}
@@ -106,11 +127,14 @@ picker:
    wasMenu=1;activity=now();due=esp_timer_get_time();
   }
   if(pad.menu){
+   gameFence();
    if(amp){gpio_set_level(9,0);amp=false;}
    if(!wasMenu||prev!=pad.choice)pocketMenu(pad.choice);
    WAIT(12);due=esp_timer_get_time();continue;
   }
-  bool draw=wasMenu||!(frames&1);
+  bool draw=wasMenu||frames-lastDraw>=2;
+  if(draw){gameFence();lastDraw=frames;shown++;}
+  pocketAudio(codec&&cartLevel&&!quiet);
   if(!pocketFrame(mask,draw)){msg="GAME STOPPED";break;}
   if(codec&&cartLevel&&!quiet){
    if(!amp){esp_codec_dev_set_out_vol(codec,volume*cartLevel/5);gpio_set_level(9,1);amp=true;}
@@ -123,7 +147,7 @@ picker:
    }else{
    rect(0,115,128,13,BG);text(3,118,"L",1,TEAL);text(15,118,heading[pad.dir],1,IVORY);
    text(53,118,"HOLD R GO",1,TEAL);text(111,118,"A",1,IVORY);text(120,118,"R",1,SUN);}
-   flush();
+   gamePresent();
   }
   if(++frames%60==0){
    uint32_t c=cartCRC(0,ram+8192,8192);
@@ -138,11 +162,18 @@ picker:
    }
    batteryPoll(ms);
   }
+  // The blocking I2S writer is the audio clock. Avoid sleeping again.
+  if(amp&&cartLevel&&!quiet){
+   due=esp_timer_get_time();
+   if(!(frames%8))WAIT(1);
+   continue;
+  }
   due+=16743;int64_t left=due-esp_timer_get_time();
   if(left>1000)WAIT((uint32_t)(left/1000));else{if(left<-50000)due=esp_timer_get_time();WAIT(1);}
  }
- printf("FIELD POCKET FRAMES %d\n",frames);
+ printf("FIELD POCKET FRAMES %d SHOWN %u\n",frames,shown);
 done:
+ gameFence();
  gpio_set_level(9,0);
  if(codec)esp_codec_dev_set_out_vol(codec,volume);
  free(quickPoint);quickPoint=NULL;
