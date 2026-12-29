@@ -20,8 +20,8 @@ html=P('page.html').read_text()+'<script type=module>'+bundle+'\n'+expose+'</scr
 assert html.count('</script>')==2
 P('Install.html').write_text(html)
 with zipfile.ZipFile(dst/'AIPI-Field-Dex-Installer.zip','w',compression=8) as z:
- for f in ['Install.html','START-HERE.txt','LICENSES.txt']:z.write(f)
- for f in ['Victory-Road.md','Trainer-Saves.md','Team-Builder.md','team/LICENSE-PokeAPI.md','Habitat-Guide.md','Walking-Expeditions.md','AIPI-Buttons.md','Voice-Lab.md','Egg-Credits.md']:z.write('../'+f,f)
+ for f in ['Install.html','cartridge.py','START-HERE.txt','LICENSES.txt']:z.write(f)
+ for f in ['Cartridge-Delivery.md','Victory-Road.md','Trainer-Saves.md','Team-Builder.md','team/LICENSE-PokeAPI.md','Habitat-Guide.md','Walking-Expeditions.md','AIPI-Buttons.md','Voice-Lab.md','Egg-Credits.md']:z.write('../'+f,f)
  for f in ['Oak-Lesson.png','Victory-Road-Menu.png','Partner-Station.png','Dex-Pins.png','Dex-social.png','Walking-Expeditions.png']:
   z.write((src/'docs' if src==P('..') else dst)/f,'docs/'+f)
  for f in ['SpriteCollab-Credits.txt','SpriteCollab-License.md','Dex-Fronts.csv','Runner-Credits.csv']:

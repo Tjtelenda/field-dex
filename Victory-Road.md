@@ -45,6 +45,8 @@ Use a supported in-game save. For a Safari Zone resident, first join the game th
 
 This is one-way. There is no Pokémon import button. The file includes original trainer data and is a copyable file. Restoring an older backup can undo the removal. Team planner entries are reference data. This does not write to a retail cartridge, transmit to a console, certify legality or guarantee acceptance by other software.
 
+The separate [desktop cartridge companion](Cartridge-Delivery.md) can prepare and write a save with an additional party member through FlashGBX. Tested with a simulated reader only.
+
 ## Build and tests
 
 The emulator uses [Peanut-GB by Mahyar Koshkouei](https://github.com/deltabeard/Peanut-GB/tree/d0bcca771c83a2638c93a9ae61f3d51f226dc905) with local sprite fixes and [MiniGB APU](main/apu/LICENSE) by Alex Baines and Mahyar Koshkouei. See [core notices](main/peanut_gb.h) including the SameBoy attribution.

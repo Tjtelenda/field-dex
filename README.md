@@ -12,9 +12,11 @@ Use the installer bundled with this build or run `cd wizard && python3 build.py`
 
 ![Team planner screens rendered by the host](docs/Dex-Team.png)
 
-**[Download the installer](https://github.com/Tjtelenda/field-dex/releases/tag/v0.1.0-preview.4)** · [About the project](ABOUT.md) · [Button guide](AIPI-Buttons.md) · [Manual](MANUAL.md) · [Voice Lab](Voice-Lab.md)
+**[Download the installer](https://github.com/Tjtelenda/field-dex/releases/tag/v0.1.0-preview.5)** · [About the project](ABOUT.md) · [Button guide](AIPI-Buttons.md) · [Manual](MANUAL.md) · [Voice Lab](Voice-Lab.md)
 
 ![Simulated Dex search and offline voice enrollment](docs/Dex-tour.png)
+
+[Cartridge delivery](Cartridge-Delivery.md) is a separate experimental desktop command. Reader tests are simulated.
 
 ## Install on AIPI Lite
 
