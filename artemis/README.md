@@ -2,11 +2,11 @@
 
 Standalone companion build for the **4 MB ESP32-S3 CircuitMess Artemis** with LSM6DS3TR-C. It includes a dedicated Field Walk launcher and the activity view. It omits household services, home network settings, assistant permissions and private relay functionality. Installing on a customized watch replaces its current app and artwork. The AIPI works without a watch.
 
-**Build status:** compiled against the local Artemis source tree. The standalone build has not been installed on a watch. The previous personal edition booted on Artemis. Protocol tests used simulated devices.
+**Build status:** compiled against the local Artemis source tree. The standalone build has not been installed on a watch. The previous personal edition booted on Artemis. An outbound transfer was reported with an earlier personal build. Revised XP, return and swap were tested with simulated radios.
 
 ## Use it
 
-Open Field Walk, press Select on Activity, then Select to begin a sync. On AIPI open Walk Sync. Compare the six digits before confirming on both. Use the rocker to choose a companion or egg and Select to submit. Review and confirm the change on AIPI. Wait for both acknowledgements. See [Field Walk](../Field-Walk-Guide.md) for step modes, return and recovery.
+Open Field Walk, press Select on the Field Walk counter, then Select to begin a sync. On AIPI open Walk Sync. Compare the six digits before confirming on both. Use the rocker to choose a companion or egg and Select to submit. Review and confirm the change on AIPI. Wait for both acknowledgements. See [Field Walk](../Field-Walk-Guide.md) for step modes, return and recovery.
 
 ## Images for experienced owners
 

@@ -2,7 +2,13 @@
 #include <stdint.h>
 #include <stdbool.h>
 #include <string.h>
-typedef struct {uint64_t id; uint16_t species; uint8_t egg,shiny; char name[14];} WlEntry;
+typedef struct {uint64_t id; uint16_t species; uint8_t egg,shiny; char name[14]; uint8_t tag,level,unit,progress,carry,cap;} WlEntry;
+// These bytes occupied unnamed tail padding on both original builds.
+typedef struct {uint64_t id; uint16_t species; uint8_t egg,shiny; char name[14];} WlOldEntry;
+typedef char wlSameLayout[(sizeof(WlOldEntry)==sizeof(WlEntry))?1:-1];
+static inline bool wlHasXP(const WlEntry *e){
+ return !e->egg&&e->tag==0xd7&&e->level&&e->level<=e->cap&&e->cap<=100&&e->unit&&e->progress<e->unit&&e->carry<100;
+}
 typedef struct {uint64_t id; uint32_t trip,credited;} WlBinding;
 typedef struct {uint64_t id,to; uint32_t trip,total;} WlOffer;
 enum {WL_BAD, WL_REPEAT, WL_UPDATE};

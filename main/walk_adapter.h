@@ -13,6 +13,13 @@ static unsigned wlRoster(WlEntry out[25]){
   Individual *p=i<0?&colony.egg:atHome(i/3,i%3);
   if(!p->serial||(i<0&&!eggCanWalk()&&!wlAway(p)))continue;
   out[n]=(WlEntry){.id=lifeID(p),.species=i<0?0:p->species,.egg=i<0,.shiny=i>=0&&(p->flags&1)};
+  if(i>=0&&lifeUnit(p)<=255){
+   WlEntry *e=out+n;
+   e->tag=0xd7;e->level=lifeLevel(p);e->unit=lifeUnit(p);
+   e->progress=p->xp%e->unit;e->carry=p->steps%100;
+   e->cap=raised(p)?e->level:fullyEvolved(p)?RAISE_LEVEL:100;
+   if(e->level>e->cap)e->cap=e->level;
+  }
   const char *label=i<0?"Egg":nickname(colony.home[i/3][i%3]);
   snprintf(out[n].name,sizeof out[n].name,"%.13s",*label?label:species_name(p->species));n++;
  }

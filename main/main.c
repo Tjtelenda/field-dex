@@ -488,6 +488,7 @@ void app_main(void){
    page=powerFrom;dirty=true;active=now();taps=0;was=false;continue;
   }
   if(page==8&&t-active>10000){page=powerFrom;dirty=true;active=now();}
+  trialClock=t;
   if(b&&!was){downAt=t;active=t;consumed=false;}
   if(b&&!consumed&&(page!=VOICE_LAB||(trainingActive&&trainingActive()))&&page!=APP_MENU&&page!=INFO_TOUR&&page!=DEX_MATCH&&page!=QUICK&&page!=STORY&&page!=NAME_ENTRY&&page!=SETTINGS&&t-downAt>=310){
    consumed=true;taps=0;notify=NULL;
@@ -500,7 +501,7 @@ void app_main(void){
    active=t;
   }
   was=b;
-  if(!b&&taps&&(t-lastUp>=275||taps>=3)){
+  if(!b&&taps&&(trialTimed()||t-lastUp>=275||taps>=3)){
    notify=NULL;if(dexPress(false,taps))play();taps=0;dirty=true;
   }
   if(page==15&&!standby){dirty=false;continue;}
@@ -510,6 +511,7 @@ void app_main(void){
   }
   t=now();
   if(notify&&t-active>2100){notify=NULL;render(0,NULL);flush();}
+  if(trialTimed()&&t-painted>=40){painted=t;render(0,NULL);flush();}
   if((page==INFO_TOUR||page==VOICE_LAB||page==0||page==HOME||(page==CARD&&(cardPage==0||cardPage==17||cardPage==18||cardPage==19)))&&t-active<1250&&t-painted>100){painted=t;render((t-active)/110,notify);flush();}
   if(page==STORY&&t-active<14000&&t-painted>=85){painted=t;render((t-active)/85,notify);flush();}
   if(!b&&standby){

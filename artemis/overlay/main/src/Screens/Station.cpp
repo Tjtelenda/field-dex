@@ -15,7 +15,7 @@
 using namespace Console;
 namespace{
 enum Pages {Tape,Focus,Chrono,Alarms,Horizon,Motion,Maze,Space,Light,Power,Profiles,Gestures,Link,Pointer,Slides,PageCount};
-const char* names[]={"TAPE PLAYER","FOCUS","STOPWATCH","ALARMS","HORIZON","ACTIVITY","TILT MAZE","ASTEROIDS","FLOOD LIGHT","BATTERY","ALERT MIX","GESTURES","PHONE LINK","AIR MOUSE","SLIDES"};
+const char* names[]={"TAPE PLAYER","FOCUS","STOPWATCH","ALARMS","HORIZON","FIELD WALK","TILT MAZE","ASTEROIDS","FLOOD LIGHT","BATTERY","ALERT MIX","GESTURES","PHONE LINK","AIR MOUSE","SLIDES"};
 const char* modes[]={"SILENT","NORMAL","PRIORITY","NIGHT"};
 uint32_t started=0,total=0,laps[3]{};
 int lapCount=0;

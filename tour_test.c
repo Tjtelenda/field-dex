@@ -27,7 +27,7 @@ static void paint(void){
 static void buttonEvent(int k){assert(!dexPress(k==1,k==3?2:1));}
 static void topic(void){
  paint();buttonEvent(2);assert(!info.leaf);
- while(info.leaf>=0){paint();buttonEvent(2);}
+ while(info.leaf>=0){paint();buttonEvent(2);if(trial.state){assert(trial.state==TRY_OFFER);paint();buttonEvent(1);}}
 }
 int main(int argc,char **argv){
  FILE *f=fopen("field.bin","rb");assert(f&&fread(data,1,sizeof data,f)==sizeof data);fclose(f);

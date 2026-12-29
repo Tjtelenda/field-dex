@@ -5,9 +5,25 @@
 #include "main/logic.h"
 static uint8_t data[ARCHIVE_SIZE];
 static uint16_t display[128*128];
+static void checkSuggestions(void){
+ const int ids[]={144,145,146,150,151,243,244,245,249,250,251,377,378,379,380,381,382,383,384,385,386,480,481,482,483,484,485,486,487,488,489,490,491,492,493,494,638,639,640,641,642,643,644,645,646,647,648,649,716,717,718,719,720,721,772,773,785,786,787,788,789,790,791,792,800,801,802,807,808,809,888,889,890,891,892,893,894,895,896,897,898,905,1001,1002,1003,1004,1007,1008,1014,1015,1016,1017,1024,1025};
+ bool blocked[1026]={0};int total=0;
+ for(size_t i=0;i<sizeof(ids)/sizeof(*ids);i++)blocked[ids[i]]=true;
+ for(int i=1;i<=1025;i++)assert(excludedAttacker(i)==blocked[i]);
+ for(playing=0;playing<=53;playing++){
+  for(int k=0;k<1025+324;k++){
+   uint8_t m[18];int t=0;
+   if(k<1025?!eraChart(playing,k+1,m):!eraMatch(playing,(k-1025)/18,(k-1025)%18,m))continue;
+   int a=0,b=0,id=suggest(m,eraGeneration(playing),&t);
+   if(id){assert(!blocked[id]&&eraSpecies(playing,id,&a,&b)&&(a==t||b==t)&&m[t]>=4);total++;}
+   else for(int j=1;j<=1025;j++)if(!blocked[j]&&eraSpecies(playing,j,&a,&b))assert(m[a]<4&&(b>=18||m[b]<4));
+  }
+ }
+ playing=0;printf("%d valid regular recommendations across species and type pairs, no special attackers\n",total);
+}
 int main(){
  FILE *f=fopen("field.bin","rb");assert(f&&fread(data,1,sizeof data,f)==sizeof data);fclose(f);
- fb=display;rom=data;assert(!strcmp(species_name(669),"Flabebe"));
+ fb=display;rom=data;checkSuggestions();assert(!strcmp(species_name(669),"Flabebe"));
  int16_t audio[8960];int seen[1026]={0},banks[11]={0};
  for(int i=0;i<sizeof vocabulary/sizeof vocabulary[0];i++){
   int id=vocabulary[i].id,b=vocabulary[i].bank;

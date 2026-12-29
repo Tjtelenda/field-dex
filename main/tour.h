@@ -89,16 +89,20 @@ static const InfoTopic *infoTopic(void){
 static bool infoMore(void){
  return info.leaf>=0&&info.leaf<5&&infoTopic()->cards[info.leaf+1];
 }
+#include "tour_practice.h"
 static void infoBegin(void){
+ trial.state=TRY_NONE;
  info.app=homeCursor==HOME_INFO?0:homeCursor;info.mode=GARDEN;info.park=false;info.leaf=-1;page=INFO_TOUR;
 }
 static void infoPress(int key){
+ if(trial.state){trialKey(key);return;}
  if(key==3){
   if(info.leaf>=0)info.leaf=-1;
   else if(info.park)info.park=false;
   else page=HOME;
  }else if(info.leaf>=0){
   if(key==1)info.leaf--;
+  else if(trialHere())trial.state=TRY_OFFER;
   else if(infoMore())info.leaf++;
   else{
    if(!info.park&&info.app==1){info.park=true;info.mode=GARDEN;}
@@ -116,6 +120,7 @@ static void infoCrop(int at,int skip){
  memmove(fb+128*at,fb+128*(at+skip),128*(62-at)*sizeof(*fb));
 }
 static void infoPaint(int tick){
+ if(trial.state){trialPaint();return;}
  int app=info.app,leaf=info.leaf;
  if(info.park&&leaf>=0&&info.mode==QUEST&&leaf){
   int sel=tr.sel,stage=tr.stage;
@@ -163,6 +168,6 @@ static void infoPaint(int tick){
   char line[21];int n=strcspn(s,"\n");if(n>20)n=20;
   memcpy(line,s,n);line[n]=0;text(5,77+9*row,line,1,0x1906);s+=n;if(*s=='\n')s++;
  }
- keysBar(leaf?"Prev":"List",infoMore()?"Next":!info.park&&app==1?"Games":"List");
+ keysBar(leaf?"Prev":"List",trialHere()?"Try it":infoMore()?"Next":!info.park&&app==1?"Games":"List");
 }
 static void setupInfoTour(void){infoStart=infoBegin;infoDraw=infoPaint;infoKey=infoPress;}

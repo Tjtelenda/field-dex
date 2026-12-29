@@ -13,6 +13,12 @@ int main(void){
  lifeFault=1;assert(!wlCommit((WlBinding){id,1,6030},id,6030)&&tripXP()==12&&!p->xp&&!p->steps);lifeFault=0;storageFault=false;
  assert(wlCommit((WlBinding){id,1,6030},id,6030)&&p->xp==72&&!wlTraining()&&!tripMinutes());
  assert(journalRead()&&p->xp==72);
+ WlEntry items[25];int n=wlRoster(items),seen=0;
+ for(int i=0;i<n;i++)if(items[i].id==id){
+  assert(wlHasXP(&items[i])&&items[i].level==lifeLevel(p)&&items[i].unit==lifeUnit(p)&&items[i].progress==72%lifeUnit(p)&&items[i].carry==30);
+  seen++;
+ }
+ assert(seen==1);
  assert(wlCommit((WlBinding){id,1,6030},id,0));idleGrowth(80*60);
  lifeFault=1;assert(!wlRecall()&&wlTraining()&&tripXP()==2&&p->xp==72);lifeFault=0;storageFault=false;
  assert(wlRecall()&&p->xp==74&&journalRead()&&!tripXP());

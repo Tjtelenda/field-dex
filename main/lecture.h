@@ -36,7 +36,7 @@ static void introOakPage(int pos,int tick){
  else if(pos==1)introBox("HATCH EGGS AND","RAISE A TEAM!","L BACK    R NEXT");
  else if(pos==2)introBox("MEET YOUR PARTNER.","THEN I CAN HELP!","L BACK    R BEGIN");
  else if(pos==3)introBox("TAP R TWICE FOR","APP MENUS.","R NEXT");
- else introBox("TAKE MY INFO TOUR?","REPLAY FROM HOME.","L SKIP     R TOUR");
+ else introBox("TAKE MY INFO TOUR?","TRY THE CONTROLS.","L SKIP     R TOUR");
 }
 static void introTrainers(int pos,int tick){
  introStage();

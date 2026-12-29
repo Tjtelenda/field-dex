@@ -2,7 +2,7 @@
 
 A pocket Pokémon reference, game collection and virtual habitat for the original AIPI Lite. Search by voice or with two buttons, look up a type matchup, and pick up an old save with a guide that remembers where you stopped. The Dex runs offline.
 
-**[Get the installer](https://github.com/Tjtelenda/field-dex/releases/tag/v0.1.0-preview.2)** · [About the project](ABOUT.md) · [Button guide](AIPI-Buttons.md) · [Manual](MANUAL.md) · [Voice Lab](Voice-Lab.md)
+**[Get the installer](https://github.com/Tjtelenda/field-dex/releases/tag/v0.1.0-preview.3)** · [About the project](ABOUT.md) · [Button guide](AIPI-Buttons.md) · [Manual](MANUAL.md) · [Voice Lab](Voice-Lab.md)
 
 ![Simulated Dex search and offline voice enrollment](docs/Dex-tour.png)
 
@@ -19,7 +19,19 @@ Double R on Home opens Sound, Volume, Info Tour, Sleep and Power Down. L advance
 
 ![Simulated Home Menu and shutdown frames](docs/AIPI-Quick.png)
 
+## Interactive tour and Field Walk
+
+Choose Info Tour on Home. At a practice prompt, L skips and R starts. Try typing HI and selecting Send, feeding a hungry resident, or playing a short round of each game. Send checks the letters locally. Practice does not change your progress.
+
+![Simulated keyboard and game exercises](docs/Dex-Practice.png)
+
+Put Artemis on the left and the Dex on the right. Open Field Walk on the watch and Walk Sync on the Dex. The traveller screen shows trip steps and projected level progress. The Dex settles time bonuses at sync. [Transfer, return and older trip instructions](Field-Walk-Guide.md).
+
+![Simulated traveller at a level boundary, cap and on an older trip](docs/Walk-XP.png)
+
 ## Try it
+
+Type Lab excludes legendary and mythical attackers from suggestions. You can still search for them and check their weaknesses. Suggestions use generation and type data. They do not guarantee a specific move or local catch location.
 
 - Open **National Dex**, double-tap R and select **Find by name**. Type PIK and choose Find. L advances and R selects.
 - Hold R on Home to speak. Select the correct generation for name recognition. **Voice Lab** learns three examples per name. It stores local patterns, not raw recordings.
@@ -31,7 +43,7 @@ Double R on Home opens Sound, Volume, Info Tour, Sleep and Power Down. L advance
 
 | Target | What ships | Evidence |
 | --- | --- | --- |
-| [Artemis](artemis/README.md) | Standalone watch firmware, matching artwork and overlay | Public build compiled. An earlier watch build booted on hardware. The two-device transfer is still unverified. |
+| [Artemis](artemis/README.md) | Standalone watch firmware, matching artwork and overlay | Public build compiled. An earlier watch build booted on hardware. Outbound transfer reported on the earlier personal build. Revised round trip awaits hardware testing. |
 | [Other ESP32 boards](esp32/README.md) | ESP-IDF example with step-counter and raw accelerometer hooks | ESP32-S3 compile and synthetic movement tests. Requires board-specific sensor wiring and calibration. |
 
 The AIPI installer cannot flash either companion. [Field Walk procedure](Field-Walk-Guide.md)

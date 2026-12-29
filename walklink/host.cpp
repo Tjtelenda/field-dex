@@ -77,7 +77,7 @@ static bool wlTraining(){return away;}
 static bool wlRecall(){away=false;return true;}
 static bool failCommit=false;
 static unsigned wlRoster(WlEntry *out){
- out[0]={123,25,0,0,"PIKACHU"};out[1]={456,0,1,0,"EGG"};return 2;
+ out[0]={123,25,0,0,"PIKACHU",0xd7,8,25,24,25,30};out[1]={456,0,1,0,"EGG"};return 2;
 }
 static WlBinding wlCurrent(){return state;}
 static bool wlCommit(WlBinding b,uint64_t prev,uint32_t delta){
@@ -152,12 +152,21 @@ int main(){
  standby(imu,false);assert(imu.enabled&&!data.total);
  press(-1,fakeMs);assert(panel.page==OPTIONS&&!panel.screenOff);
  press(1,fakeMs);press(0,fakeMs);checkpoint(imu);data={};loaded=false;open();
- assert(data.sleepSteps());screen(modes);fclose(modes);
+ assert(data.sleepSteps()&&wlHasXP(&data.partner));screen(modes);
+ {auto keep=data;FILE *frames=fopen("xp.rgb","wb");assert(frames);
+  data.partner.species=80;strcpy(data.partner.name,"SLOWBRO");
+  data.total=74;screen(frames);data.total=75;screen(frames);
+  data.total=100000;screen(frames);data.partner.tag=0;assert(!wlHasXP(&data.partner));data.total=175;screen(frames);
+  fclose(frames);data=keep;
+ }fclose(modes);
  standby(imu,true);assert(imu.enabled);fakeMs+=50000;imu.steps+=50;
  standby(imu,false);assert(data.total==50);
  stop();
  fakeMs+=80000;imu.steps+=100;beforeReset(imu);imu.steps=0;sample(imu,true);assert(data.total==150);
  fakeMs+=18000;imu.steps=25;sample(imu,true);assert(data.total==175);
+ data.partner.tag=0;assert(store(data));auto beforeRefresh=data;
+ start();pairUI();assert(wlHasXP(&data.partner)&&data.total==beforeRefresh.total&&data.matches(beforeRefresh.owner)&&!data.pending.to&&!Dex::steps);
+ stop();open();assert(data.away()&&data.total==175);stop();
  start();pairUI();press(1,fakeMs);advance(500);assert(panel.item.id==456);screen(out);
  press(0,fakeMs);advance(450);screen(out);assert(Dex::walkPanel.stage==Dex::WL_ASK&&Dex::steps==0);
  Dex::right=true;fakeMs+=100;Dex::wlFrame(fakeMs);Dex::right=false; // DEX commit, ACK lost

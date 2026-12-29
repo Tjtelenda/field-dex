@@ -1,5 +1,5 @@
 #pragma once
-// Two adjacent 128 px displays, Dex on the left. One clock per acknowledged
+// Two adjacent 128 px displays, watch on the left. One clock per acknowledged
 // exchange. No animations on review, retry or local-only recall.
 enum {FLY_OUT=1,FLY_IN=2,FLY_SWAP=3,FLY_MS=2440};
 typedef void (*InkRect)(void*,int,int,int,int,int);
@@ -35,7 +35,7 @@ static Flight flightFrame(void *s,InkRect box,bool watch,int flow,unsigned ms){
  int f=ms%FLY_MS/40;
  Flight out={back,false,sender,80,f};
  for(int j=0;j<18;j++){
-  int x=(j*57+(back?f*2:128-f*2))%128;
+  int x=(j*57+(back?128-f*2:f*2))%128;
   box(s,x,35+(j*37)%51,1+(j%4),1,j%3?2:3);
  }
  for(int i=0;i<4;i++)box(s,37+i*3,80+i,54-i*6,1,i==0?10:2);
@@ -43,10 +43,10 @@ static Flight flightFrame(void *s,InkRect box,bool watch,int flow,unsigned ms){
  if(f>=10&&f<16&&sender) capsule(s,box,64,63,2*(15-f),0);
  if(f>=16&&f<=36){
   int k=f-16,x=64+128*k/20,y=64-k*(20-k)/4;
-  if(back)x=256-x;
-  x-=watch?128:0;
-  for(int i=1;i<=4;i++)box(s,x+(back?1:-1)*(12+5*i),y+i,4,2,i<3?6:10);
-  capsule(s,box,x,y,0,(k/2)%4);
+  if(!back)x=256-x;
+  x-=watch?0:128;
+  for(int i=1;i<=4;i++)box(s,x+(back?-1:1)*(12+5*i),y+i,4,2,i<3?6:10);
+  capsule(s,box,x,y,0,(back?k/2:12-k/2)%4);
  }
  if(!sender&&f>36&&f<=43) capsule(s,box,64,64,(f-36)*2,0);
  if((sender&&f>=7&&f<=12)||(!sender&&f>=39&&f<=52)){

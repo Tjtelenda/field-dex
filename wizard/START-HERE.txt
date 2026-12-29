@@ -1,4 +1,4 @@
-FIELD DEX / SOUND AND POWER • Installer preview
+FIELD DEX / FIELD WALK + INTERACTIVE TOUR • Installer preview
 Windows, macOS or Linux desktop. Use a current Chrome or Edge browser.
 Extract everything first. Right-click Install.html and open with Chrome or Edge.
 No server, Python, account, browser extension or application install required.
@@ -19,8 +19,8 @@ Supported paths only
 • Factory Muse in OTA0 with the known bootloader, exact active table and original selector,
   unused alternate app, archive, saves and speech ranges. This removes Muse and clears
   OTA0 including the future voice area. No bootloader, NVS, factory identity or table writes.
-• Matching Voice Lab, App Menus, Info Tour or Navigation edition with identical assets. App only. Saves and voice patterns remain.
-• Current Sound and Power returns without writing. Other revisions are deliberately unsupported.
+• Matching Voice Lab, App Menus, Info Tour, Navigation, Sound and Power, Interactive Tour or Field Walk preview edition with identical assets. App only. Saves and voice patterns remain.
+• Current Field Walk + Interactive Tour with revised recommendations returns without writing. Other revisions are deliberately unsupported.
 
 Troubleshooting
 If no device appears, wake it, use a direct USB data cable and close competing tools.

@@ -119,9 +119,15 @@ static inline void matchup(int a,int b,uint8_t *out){
  }
  for(int i=0;i<18;i++)out[i]=a==b?x[i]:(!x[i]||!y[i]?0:x[i]+y[i]-3);
 }
+// PokeAPI pokemon_species.csv, National IDs 1..1025. Only filter suggested attackers.
+static bool excludedAttacker(int id){
+ static const uint8_t special[]={0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,199,0,0,0,0,0,0,0,0,0,0,0,56,14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,254,7,0,0,0,0,0,0,0,0,0,0,0,255,127,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,192,255,3,0,0,0,0,0,0,0,240,3,0,0,0,0,0,48,0,254,1,135,3,0,0,0,0,0,0,0,0,0,255,7,2,0,0,0,0,0,0,0,0,0,0,0,158,193,3,3};
+ return id<1||id>1025||(special[id/8]&(1u<<(id%8)));
+}
 static int suggest(const uint8_t *ch,int g,int *attack){
  int best=0,score=0;
  for(int i=1;i<=1025;i++){
+  if(excludedAttacker(i))continue;
   const uint8_t *r=record(i);
   for(int k=3;k<=4;k++){
    int a,b;if(!eraSpecies(playing,i,&a,&b))continue;int t=k==3?a:b;if(t>=18||ch[t]<4||ch[t]>5)continue;
@@ -249,7 +255,7 @@ static void render(int t,const char *notice){
   if(pick){
    snprintf(buf,sizeof buf,"TRY %.16s",species_name(pick));text(-1,90,buf,1,TEAL);
    snprintf(buf,sizeof buf,"%s MOVE",types[attack]);text(-1,101,buf,1,SUN);
-  }else text(-1,52,"NONE",1,IVORY);
+  }else text(-1,j?90:52,j?"NO MATCH":"NONE",1,IVORY);
   if(notice)footer(notice);else if(page==10)keysBar("Exit","Hold mic");else keysBar("Next","Entry");return;
  }else if(page==5){
   text(-1,30,"NATIONAL NUMBER",1,TEAL);

@@ -79,6 +79,13 @@ static void handle(const WlMsg& m,uint32_t now){
    if(!data.pendingMatches(m.binding)){fail("OTHER TRIP");return;}
    WlMsg recovered=m;recovered.item=data.requested;apply(recovered,now);return;
   }
+  // A legacy trip can acquire its XP snapshot without any ownership change.
+  // Only a matched session and an exact live traveller can fill the missing data.
+  if(data.away()&&!data.pending.to&&!wlHasXP(&data.partner)&&wlHasXP(&m.item)&&
+     data.partner.id==m.item.id&&data.partner.species==m.item.species&&!data.partner.egg){
+   Ledger fresh=data;fresh.partner=m.item;
+   if(!store(fresh)){fail("CHECK SAVE");return;}
+  }
   panel.index=m.page;panel.count=m.count;panel.item=m.item;panel.page=CHOOSE;
  }
  if(panel.page==SEND_DATA&&m.action==WL_DONE&&!apply(m,now))fail("CHECK TOTAL");
@@ -216,6 +223,32 @@ const char* draw(Surface& s,uint32_t now){
   if(f.actor)partnerArt(s,subject,f.foot,f.phase,48);
   s.center(92,title(subject),5);return "SYNC SAVED";
  }
+ if((panel.page==HOME||panel.page==RESULT)&&data.away()&&!data.pending.to){
+  const auto& who=data.partner;
+  unsigned steps=data.total-data.owner.credited;
+  unsigned frame=(now/240)%12;
+  s.center(22,title(who),5);
+  int bounce=frame==1||frame==7?1:frame==2?2:0;
+  for(int y=0;y<3;y++)s.rect(46+3*y+bounce,69+y,36-6*y-2*bounce,1,2);
+  partnerArt(s,who,68-bounce,t,37);
+  for(int j=0;j<2;j++){
+   int x=j?99:27,y=62-(int)((t+11*j)%26);
+   if(y<55){s.rect(x-2,y,5,1,11);s.rect(x,y-2,1,5,6);}
+  }
+  snprintf(buf,sizeof buf,"%u STEPS",steps);s.center(74,buf,5);
+  unsigned fill=steps%100,unit=100;
+  if(wlHasXP(&who)){
+   unit=who.unit;
+   unsigned xp=who.progress+(steps+uint64_t(who.carry))/100;
+   unsigned lv=who.level+xp/unit;
+   if(lv>=who.cap){fill=unit;snprintf(buf,sizeof buf,"LV %u  XP CAP",unsigned(who.cap));}
+   else{fill=xp%unit;snprintf(buf,sizeof buf,"LV %u  XP %u/%u",lv,fill,unit);}
+  }else snprintf(buf,sizeof buf,who.egg?"EGG  %u/100":"TRIP  %u/100",fill);
+  s.center(85,buf,6);
+  s.rect(8,96,112,7,2);s.rect(10,98,108,3,0);
+  if(fill)s.rect(10,98,(108*fill+unit-1)/unit,3,11);
+  return "ROCK MODE SEL RETURN";
+ }
  const bool choose=panel.page==CHOOSE;
  const auto& it=choose?panel.item:data.partner;
  if(choose)snprintf(buf,sizeof buf,"%s %d/%d",data.away()&&it.id==data.owner.id?"RETURN":"WALK",panel.index+1,panel.count);
@@ -224,7 +257,7 @@ const char* draw(Surface& s,uint32_t now){
  if(it.id&&(choose||data.away()))partnerArt(s,it,68,t,32);
  else capsule(&s,watchInk,64,52,0,0);
  s.center(71,it.id&&(choose||data.away())?title(it):"NO PARTNER",5);
- if(choose)snprintf(buf,sizeof buf,"RETURN +%u",unsigned(data.total-data.owner.credited));
+ if(choose)snprintf(buf,sizeof buf,data.away()?"BANK %u STEPS":"TAKE ON WALK",unsigned(data.total-data.owner.credited));
  else if(data.away())snprintf(buf,sizeof buf,"%u %s",unsigned(data.total-data.owner.credited),data.sleepSteps()?"ALL DAY":"AWAKE");
  else snprintf(buf,sizeof buf,"SELECT SYNC");
  s.center(90,buf,6);

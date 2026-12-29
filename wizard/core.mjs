@@ -9,6 +9,9 @@ const prior='deaa9cb16bf058ed8c0e214464b8c670c06a306bcebefd759392a29acd23294f'
 async function previous(data){
  return await sha(data.subarray(0,4149888))===prior||await sha(data.subarray(0,4161344))==='cfbc27df43700441861446ec708b01794b737c0c8ff6444df5bb50db13059120'||await sha(data.subarray(0,4164224))==='5c2db97f085b3eea7b736d094bbafa74e1024c1d5a1858e0f6c49ddaae286a6f'
 ||await sha(data.subarray(0,4163568))==='559a024fd99a35754790a7ee28feac951bc1409b2504118d01cb372b4678e0d6'
+||await sha(data.subarray(0,4163904))==='f50f3bf59a2bcf8faa6023c90ada1ff4a859346f63362dd6df2e5518743c44dd'
+||await sha(data.subarray(0,4168208))==='36735ef85679b264c008c62b09dfb17406ae82b6baf2f57b768635862e30e9c1'
+||await sha(data.subarray(0,4168608))==='e9bdd65766a3f1d9edb362c6d53e4fa8058d6cb13a30be4852424222d057b71c'
 }
 const blank=a=>a.every(v=>v===255)
 async function checkBoard(loader,files,read){

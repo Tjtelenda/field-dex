@@ -6,7 +6,7 @@
 
 **Search by name.** Open National Dex and tap R twice. Choose Find by name with R. Use L to highlight a row, R to enter, L to move and R to type. Try PIK, then select FIND. L cycles through matching entries and R opens one. Double R in results to edit the query. Use DEL to correct a letter. EXIT returns to the Dex menu. You can skip spaces and punctuation.
 
-**Info Tour.** After the first partner reveal, the professor offers Info Tour. Choose L to skip or R to tour. The offer returns after Erase and reset. To replay anytime, choose Info Tour on the first Home screen. Highlight an app with L and press R to learn. Read at your own pace. R advances and L goes back. Finish the Trainer Park introduction to browse individual games. Double R backs out one layer. Hold both buttons to leave. Opening a lesson does not start a game or spend coins.
+**Info Tour.** After the first partner reveal, the professor offers Info Tour. Choose L to skip or R to tour. The offer returns after Erase and reset. To replay anytime, choose Info Tour on the first Home screen. Highlight an app with L and press R to learn. Read at your own pace. R advances and L goes back. Finish the Trainer Park introduction to browse individual games. Double R backs out one layer. Hold both buttons to leave. Choose Try It after a lesson. L skips and R starts. Type HI on the regular keyboard and choose Send to check it locally. Trainer Park offers one practice exercise for each game and a feeding exercise. Use L to skip timed drills or double R to leave the keyboard and choice drills. After success, L repeats and R continues. Practice never changes your profile, inventory or scores.
 
 **Home Menu.** Double R on Home for Sound, Volume, Info Tour, Sleep and Power Down. Tap R to open or change, double R to return. In Home, Home Menu, Settings, the Dex menu, title and guide lists, Legends and Voice Lab lists, tap L once per item or hold L to scroll. In Settings and guide contents, holding stops at the last item. Tap once more to wrap. Power remains in Settings and on long L outside scrolling lists. In Trainer Park menus, hold either button 1.1 seconds for Back. Gameplay retains its timing controls.
 
@@ -152,18 +152,24 @@ Open Trainer Park → Habitat Park. Visit the area, tap L past the residents and
 
 ## Walk Sync · Artemis
 
-Field Walk requires compatible firmware on both devices. The first physical transfer still needs testing. No phone, account, hotspot or Bluetooth pairing menu is needed.
+Field Walk requires compatible firmware on both devices. A user confirmed an outbound transfer on the previous firmware. The revised visuals, XP and return need a physical check. No phone, account, hotspot or Bluetooth pairing menu is needed.
 
 1. Open Walk Sync on the second page of the AIPI home index. Alternatively choose Train on watch in a resident’s Care menu to highlight that resident first.
-2. On the updated Artemis, open Instruments → Activity → Select for Field Walk → Select to sync. Bring the devices together during the 45-second radio window.
+2. On the updated Artemis, open Instruments → Field Walk → Select to open → Select to sync. Bring the devices together during the 45-second radio window.
 3. Check the six digits on both devices. Cancel on mismatch. Press AIPI R and watch Select for a match. Rock to choose a resident or the active incubated egg and press Select.
 4. Review the AIPI destination and step credit, then R to save or L to cancel. Wait for acknowledgement on both devices. Retry both on timeout.
 5. Sync the same travelling partner to bank steps and bring it home, or choose another to swap. The traveller disappears from play and keeps its home slot. Starting a new trip excludes steps recorded while home. A confirmed return clears the traveller display and restores ordinary watch operation. An offline recall cannot notify the watch until you sync again.
 6. Without the watch, Recall then Confirm on the AIPI returns a traveller and forfeits unsynced steps. Hold Home is suppressed during a transfer.
 
+## Traveller screen
+
+The moving sprite, trip steps and bar appear when you open Field Walk with a traveller. Select starts return or swap. Match both codes, then choose the same traveller to return or a new one to swap. AIPI R confirms the transfer.
+
+The level bar projects step XP from the departure level, XP within that level and any steps left over from earlier trips. The Dex adds its own time bonus during settlement. TRIP shows progress in 100-step blocks for older trips. To refresh an older trip without ending it, start sync and match both codes. When the correct traveller appears in the watch list, use Back on Artemis and cancel on AIPI before submitting a choice. Reopen Field Walk. Eggs have a step bar rather than levels.
+
 ## Step counting on Artemis
 
-After the arrival animation, rock to choose **Screen Off Too** or **Awake Only**, then press Select to save. The first is the default. For a current traveller, open Instruments → Activity → Field Walk and rock to edit. Pressing Select on the traveller screen instead starts sync.
+After the arrival animation, rock to choose **Screen Off Too** or **Awake Only**, then press Select to save. The first is the default. For a current traveller, open Instruments → Field Walk and rock to edit. Pressing Select on the traveller screen instead starts sync.
 
 - **Screen Off Too** uses the motion sensor during ordinary screen-off sleep. The watch reads the accumulated steps on wake. It never needs to leave the display or radio on.
 - **Awake Only** pauses the hardware pedometer in standby, including the general Activity count. Awake steps count as usual. Neither option changes the screen timer or wrist wake preference.
