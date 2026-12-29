@@ -1,0 +1,1030 @@
+SpriteCollab • https://sprites.pmdcollab.org/ • CC BY-NC 4.0 • Noncommercial only
+https://creativecommons.org/licenses/by-nc/4.0/
+SHA-256 57c9449965b3b93911212c611f3c36a7903df076c591ac3d81ddc88f2205a43b
+Full-body first front frames cropped, scaled and indexed in RGB565. Noncommercial use only. Separate static Dex front sprites via https://github.com/PokeAPI/sprites (Pokémon artwork © its respective owners, separate from SpriteCollab). Credits cover current sheet contributors. Normal portraits were audited only.
+
+0001 Bulbasaur — Idle CHUNSOFT
+0002 Ivysaur — Idle CHUNSOFT
+0003 Venusaur — Idle CHUNSOFT
+0004 Charmander — Idle CHUNSOFT
+0005 Charmeleon — Idle CHUNSOFT / <@!199989579682414592> / bwappi / Grimlin
+0006 Charizard — Idle CHUNSOFT / Emboarger
+0007 Squirtle — Idle CHUNSOFT
+0008 Wartortle — Idle CHUNSOFT
+0009 Blastoise — Idle CHUNSOFT
+0010 Caterpie — Idle CHUNSOFT
+0011 Metapod — Idle CHUNSOFT
+0012 Butterfree — Idle CHUNSOFT
+0013 Weedle — Idle CHUNSOFT
+0014 Kakuna — Idle CHUNSOFT
+0015 Beedrill — Walk CHUNSOFT
+0016 Pidgey — Idle CHUNSOFT / JFain
+0017 Pidgeotto — Idle CHUNSOFT
+0018 Pidgeot — Idle CHUNSOFT
+0019 Rattata — Idle CHUNSOFT
+0020 Raticate — Idle CHUNSOFT
+0021 Spearow — Idle CHUNSOFT
+0022 Fearow — Idle CHUNSOFT
+0023 Ekans — Idle CHUNSOFT / Emmuffin
+0024 Arbok — Idle CHUNSOFT
+0025 Pikachu — Idle CHUNSOFT
+0026 Raichu — Idle CHUNSOFT / Grimlin / Top_Kec
+0027 Sandshrew — Idle CHUNSOFT / Emboarger / 3P1C
+0028 Sandslash — Idle CHUNSOFT / Emmuffin
+0029 Nidoran♀ — Idle CHUNSOFT
+0030 Nidorina — Idle CHUNSOFT
+0031 Nidoqueen — Idle CHUNSOFT
+0032 Nidoran♂ — Idle CHUNSOFT
+0033 Nidorino — Idle CHUNSOFT
+0034 Nidoking — Idle CHUNSOFT
+0035 Clefairy — Idle CHUNSOFT
+0036 Clefable — Idle CHUNSOFT
+0037 Vulpix — Idle CHUNSOFT
+0038 Ninetales — Idle CHUNSOFT / baronessfaron
+0039 Jigglypuff — Idle CHUNSOFT / JFain
+0040 Wigglytuff — Idle CHUNSOFT
+0041 Zubat — Idle CHUNSOFT
+0042 Golbat — Idle CHUNSOFT
+0043 Oddish — Idle CHUNSOFT
+0044 Gloom — Idle CHUNSOFT
+0045 Vileplume — Idle CHUNSOFT
+0046 Paras — Idle CHUNSOFT
+0047 Parasect — Idle CHUNSOFT
+0048 Venonat — Idle CHUNSOFT / anomalocaris
+0049 Venomoth — Idle CHUNSOFT
+0050 Diglett — Idle CHUNSOFT
+0051 Dugtrio — Idle CHUNSOFT
+0052 Meowth — Idle CHUNSOFT
+0053 Persian — Idle CHUNSOFT
+0054 Psyduck — Idle CHUNSOFT
+0055 Golduck — Idle CHUNSOFT
+0056 Mankey — Idle CHUNSOFT
+0057 Primeape — Idle CHUNSOFT
+0058 Growlithe — Idle CHUNSOFT / Emmuffin / JustAGunk
+0059 Arcanine — Idle CHUNSOFT
+0060 Poliwag — Idle CHUNSOFT
+0061 Poliwhirl — Idle CHUNSOFT
+0062 Poliwrath — Idle CHUNSOFT
+0063 Abra — Idle CHUNSOFT / Emmuffin
+0064 Kadabra — Idle CHUNSOFT
+0065 Alakazam — Idle CHUNSOFT
+0066 Machop — Idle CHUNSOFT / Emboarger
+0067 Machoke — Idle CHUNSOFT
+0068 Machamp — Idle CHUNSOFT
+0069 Bellsprout — Idle CHUNSOFT
+0070 Weepinbell — Idle CHUNSOFT
+0071 Victreebel — Idle CHUNSOFT
+0072 Tentacool — Idle CHUNSOFT
+0073 Tentacruel — Idle CHUNSOFT
+0074 Geodude — Idle CHUNSOFT
+0075 Graveler — Idle CHUNSOFT / Emmuffin
+0076 Golem — Idle CHUNSOFT / Emmuffin
+0077 Ponyta — Idle CHUNSOFT / JFain
+0078 Rapidash — Idle CHUNSOFT
+0079 Slowpoke — Idle CHUNSOFT
+0080 Slowbro — Idle CHUNSOFT
+0081 Magnemite — Idle CHUNSOFT
+0082 Magneton — Idle CHUNSOFT
+0083 Farfetch’d — Idle CHUNSOFT
+0084 Doduo — Idle CHUNSOFT
+0085 Dodrio — Idle CHUNSOFT
+0086 Seel — Idle CHUNSOFT
+0087 Dewgong — Idle CHUNSOFT
+0088 Grimer — Idle CHUNSOFT
+0089 Muk — Idle CHUNSOFT
+0090 Shellder — Idle CHUNSOFT
+0091 Cloyster — Idle CHUNSOFT
+0092 Gastly — Idle CHUNSOFT
+0093 Haunter — Idle CHUNSOFT
+0094 Gengar — Idle CHUNSOFT / Emboarger
+0095 Onix — Idle CHUNSOFT
+0096 Drowzee — Idle CHUNSOFT
+0097 Hypno — Idle CHUNSOFT
+0098 Krabby — Idle CHUNSOFT
+0099 Kingler — Idle CHUNSOFT
+0100 Voltorb — Idle CHUNSOFT / Emboarger
+0101 Electrode — Idle CHUNSOFT
+0102 Exeggcute — Idle CHUNSOFT
+0103 Exeggutor — Idle CHUNSOFT
+0104 Cubone — Idle CHUNSOFT / Emmuffin / Sceptile / Some_Shinx
+0105 Marowak — Idle CHUNSOFT
+0106 Hitmonlee — Idle CHUNSOFT
+0107 Hitmonchan — Idle CHUNSOFT
+0108 Lickitung — Idle CHUNSOFT
+0109 Koffing — Idle CHUNSOFT
+0110 Weezing — Idle CHUNSOFT
+0111 Rhyhorn — Idle CHUNSOFT
+0112 Rhydon — Idle CHUNSOFT
+0113 Chansey — Idle CHUNSOFT
+0114 Tangela — Idle CHUNSOFT
+0115 Kangaskhan — Idle CHUNSOFT
+0116 Horsea — Idle CHUNSOFT
+0117 Seadra — Idle CHUNSOFT
+0118 Goldeen — Idle CHUNSOFT
+0119 Seaking — Idle CHUNSOFT
+0120 Staryu — Idle CHUNSOFT
+0121 Starmie — Idle CHUNSOFT
+0122 Mr. Mime — Idle CHUNSOFT
+0123 Scyther — Idle CHUNSOFT
+0124 Jynx — Idle CHUNSOFT
+0125 Electabuzz — Idle CHUNSOFT
+0126 Magmar — Idle CHUNSOFT
+0127 Pinsir — Idle CHUNSOFT
+0128 Tauros — Idle CHUNSOFT
+0129 Magikarp — Idle CHUNSOFT
+0130 Gyarados — Idle CHUNSOFT
+0131 Lapras — Idle CHUNSOFT
+0132 Ditto — Idle CHUNSOFT / Caitemis
+0133 Eevee — Idle CHUNSOFT
+0134 Vaporeon — Idle CHUNSOFT
+0135 Jolteon — Idle CHUNSOFT / dmDash
+0136 Flareon — Idle CHUNSOFT / Ginnie / JFain
+0137 Porygon — Idle CHUNSOFT
+0138 Omanyte — Idle CHUNSOFT
+0139 Omastar — Idle CHUNSOFT
+0140 Kabuto — Idle CHUNSOFT / anomalocaris
+0141 Kabutops — Idle CHUNSOFT
+0142 Aerodactyl — Idle CHUNSOFT
+0143 Snorlax — Idle CHUNSOFT
+0144 Articuno — Idle CHUNSOFT
+0145 Zapdos — Idle CHUNSOFT
+0146 Moltres — Idle CHUNSOFT
+0147 Dratini — Idle CHUNSOFT / JFain
+0148 Dragonair — Walk CHUNSOFT
+0149 Dragonite — Idle CHUNSOFT / SethY / Deeshura
+0150 Mewtwo — Idle CHUNSOFT / JFain
+0151 Mew — Idle CHUNSOFT / JFain
+0152 Chikorita — Idle CHUNSOFT
+0153 Bayleef — Idle CHUNSOFT
+0154 Meganium — Idle CHUNSOFT
+0155 Cyndaquil — Idle CHUNSOFT
+0156 Quilava — Idle CHUNSOFT / JFain
+0157 Typhlosion — Idle CHUNSOFT / Emmuffin
+0158 Totodile — Idle CHUNSOFT
+0159 Croconaw — Idle CHUNSOFT
+0160 Feraligatr — Idle CHUNSOFT
+0161 Sentret — Idle CHUNSOFT / Emmuffin / Neat_Neato
+0162 Furret — Idle CHUNSOFT / Neat_Neato
+0163 Hoothoot — Idle CHUNSOFT
+0164 Noctowl — Idle CHUNSOFT / Emmuffin
+0165 Ledyba — Idle CHUNSOFT / JFain
+0166 Ledian — Idle CHUNSOFT
+0167 Spinarak — Idle CHUNSOFT
+0168 Ariados — Idle CHUNSOFT
+0169 Crobat — Idle CHUNSOFT
+0170 Chinchou — Idle CHUNSOFT
+0171 Lanturn — Idle CHUNSOFT / JFain
+0172 Pichu — Idle CHUNSOFT / Spikey-Valentine
+0173 Cleffa — Idle CHUNSOFT
+0174 Igglybuff — Idle CHUNSOFT
+0175 Togepi — Idle CHUNSOFT
+0176 Togetic — Idle CHUNSOFT / Emmuffin
+0177 Natu — Idle CHUNSOFT / Hanbei
+0178 Xatu — Idle CHUNSOFT
+0179 Mareep — Idle CHUNSOFT / Emmuffin
+0180 Flaaffy — Idle CHUNSOFT / Emmuffin
+0181 Ampharos — Idle CHUNSOFT
+0182 Bellossom — Idle CHUNSOFT
+0183 Marill — Idle CHUNSOFT / JFain
+0184 Azumarill — Idle CHUNSOFT
+0185 Sudowoodo — Idle CHUNSOFT
+0186 Politoed — Idle CHUNSOFT
+0187 Hoppip — Idle CHUNSOFT
+0188 Skiploom — Idle CHUNSOFT
+0189 Jumpluff — Idle CHUNSOFT
+0190 Aipom — Idle CHUNSOFT / JFain
+0191 Sunkern — Idle CHUNSOFT / Emboarger
+0192 Sunflora — Idle CHUNSOFT
+0193 Yanma — Idle CHUNSOFT
+0194 Wooper — Idle CHUNSOFT / Caitemis / Anon / Uni
+0195 Quagsire — Idle CHUNSOFT
+0196 Espeon — Idle CHUNSOFT
+0197 Umbreon — Idle CHUNSOFT / Emmuffin
+0198 Murkrow — Idle CHUNSOFT / Smalusion / Caitemis
+0199 Slowking — Idle CHUNSOFT
+0200 Misdreavus — Idle CHUNSOFT / Emboarger
+0201 Unown — Idle CHUNSOFT
+0202 Wobbuffet — Idle CHUNSOFT
+0203 Girafarig — Idle CHUNSOFT / JFain
+0204 Pineco — Idle CHUNSOFT
+0205 Forretress — Idle CHUNSOFT
+0206 Dunsparce — Idle CHUNSOFT / G〜 / Hanbei
+0207 Gligar — Idle CHUNSOFT / JFain
+0208 Steelix — Idle CHUNSOFT
+0209 Snubbull — Idle CHUNSOFT / Emmuffin
+0210 Granbull — Idle CHUNSOFT
+0211 Qwilfish — Idle CHUNSOFT
+0212 Scizor — Idle CHUNSOFT
+0213 Shuckle — Idle CHUNSOFT
+0214 Heracross — Idle CHUNSOFT
+0215 Sneasel — Idle CHUNSOFT / JFain / Grimlin
+0216 Teddiursa — Idle CHUNSOFT / Emmuffin
+0217 Ursaring — Idle CHUNSOFT
+0218 Slugma — Idle CHUNSOFT
+0219 Magcargo — Idle CHUNSOFT
+0220 Swinub — Idle CHUNSOFT / Caitemis
+0221 Piloswine — Idle CHUNSOFT
+0222 Corsola — Idle CHUNSOFT
+0223 Remoraid — Idle CHUNSOFT
+0224 Octillery — Idle CHUNSOFT
+0225 Delibird — Idle CHUNSOFT / G〜 / FlowerSnek
+0226 Mantine — Idle CHUNSOFT
+0227 Skarmory — Idle CHUNSOFT
+0228 Houndour — Idle CHUNSOFT / JFain
+0229 Houndoom — Idle CHUNSOFT
+0230 Kingdra — Idle CHUNSOFT
+0231 Phanpy — Idle CHUNSOFT
+0232 Donphan — Idle CHUNSOFT / Emmuffin
+0233 Porygon2 — Idle CHUNSOFT
+0234 Stantler — Idle CHUNSOFT
+0235 Smeargle — Idle CHUNSOFT / Emmuffin
+0236 Tyrogue — Idle CHUNSOFT / Caitemis
+0237 Hitmontop — Idle CHUNSOFT
+0238 Smoochum — Idle CHUNSOFT / baronessfaron
+0239 Elekid — Idle CHUNSOFT
+0240 Magby — Idle CHUNSOFT / Emboarger
+0241 Miltank — Idle CHUNSOFT
+0242 Blissey — Idle CHUNSOFT
+0243 Raikou — Idle CHUNSOFT
+0244 Entei — Idle CHUNSOFT
+0245 Suicune — Idle CHUNSOFT
+0246 Larvitar — Idle CHUNSOFT / JFain
+0247 Pupitar — Idle CHUNSOFT
+0248 Tyranitar — Idle CHUNSOFT
+0249 Lugia — Idle CHUNSOFT
+0250 Ho-Oh — Idle CHUNSOFT
+0251 Celebi — Idle CHUNSOFT / Smalusion / Emmuffin
+0252 Treecko — Idle CHUNSOFT
+0253 Grovyle — Idle CHUNSOFT / Deeshura / JFain
+0254 Sceptile — Idle CHUNSOFT
+0255 Torchic — Idle CHUNSOFT
+0256 Combusken — Idle CHUNSOFT
+0257 Blaziken — Idle CHUNSOFT
+0258 Mudkip — Idle CHUNSOFT
+0259 Marshtomp — Idle CHUNSOFT
+0260 Swampert — Idle CHUNSOFT / Emmuffin
+0261 Poochyena — Idle CHUNSOFT / Smalusion
+0262 Mightyena — Idle CHUNSOFT / KCN015
+0263 Zigzagoon — Idle CHUNSOFT / Caitemis / Emmuffin
+0264 Linoone — Idle CHUNSOFT
+0265 Wurmple — Idle CHUNSOFT
+0266 Silcoon — Walk CHUNSOFT
+0267 Beautifly — Idle CHUNSOFT
+0268 Cascoon — Walk CHUNSOFT
+0269 Dustox — Idle CHUNSOFT
+0270 Lotad — Idle CHUNSOFT
+0271 Lombre — Idle CHUNSOFT
+0272 Ludicolo — Idle CHUNSOFT
+0273 Seedot — Idle CHUNSOFT / Caitemis
+0274 Nuzleaf — Idle CHUNSOFT / JFain
+0275 Shiftry — Idle CHUNSOFT
+0276 Taillow — Idle CHUNSOFT
+0277 Swellow — Idle CHUNSOFT / Emmuffin
+0278 Wingull — Idle CHUNSOFT
+0279 Pelipper — Idle CHUNSOFT
+0280 Ralts — Idle CHUNSOFT / JFain / NeroIntruder
+0281 Kirlia — Idle CHUNSOFT / JFain
+0282 Gardevoir — Idle CHUNSOFT
+0283 Surskit — Idle CHUNSOFT
+0284 Masquerain — Idle CHUNSOFT
+0285 Shroomish — Idle CHUNSOFT
+0286 Breloom — Idle CHUNSOFT / Emmuffin
+0287 Slakoth — Idle CHUNSOFT
+0288 Vigoroth — Idle CHUNSOFT
+0289 Slaking — Idle CHUNSOFT
+0290 Nincada — Idle CHUNSOFT
+0291 Ninjask — Idle CHUNSOFT
+0292 Shedinja — Idle CHUNSOFT
+0293 Whismur — Idle CHUNSOFT
+0294 Loudred — Idle CHUNSOFT
+0295 Exploud — Idle CHUNSOFT
+0296 Makuhita — Idle CHUNSOFT / anomalocaris
+0297 Hariyama — Idle CHUNSOFT
+0298 Azurill — Idle CHUNSOFT
+0299 Nosepass — Idle CHUNSOFT
+0300 Skitty — Idle CHUNSOFT
+0301 Delcatty — Idle CHUNSOFT / Ginnie
+0302 Sableye — Idle CHUNSOFT
+0303 Mawile — Idle CHUNSOFT
+0304 Aron — Idle CHUNSOFT / Emboarger
+0305 Lairon — Idle CHUNSOFT
+0306 Aggron — Idle CHUNSOFT
+0307 Meditite — Idle CHUNSOFT
+0308 Medicham — Idle CHUNSOFT
+0309 Electrike — Idle CHUNSOFT / JFain
+0310 Manectric — Idle CHUNSOFT / Caitemis
+0311 Plusle — Idle CHUNSOFT / baronessfaron
+0312 Minun — Idle CHUNSOFT / baronessfaron
+0313 Volbeat — Idle CHUNSOFT
+0314 Illumise — Idle CHUNSOFT
+0315 Roselia — Idle CHUNSOFT / JFain
+0316 Gulpin — Idle CHUNSOFT
+0317 Swalot — Idle CHUNSOFT
+0318 Carvanha — Idle CHUNSOFT
+0319 Sharpedo — Idle CHUNSOFT
+0320 Wailmer — Idle CHUNSOFT
+0321 Wailord — Idle CHUNSOFT
+0322 Numel — Idle CHUNSOFT
+0323 Camerupt — Idle CHUNSOFT
+0324 Torkoal — Idle CHUNSOFT
+0325 Spoink — Idle CHUNSOFT
+0326 Grumpig — Idle CHUNSOFT
+0327 Spinda — Idle CHUNSOFT / JFain
+0328 Trapinch — Idle CHUNSOFT / Caitemis / Emmuffin
+0329 Vibrava — Idle CHUNSOFT
+0330 Flygon — Idle CHUNSOFT
+0331 Cacnea — Idle CHUNSOFT
+0332 Cacturne — Idle CHUNSOFT
+0333 Swablu — Idle CHUNSOFT / Emmuffin
+0334 Altaria — Idle CHUNSOFT / TawnySoup
+0335 Zangoose — Idle CHUNSOFT / KCN015
+0336 Seviper — Idle CHUNSOFT
+0337 Lunatone — Idle CHUNSOFT
+0338 Solrock — Idle CHUNSOFT
+0339 Barboach — Idle CHUNSOFT
+0340 Whiscash — Idle CHUNSOFT
+0341 Corphish — Idle CHUNSOFT / Caitemis
+0342 Crawdaunt — Idle CHUNSOFT
+0343 Baltoy — Idle CHUNSOFT
+0344 Claydol — Idle CHUNSOFT
+0345 Lileep — Walk CHUNSOFT
+0346 Cradily — Idle CHUNSOFT / JFain
+0347 Anorith — Idle CHUNSOFT
+0348 Armaldo — Idle CHUNSOFT
+0349 Feebas — Idle CHUNSOFT
+0350 Milotic — Idle CHUNSOFT
+0351 Castform — Idle CHUNSOFT
+0352 Kecleon — Idle CHUNSOFT / Top_Kec
+0353 Shuppet — Idle CHUNSOFT / Caitemis
+0354 Banette — Idle CHUNSOFT
+0355 Duskull — Idle CHUNSOFT / JFain
+0356 Dusclops — Idle CHUNSOFT
+0357 Tropius — Idle CHUNSOFT / Emmuffin
+0358 Chimecho — Idle CHUNSOFT
+0359 Absol — Idle CHUNSOFT / Deeshura / Top_Kec
+0360 Wynaut — Idle CHUNSOFT
+0361 Snorunt — Idle CHUNSOFT / JFain
+0362 Glalie — Idle CHUNSOFT
+0363 Spheal — Idle CHUNSOFT / JFain
+0364 Sealeo — Idle CHUNSOFT
+0365 Walrein — Idle CHUNSOFT
+0366 Clamperl — Idle CHUNSOFT
+0367 Huntail — Idle CHUNSOFT
+0368 Gorebyss — Idle CHUNSOFT
+0369 Relicanth — Idle CHUNSOFT
+0370 Luvdisc — Idle CHUNSOFT
+0371 Bagon — Idle CHUNSOFT / JFain
+0372 Shelgon — Idle CHUNSOFT
+0373 Salamence — Idle CHUNSOFT / Emmuffin
+0374 Beldum — Idle CHUNSOFT
+0375 Metang — Idle CHUNSOFT
+0376 Metagross — Idle CHUNSOFT
+0377 Regirock — Idle CHUNSOFT
+0378 Regice — Idle CHUNSOFT
+0379 Registeel — Idle CHUNSOFT
+0380 Latias — Idle CHUNSOFT / Emmuffin
+0381 Latios — Idle CHUNSOFT
+0382 Kyogre — Idle CHUNSOFT
+0383 Groudon — Idle CHUNSOFT
+0384 Rayquaza — Idle CHUNSOFT
+0385 Jirachi — Idle CHUNSOFT / Grimlin
+0386 Deoxys — Idle CHUNSOFT
+0387 Turtwig — Idle CHUNSOFT
+0388 Grotle — Idle CHUNSOFT / Caitemis
+0389 Torterra — Idle CHUNSOFT
+0390 Chimchar — Idle CHUNSOFT
+0391 Monferno — Idle CHUNSOFT
+0392 Infernape — Idle CHUNSOFT / Caitemis
+0393 Piplup — Idle CHUNSOFT
+0394 Prinplup — Idle CHUNSOFT
+0395 Empoleon — Idle CHUNSOFT
+0396 Starly — Idle CHUNSOFT / Emboarger / JFain
+0397 Staravia — Idle CHUNSOFT
+0398 Staraptor — Idle CHUNSOFT / Audino
+0399 Bidoof — Idle CHUNSOFT / Emmuffin
+0400 Bibarel — Idle CHUNSOFT
+0401 Kricketot — Idle CHUNSOFT
+0402 Kricketune — Idle CHUNSOFT
+0403 Shinx — Idle CHUNSOFT
+0404 Luxio — Idle CHUNSOFT / Caitemis
+0405 Luxray — Idle CHUNSOFT
+0406 Budew — Idle CHUNSOFT / Uni
+0407 Roserade — Idle CHUNSOFT / JFain / G〜
+0408 Cranidos — Idle CHUNSOFT
+0409 Rampardos — Idle CHUNSOFT
+0410 Shieldon — Idle CHUNSOFT
+0411 Bastiodon — Idle CHUNSOFT
+0412 Burmy — Idle CHUNSOFT / Caitemis
+0413 Wormadam — Idle CHUNSOFT
+0414 Mothim — Walk CHUNSOFT
+0415 Combee — Idle CHUNSOFT
+0416 Vespiquen — Idle CHUNSOFT
+0417 Pachirisu — Idle CHUNSOFT / JFain / baronessfaron
+0418 Buizel — Idle CHUNSOFT / Reimu\_needs\_$$$
+0419 Floatzel — Idle CHUNSOFT
+0420 Cherubi — Idle CHUNSOFT
+0421 Cherrim — Idle CHUNSOFT
+0422 Shellos — Idle CHUNSOFT
+0423 Gastrodon — Idle CHUNSOFT
+0424 Ambipom — Idle CHUNSOFT
+0425 Drifloon — Idle CHUNSOFT
+0426 Drifblim — Idle CHUNSOFT
+0427 Buneary — Idle CHUNSOFT / JFain
+0428 Lopunny — Idle CHUNSOFT / JFain
+0429 Mismagius — Idle CHUNSOFT
+0430 Honchkrow — Idle CHUNSOFT / Caitemis
+0431 Glameow — Idle CHUNSOFT / baronessfaron
+0432 Purugly — Idle CHUNSOFT
+0433 Chingling — Idle CHUNSOFT / anomalocaris
+0434 Stunky — Idle CHUNSOFT / JFain
+0435 Skuntank — Idle CHUNSOFT
+0436 Bronzor — Idle CHUNSOFT
+0437 Bronzong — Idle CHUNSOFT
+0438 Bonsly — Idle CHUNSOFT
+0439 Mime Jr. — Idle CHUNSOFT / JFain
+0440 Happiny — Idle CHUNSOFT / JFain
+0441 Chatot — Idle CHUNSOFT / JFain
+0442 Spiritomb — Idle CHUNSOFT
+0443 Gible — Idle CHUNSOFT
+0444 Gabite — Idle CHUNSOFT
+0445 Garchomp — Idle CHUNSOFT
+0446 Munchlax — Idle CHUNSOFT
+0447 Riolu — Idle CHUNSOFT
+0448 Lucario — Idle CHUNSOFT / Emmuffin
+0449 Hippopotas — Idle CHUNSOFT
+0450 Hippowdon — Idle CHUNSOFT
+0451 Skorupi — Idle CHUNSOFT
+0452 Drapion — Idle CHUNSOFT
+0453 Croagunk — Idle CHUNSOFT / Caitemis
+0454 Toxicroak — Idle CHUNSOFT
+0455 Carnivine — Idle CHUNSOFT
+0456 Finneon — Idle CHUNSOFT / JFain
+0457 Lumineon — Idle CHUNSOFT
+0458 Mantyke — Idle CHUNSOFT
+0459 Snover — Idle CHUNSOFT
+0460 Abomasnow — Idle CHUNSOFT
+0461 Weavile — Idle CHUNSOFT
+0462 Magnezone — Idle CHUNSOFT
+0463 Lickilicky — Idle CHUNSOFT
+0464 Rhyperior — Idle CHUNSOFT
+0465 Tangrowth — Idle CHUNSOFT
+0466 Electivire — Idle CHUNSOFT
+0467 Magmortar — Idle CHUNSOFT
+0468 Togekiss — Idle CHUNSOFT
+0469 Yanmega — Idle CHUNSOFT
+0470 Leafeon — Idle CHUNSOFT / baronessfaron
+0471 Glaceon — Idle CHUNSOFT / JFain / baronessfaron
+0472 Gliscor — Idle CHUNSOFT
+0473 Mamoswine — Idle CHUNSOFT
+0474 Porygon-Z — Idle CHUNSOFT / Caitemis
+0475 Gallade — Idle CHUNSOFT
+0476 Probopass — Idle CHUNSOFT
+0477 Dusknoir — Idle CHUNSOFT / Caitemis
+0478 Froslass — Idle CHUNSOFT
+0479 Rotom — Idle CHUNSOFT
+0480 Uxie — Idle CHUNSOFT
+0481 Mesprit — Idle CHUNSOFT / baronessfaron
+0482 Azelf — Idle CHUNSOFT
+0483 Dialga — Idle CHUNSOFT
+0484 Palkia — Idle CHUNSOFT
+0485 Heatran — Idle CHUNSOFT
+0486 Regigigas — Idle CHUNSOFT
+0487 Giratina — Idle CHUNSOFT
+0488 Cresselia — Idle CHUNSOFT / baronessfaron
+0489 Phione — Idle CHUNSOFT / Emmuffin
+0490 Manaphy — Idle CHUNSOFT / JFain
+0491 Darkrai — Idle CHUNSOFT / baronessfaron
+0492 Shaymin — Idle CHUNSOFT / JFain
+0493 Arceus — Idle JFain / baronessfaron
+0494 Victini — Idle baronessfaron
+0495 Snivy — Idle NeroIntruder / G〜
+0496 Servine — Idle NeroIntruder
+0497 Serperior — Idle NeroIntruder
+0498 Tepig — Idle NeroIntruder / Emboarger / NikolaP / 3P1C
+0499 Pignite — Idle NeroIntruder / Emboarger
+0500 Emboar — Idle NeroIntruder / Emboarger
+0501 Oshawott — Idle Emmuffin / ◥θ┴θ◤
+0502 Dewott — Idle JFain
+0503 Samurott — Idle Top_Kec
+0504 Patrat — Idle Pink_no_tori / baronessfaron
+0505 Watchog — Idle baronessfaron
+0506 Lillipup — Idle baronessfaron
+0507 Herdier — Idle LightBlueBlaze
+0508 Stoutland — Idle JFain
+0509 Purrloin — Idle baronessfaron
+0510 Liepard — Idle LightBlueBlaze
+0511 Pansage — Idle Pokejavi.
+0512 Simisage — Idle baronessfaron
+0513 Pansear — Idle AllPatchedUp
+0514 Simisear — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/514.png
+0515 Panpour — Idle Pokejavi.
+0516 Simipour — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/516.png
+0517 Munna — Idle baronessfaron / ShyStarryRain
+0518 Musharna — Idle baronessfaron
+0519 Pidove — Idle powercristal / Caitemis
+0520 Tranquill — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/520.png
+0521 Unfezant — Idle Top_Kec
+0522 Blitzle — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/522.png
+0523 Zebstrika — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/523.png
+0524 Roggenrola — Idle powercristal
+0525 Boldore — Idle Soulja
+0526 Gigalith — Idle Soulja
+0527 Woobat — Idle NeroIntruder / ShyStarryRain
+0528 Swoobat — Idle NeroIntruder
+0529 Drilbur — Idle baronessfaron
+0530 Excadrill — Idle Soulja / Skycloud383
+0531 Audino — Idle baronessfaron / Emmuffin
+0532 Timburr — Idle Katach314
+0533 Gurdurr — Idle Soulja / Inv3rse / Katach314
+0534 Conkeldurr — Idle Inv3rse / Soulja
+0535 Tympole — Idle JFain
+0536 Palpitoad — Idle JFain
+0537 Seismitoad — Idle Soulja
+0538 Throh — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/538.png
+0539 Sawk — Idle Emmuffin
+0540 Sewaddle — Idle Emboarger
+0541 Swadloon — Idle baronessfaron
+0542 Leavanny — Idle baronessfaron / G〜
+0543 Venipede — Idle baronessfaron / pi3.14 / Soulja / JFain
+0544 Whirlipede — Idle G〜 / Soulja
+0545 Scolipede — Idle baronessfaron
+0546 Cottonee — Idle Emmuffin
+0547 Whimsicott — Idle JFain
+0548 Petilil — Idle Emmuffin
+0549 Lilligant — Idle metalbear / baronessfaron / powercristal / G〜
+0550 Basculin — Idle Pink_no_tori
+0551 Sandile — Idle Noivern / baronessfaron
+0552 Krokorok — Idle Soulja
+0553 Krookodile — Idle Soulja
+0554 Darumaka — Idle Pink_no_tori / baronessfaron
+0555 Darmanitan — Idle Soulja / Michael12
+0556 Maractus — Idle JFain
+0557 Dwebble — Idle Pink_no_tori / Leif
+0558 Crustle — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/558.png
+0559 Scraggy — Idle Soulja
+0560 Scrafty — Idle baronessfaron
+0561 Sigilyph — Idle Soulja
+0562 Yamask — Idle Michael12 / baronessfaron
+0563 Cofagrigus — Idle Pink_no_tori / baronessfaron
+0564 Tirtouga — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/564.png
+0565 Carracosta — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/565.png
+0566 Archen — Idle Soulja
+0567 Archeops — Idle Top_Kec
+0568 Trubbish — Idle powercristal / cyboy_bit
+0569 Garbodor — Idle baronessfaron
+0570 Zorua — Idle Emmuffin / baronessfaron
+0571 Zoroark — Idle baronessfaron
+0572 Minccino — Idle baronessfaron / powercristal
+0573 Cinccino — Idle baronessfaron / Emmuffin
+0574 Gothita — Idle baronessfaron
+0575 Gothorita — Idle baronessfaron
+0576 Gothitelle — Idle baronessfaron
+0577 Solosis — Idle ◥θ┴θ◤ / Uni
+0578 Duosion — Idle powercristal / Caitemis / baronessfaron / Emmuffin
+0579 Reuniclus — Idle Emmuffin
+0580 Ducklett — Idle baronessfaron
+0581 Swanna — Idle Katach314
+0582 Vanillite — Idle baronessfaron
+0583 Vanillish — Idle JFain
+0584 Vanilluxe — Idle baronessfaron
+0585 Deerling — Idle baronessfaron
+0586 Sawsbuck — Idle baronessfaron
+0587 Emolga — Idle baronessfaron
+0588 Karrablast — Idle Pink_no_tori / Pokejavi.
+0589 Escavalier — Idle JFain
+0590 Foongus — Idle JFain
+0591 Amoonguss — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/591.png
+0592 Frillish — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/592.png
+0593 Jellicent — Idle G〜
+0594 Alomomola — Idle baronessfaron / Inv3rse
+0595 Joltik — Idle baronessfaron
+0596 Galvantula — Idle JFain
+0597 Ferroseed — Idle G〜 / Emmuffin
+0598 Ferrothorn — Idle Top_Kec
+0599 Klink — Idle baronessfaron / stressparticles
+0600 Klang — Idle baronessfaron
+0601 Klinklang — Idle baronessfaron
+0602 Tynamo — Idle mosscoated
+0603 Eelektrik — Idle powercristal / Soulja / Emmuffin
+0604 Eelektross — Idle Soulja
+0605 Elgyem — Idle Limomon / Soulja
+0606 Beheeyem — Idle Soulja
+0607 Litwick — Idle Emmuffin
+0608 Lampent — Idle baronessfaron
+0609 Chandelure — Idle baronessfaron
+0610 Axew — Idle baronessfaron / G〜 / FrivolousAqua
+0611 Fraxure — Idle Top_Kec
+0612 Haxorus — Idle Pink_no_tori / baronessfaron / Deeshura
+0613 Cubchoo — Idle Emboarger
+0614 Beartic — Idle baronessfaron
+0615 Cryogonal — Idle baronessfaron
+0616 Shelmet — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/616.png
+0617 Accelgor — Idle Johanne2
+0618 Stunfisk — Idle Emmuffin
+0619 Mienfoo — Idle JFain
+0620 Mienshao — Idle baronessfaron
+0621 Druddigon — Idle baronessfaron
+0622 Golett — Idle Soulja
+0623 Golurk — Idle Soulja / baronessfaron
+0624 Pawniard — Idle baronessfaron
+0625 Bisharp — Idle Emmuffin
+0626 Bouffalant — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/626.png
+0627 Rufflet — Idle baronessfaron / ◥θ┴θ◤
+0628 Braviary — Idle Caitemis
+0629 Vullaby — Idle baronessfaron
+0630 Mandibuzz — Idle powercristal
+0631 Heatmor — Idle baronessfaron
+0632 Durant — Idle baronessfaron
+0633 Deino — Idle Jhony-Rex / Emboarger / Uni
+0634 Zweilous — Idle Pink_no_tori / baronessfaron
+0635 Hydreigon — Idle Top_Kec
+0636 Larvesta — Idle baronessfaron
+0637 Volcarona — Idle powercristal / pi3.14 / Soulja
+0638 Cobalion — Idle powercristal / Noo / Deeshura
+0639 Terrakion — Idle Emmuffin
+0640 Virizion — Idle baronessfaron
+0641 Tornadus — Idle Top_Kec
+0642 Thundurus — Idle Top_Kec
+0643 Reshiram — Idle Top_Kec
+0644 Zekrom — Idle Top_Kec
+0645 Landorus — Idle Top_Kec
+0646 Kyurem — Idle Emmuffin
+0647 Keldeo — Idle baronessfaron
+0648 Meloetta — Idle baronessfaron / Ariakyu
+0649 Genesect — Idle Emboarger
+0650 Chespin — Idle Emmuffin / G〜
+0651 Quilladin — Idle ◥θ┴θ◤ / baronessfaron / Soulja
+0652 Chesnaught — Idle Soulja
+0653 Fennekin — Idle Smalusion / Emmuffin
+0654 Braixen — Idle Emmuffin / baronessfaron
+0655 Delphox — Idle Jhony-Rex / Emmuffin
+0656 Froakie — Idle Emmuffin
+0657 Frogadier — Idle Caitemis
+0658 Greninja — Idle Jhony-Rex / Soulja
+0659 Bunnelby — Idle pi3.14 / baronessfaron
+0660 Diggersby — Idle pi3.14 / Soulja
+0661 Fletchling — Idle Axcel
+0662 Fletchinder — Idle Emmuffin / Soulja
+0663 Talonflame — Idle Michael12 / Soulja / Emmuffin
+0664 Scatterbug — Idle Riodise / baronessfaron
+0665 Spewpa — Idle Emmuffin / baronessfaron
+0666 Vivillon — Idle Emmuffin
+0667 Litleo — Idle Caitemis
+0668 Pyroar — Idle baronessfaron / ZoroarkDX
+0669 Flabébé — Idle baronessfaron
+0670 Floette — Idle baronessfaron
+0671 Florges — Idle baronessfaron
+0672 Skiddo — Idle TawnySoup
+0673 Gogoat — Idle JFain
+0674 Pancham — Idle baronessfaron
+0675 Pangoro — Idle Soulja
+0676 Furfrou — Idle baronessfaron
+0677 Espurr — Idle NeroIntruder
+0678 Meowstic — Idle NeroIntruder / Emmuffin
+0679 Honedge — Idle Emmuffin
+0680 Doublade — Idle Emmuffin
+0681 Aegislash — Idle Top_Kec
+0682 Spritzee — Idle baronessfaron
+0683 Aromatisse — Idle baronessfaron / stressparticles
+0684 Swirlix — Idle mixy:3
+0685 Slurpuff — Idle mixy:3
+0686 Inkay — Idle baronessfaron
+0687 Malamar — Idle Soulja / pi3.14 / JFain
+0688 Binacle — Idle Soulja
+0689 Barbaracle — Idle Soulja
+0690 Skrelp — Idle Top_Kec
+0691 Dragalge — Idle baronessfaron
+0692 Clauncher — Idle Jhony-Rex / baronessfaron
+0693 Clawitzer — Idle Pink_no_tori / baronessfaron
+0694 Helioptile — Idle Emmuffin / Leif
+0695 Heliolisk — Idle Emmuffin
+0696 Tyrunt — Idle NeroIntruder / baronessfaron / Tainted#3886
+0697 Tyrantrum — Idle Soulja / Jhony-Rex
+0698 Amaura — Idle Emmuffin
+0699 Aurorus — Idle Emmuffin
+0700 Sylveon — Idle baronessfaron
+0701 Hawlucha — Idle Emmuffin
+0702 Dedenne — Idle Inv3rse / baronessfaron
+0703 Carbink — Idle Caitemis
+0704 Goomy — Idle Emmuffin
+0705 Sliggoo — Idle NeroIntruder / Emmuffin
+0706 Goodra — Idle Emmuffin
+0707 Klefki — Idle ◥θ┴θ◤ / Emmuffin
+0708 Phantump — Idle Emmuffin / ShyStarryRain
+0709 Trevenant — Idle baronessfaron
+0710 Pumpkaboo — Idle baronessfaron
+0711 Gourgeist — Idle JFain / baronessfaron
+0712 Bergmite — Idle baronessfaron
+0713 Avalugg — Idle baronessfaron
+0714 Noibat — Idle JFain / Emboarger / G〜 / baronessfaron
+0715 Noivern — Idle Soulja / Top_Kec
+0716 Xerneas — Idle baronessfaron
+0717 Yveltal — Idle Deleca7755 / Top_Kec
+0718 Zygarde — Idle Soulja / Jhony-Rex / Emmuffin / Deeshura / DeltaL
+0719 Diancie — Idle Emmuffin
+0720 Hoopa — Idle programmedsleepstate
+0721 Volcanion — Idle Dejais
+0722 Rowlet — Idle Reimu\_needs\_$$$ / Emmuffin
+0723 Dartrix — Idle Reimu\_needs\_$$$
+0724 Decidueye — Idle Reimu\_needs\_$$$ / Audino
+0725 Litten — Idle Top_Kec
+0726 Torracat — Idle baronessfaron / ◥θ┴θ◤ / Kawaiitron
+0727 Incineroar — Idle avalancheman / G〜 / mixy:3 / JFain
+0728 Popplio — Idle ◥θ┴θ◤ / JFain
+0729 Brionne — Idle ◥θ┴θ◤ / baronessfaron
+0730 Primarina — Idle baronessfaron / ◥θ┴θ◤ / JFain
+0731 Pikipek — Idle FlowerSnek
+0732 Trumbeak — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/732.png
+0733 Toucannon — Idle G〜
+0734 Yungoos — Idle baronessfaron
+0735 Gumshoos — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/735.png
+0736 Grubbin — Idle Soulja
+0737 Charjabug — Idle Soulja
+0738 Vikavolt — Idle Soulja
+0739 Crabrawler — Idle Soulja
+0740 Crabominable — Idle Soulja
+0741 Oricorio — Idle baronessfaron
+0742 Cutiefly — Idle baronessfaron / Mitsubachi / Emmuffin
+0743 Ribombee — Idle baronessfaron
+0744 Rockruff — Idle baronessfaron
+0745 Lycanroc — Idle baronessfaron / Emmuffin / JFain
+0746 Wishiwashi — Idle baronessfaron
+0747 Mareanie — Idle baronessfaron
+0748 Toxapex — Idle baronessfaron
+0749 Mudbray — Idle Ichor / bwappi
+0750 Mudsdale — Idle bwappi
+0751 Dewpider — Idle Soulja
+0752 Araquanid — Idle Soulja
+0753 Fomantis — Idle Emmuffin
+0754 Lurantis — Idle baronessfaron
+0755 Morelull — Idle baronessfaron
+0756 Shiinotic — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/756.png
+0757 Salandit — Idle baronessfaron / Soulja
+0758 Salazzle — Idle Soulja
+0759 Stufful — Idle JFain
+0760 Bewear — Idle baronessfaron
+0761 Bounsweet — Idle baronessfaron
+0762 Steenee — Idle JFain
+0763 Tsareena — Idle baronessfaron
+0764 Comfey — Idle baronessfaron
+0765 Oranguru — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/765.png
+0766 Passimian — Idle baronessfaron
+0767 Wimpod — Idle Soulja
+0768 Golisopod — Idle Soulja / Michael12
+0769 Sandygast — Idle Emmuffin
+0770 Palossand — Idle baronessfaron
+0771 Pyukumuku — Idle G〜 / Soulja
+0772 Type: Null — Idle Top_Kec
+0773 Silvally — Idle Top_Kec
+0774 Minior — Idle baronessfaron
+0775 Komala — Idle Emmuffin
+0776 Turtonator — Idle Emmuffin
+0777 Togedemaru — Idle Emmuffin
+0778 Mimikyu — Idle baronessfaron
+0779 Bruxish — Idle baronessfaron
+0780 Drampa — Idle Emmuffin
+0781 Dhelmise — Idle baronessfaron
+0782 Jangmo-o — Idle Top_Kec / Soulja
+0783 Hakamo-o — Idle Top_Kec
+0784 Kommo-o — Idle Top_Kec
+0785 Tapu Koko — Idle baronessfaron
+0786 Tapu Lele — Idle baronessfaron
+0787 Tapu Bulu — Idle JFain
+0788 Tapu Fini — Idle JFain / baronessfaron
+0789 Cosmog — Idle Emboarger / Yari
+0790 Cosmoem — Idle baronessfaron
+0791 Solgaleo — Idle nataniel-sama
+0792 Lunala — Idle baronessfaron
+0793 Nihilego — Idle Emmuffin
+0794 Buzzwole — Idle Top_Kec / Soulja
+0795 Pheromosa — Idle baronessfaron / Emmuffin
+0796 Xurkitree — Idle Top_Kec
+0797 Celesteela — Idle Top_Kec
+0798 Kartana — Idle Top_Kec / Soulja
+0799 Guzzlord — Idle Top_Kec
+0800 Necrozma — Idle Jhony-Rex / Top_Kec / Deeshura
+0801 Magearna — Idle baronessfaron
+0802 Marshadow — Idle Dejais
+0803 Poipole — Idle Emboarger
+0804 Naganadel — Idle Top_Kec
+0805 Stakataka — Idle Top_Kec
+0806 Blacephalon — Idle Top_Kec
+0807 Zeraora — Idle Emmuffin / Caitemis
+0808 Meltan — Idle FlowerSnek
+0809 Melmetal — Idle Jhony-Rex / DeltaL / Soulja
+0810 Grookey — Idle bwappi / JFain
+0811 Thwackey — Idle baronessfaron
+0812 Rillaboom — Idle baronessfaron
+0813 Scorbunny — Idle NeroIntruder / Emmuffin
+0814 Raboot — Idle Emmuffin
+0815 Cinderace — Idle NeroIntruder
+0816 Sobble — Idle JFain / G〜 / baronessfaron
+0817 Drizzile — Idle JFain
+0818 Inteleon — Idle TawnySoup
+0819 Skwovet — Idle Jhony-Rex / Soulja
+0820 Greedent — Idle Jhony-Rex / Soulja
+0821 Rookidee — Idle Michael12 / Soulja / Caitemis
+0822 Corvisquire — Idle Emmuffin
+0823 Corviknight — Idle nataniel-sama / ◥θ┴θ◤ / G〜 / Soulja
+0824 Blipbug — Idle Soulja
+0825 Dottler — Idle Soulja
+0826 Orbeetle — Idle Jhony-Rex / Soulja
+0827 Nickit — Idle Top_Kec
+0828 Thievul — Idle Smalusion
+0829 Gossifleur — Idle baronessfaron
+0830 Eldegoss — Idle Top_Kec / Emmuffin
+0831 Wooloo — Idle Emmuffin / JFain
+0832 Dubwool — Idle Top_Kec
+0833 Chewtle — Idle nataniel-sama / Emmuffin / Soulja
+0834 Drednaw — Idle nataniel-sama / Soulja
+0835 Yamper — Idle RelicCipher / baronessfaron / Emmuffin
+0836 Boltund — Idle Top_Kec
+0837 Rolycoly — Idle baronessfaron
+0838 Carkol — Idle baronessfaron
+0839 Coalossal — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/839.png
+0840 Applin — Idle Emmuffin
+0841 Flapple — Idle JFain / Emmuffin
+0842 Appletun — Idle Emmuffin
+0843 Silicobra — Idle Soulja
+0844 Sandaconda — Idle Soulja
+0845 Cramorant — Idle G〜 / Emmuffin / Top_Kec
+0846 Arrokuda — Idle Jhony-Rex / Noo / Caitemis
+0847 Barraskewda — Idle Soulja
+0848 Toxel — Idle baronessfaron
+0849 Toxtricity — Idle baronessfaron
+0850 Sizzlipede — Idle Soulja
+0851 Centiskorch — Idle Soulja
+0852 Clobbopus — Idle Emmuffin / Uni
+0853 Grapploct — Idle Soulja
+0854 Sinistea — Idle baronessfaron
+0855 Polteageist — Idle JFain
+0856 Hatenna — Idle baronessfaron
+0857 Hattrem — Idle baronessfaron
+0858 Hatterene — Idle baronessfaron
+0859 Impidimp — Idle baronessfaron
+0860 Morgrem — Idle JFain / Soulja
+0861 Grimmsnarl — Idle baronessfaron
+0862 Obstagoon — Idle baronessfaron
+0863 Perrserker — Idle Johanne2
+0864 Cursola — Idle JFain
+0865 Sirfetch’d — Idle baronessfaron
+0866 Mr. Rime — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/866.png
+0867 Runerigus — Idle Top_Kec
+0868 Milcery — Idle Riodise
+0869 Alcremie — Idle Emmuffin
+0870 Falinks — Idle ◥θ┴θ◤
+0871 Pincurchin — Idle Michael12 / Shadowcrafts
+0872 Snom — Idle JFain / ◥θ┴θ◤
+0873 Frosmoth — Idle Jhony-Rex / Caitemis / Emmuffin
+0874 Stonjourner — Idle baronessfaron / Emmuffin
+0875 Eiscue — Idle baronessfaron
+0876 Indeedee — Idle JFain
+0877 Morpeko — Idle Emmuffin / Uni
+0878 Cufant — Idle Emmuffin
+0879 Copperajah — Idle nataniel-sama / Emmuffin
+0880 Dracozolt — Idle Soulja
+0881 Arctozolt — Idle Soulja
+0882 Dracovish — Idle baronessfaron / JFain
+0883 Arctovish — Idle Soulja
+0884 Duraludon — Idle Soulja
+0885 Dreepy — Idle Jhony-Rex / Caitemis
+0886 Drakloak — Idle Jhony-Rex / Caitemis
+0887 Dragapult — Idle Emmuffin
+0888 Zacian — Idle baronessfaron
+0889 Zamazenta — Idle FerMrack / DeltaL
+0890 Eternatus — Idle Soulja
+0891 Kubfu — Idle Top_Kec
+0892 Urshifu — Idle baronessfaron
+0893 Zarude — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/893.png
+0894 Regieleki — Idle baronessfaron
+0895 Regidrago — Idle baronessfaron
+0896 Glastrier — Idle JFain
+0897 Spectrier — Idle baronessfaron
+0898 Calyrex — Idle FerMrack / DeltaL
+0899 Wyrdeer — Idle VOID
+0900 Kleavor — Idle Soulja
+0901 Ursaluna — Idle Emmuffin / baronessfaron
+0902 Basculegion — Idle Soulja
+0903 Sneasler — Idle Soulja
+0904 Overqwil — Idle JFain
+0905 Enamorus — Idle baronessfaron
+0906 Sprigatito — Idle Emmuffin / baronessfaron
+0907 Floragato — Idle ◥θ┴θ◤ / Soulja
+0908 Meowscarada — Idle LazerBlitz / JFain
+0909 Fuecoco — Idle JFain / G〜 / Caitemis
+0910 Crocalor — Idle Soulja / pi3.14
+0911 Skeledirge — Idle Soulja / pi3.14
+0912 Quaxly — Idle JFain / NickOnimura
+0913 Quaxwell — Idle Emmuffin
+0914 Quaquaval — Idle Top_Kec
+0915 Lechonk — Idle Emboarger
+0916 Oinkologne — Idle DavKriz
+0917 Tarountula — Idle G〜
+0918 Spidops — Idle baronessfaron
+0919 Nymble — Idle JFain
+0920 Lokix — Idle Soulja
+0921 Pawmi — Idle ShyStarryRain / JFain
+0922 Pawmo — Idle ShyStarryRain
+0923 Pawmot — Idle baronessfaron
+0924 Tandemaus — Idle baronessfaron
+0925 Maushold — Idle baronessfaron
+0926 Fidough — Idle Emmuffin
+0927 Dachsbun — Idle baronessfaron
+0928 Smoliv — Idle Emmuffin
+0929 Dolliv — Idle G〜
+0930 Arboliva — Idle JFain / pi3.14
+0931 Squawkabilly — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/931.png
+0932 Nacli — Idle DavKriz / baronessfaron
+0933 Naclstack — Idle Soulja / baronessfaron
+0934 Garganacl — Idle baronessfaron
+0935 Charcadet — Idle Emmuffin
+0936 Armarouge — Idle Soulja
+0937 Ceruledge — Idle baronessfaron
+0938 Tadbulb — Idle Inv3rse / Soulja
+0939 Bellibolt — Idle G〜
+0940 Wattrel — Idle Soulja / DavKriz
+0941 Kilowattrel — Idle Soulja / DavKriz
+0942 Maschiff — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/942.png
+0943 Mabosstiff — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/943.png
+0944 Shroodle — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/944.png
+0945 Grafaiai — Idle G〜
+0946 Bramblin — Idle Johanne2
+0947 Brambleghast — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/947.png
+0948 Toedscool — Idle pi3.14 / Gelius
+0949 Toedscruel — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/949.png
+0950 Klawf — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/950.png
+0951 Capsakid — Idle pi3.14 / Soulja
+0952 Scovillain — Idle pi3.14 / Soulja / baronessfaron
+0953 Rellor — Idle Johanne2
+0954 Rabsca — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/954.png
+0955 Flittle — Idle Emmuffin
+0956 Espathra — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/956.png
+0957 Tinkatink — Idle JFain
+0958 Tinkatuff — Idle JFain
+0959 Tinkaton — Idle Emmuffin
+0960 Wiglett — Idle Limomon
+0961 Wugtrio — Idle baronessfaron
+0962 Bombirdier — Idle JFain
+0963 Finizen — Idle baronessfaron
+0964 Palafin — Idle baronessfaron
+0965 Varoom — Idle Soulja
+0966 Revavroom — Idle Soulja
+0967 Cyclizar — Idle baronessfaron
+0968 Orthworm — Idle Soulja / DavKriz / baronessfaron
+0969 Glimmet — Idle G〜
+0970 Glimmora — Idle G〜
+0971 Greavard — Idle pi3.14 / baronessfaron
+0972 Houndstone — Idle baronessfaron
+0973 Flamigo — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/973.png
+0974 Cetoddle — Idle pi3.14 / DeltaL
+0975 Cetitan — Idle pi3.14 / DeltaL / Soulja
+0976 Veluza — Idle FlowerSnek
+0977 Dondozo — Idle Soulja
+0978 Tatsugiri — Idle Emmuffin
+0979 Annihilape — Idle Top_Kec
+0980 Clodsire — Idle Katach314
+0981 Farigiraf — Idle Top_Kec
+0982 Dudunsparce — Idle pi3.14 / baronessfaron
+0983 Kingambit — Idle Top_Kec
+0984 Great Tusk — Idle G〜 / Soulja
+0985 Scream Tail — Idle baronessfaron
+0986 Brute Bonnet — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/986.png
+0987 Flutter Mane — Idle baronessfaron
+0988 Slither Wing — Idle Soulja / baronessfaron
+0989 Sandy Shocks — Idle Soulja / G〜
+0990 Iron Treads — Idle G〜
+0991 Iron Bundle — Idle JFain
+0992 Iron Hands — Idle pi3.14 / Soulja
+0993 Iron Jugulis — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/993.png
+0994 Iron Moth — Idle pi3.14 / Soulja
+0995 Iron Thorns — Idle Soulja
+0996 Frigibax — Idle Soulja / pi3.14 / Inv3rse
+0997 Arctibax — Idle Soulja / pi3.14
+0998 Baxcalibur — Idle Soulja / pi3.14
+0999 Gimmighoul — Idle G〜
+1000 Gholdengo — Idle baronessfaron / G〜
+1001 Wo-Chien — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1001.png
+1002 Chien-Pao — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1002.png
+1003 Ting-Lu — Idle pi3.14 / DeltaL
+1004 Chi-Yu — Idle pi3.14 / DeltaL
+1005 Roaring Moon — Idle FerMrack / Soulja / pi3.14
+1006 Iron Valiant — Idle Emmuffin
+1007 Koraidon — Idle baronessfaron
+1008 Miraidon — Idle Top_Kec
+1009 Walking Wake — Idle baronessfaron / G〜 / Soulja
+1010 Iron Leaves — Idle pi3.14 / Emmuffin
+1011 Dipplin — Idle Soulja
+1012 Poltchageist — Idle Shadowcrafts / Emmuffin
+1013 Sinistcha — Idle Shadowcrafts / Emmuffin
+1014 Okidogi — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1014.png
+1015 Munkidori — Idle JFain
+1016 Fezandipiti — Idle Emmuffin
+1017 Ogerpon — Idle baronessfaron
+1018 Archaludon — Idle Soulja
+1019 Hydrapple — Idle Soulja / Emmuffin
+1020 Gouging Fire — Idle G〜
+1021 Raging Bolt — Idle Michael12 / pi3.14 / Caitemis
+1022 Iron Boulder — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1022.png
+1023 Iron Crown — PokeAPI front https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1023.png
+1024 Terapagos — Idle G〜
+1025 Pecharunt — Idle G〜

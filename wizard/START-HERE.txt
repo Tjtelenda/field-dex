@@ -1,0 +1,37 @@
+FIELD DEX / INFO TOUR • Installer preview
+Windows, macOS or Linux desktop. Use a current Chrome or Edge browser.
+Extract everything first. Right-click Install.html and open with Chrome or Edge.
+No server, Python, account, browser extension or application install required.
+This release has simulated flash tests only. Keep your backup even after success.
+
+1. Charge the original AIPI Lite. Close any serial monitors. Attach one board with a data cable.
+2. Choose device. Select USB JTAG/serial debug unit. Allow access. The screen may go dark.
+3. Wait for checks. Unknown bootloaders, models, protected flash or different layouts stop here.
+4. Choose Save recovery file. Use a NEW filename on a private local disk, outside synced folders.
+   This backup contains device-specific software and may contain personal data. Never distribute it.
+5. Select Install Field Dex. Leave the window open, computer awake and cable attached.
+   The tool verifies every written file, then requests a reset. Allow several minutes.
+6. Look for the professor on a fresh installation. L moves and R selects. After your first
+   partner, L skips or R starts Info Tour. Existing Voice Lab profiles go to Home.
+   Open National Dex and tap R twice for Find by name.
+
+Supported paths only
+• Factory Muse in OTA0 with the known bootloader, exact active table and original selector,
+  unused alternate app, archive, saves and speech ranges. This removes Muse and clears
+  OTA0 including the future voice area. No bootloader, NVS, factory identity or table writes.
+• Matching Voice Lab, App Menus or Info Tour edition with identical assets. App only. Saves and voice patterns remain.
+• Current Info Tour returns without writing. Other revisions are deliberately unsupported.
+
+Troubleshooting
+If no device appears, wake it, use a direct USB data cable and close competing tools.
+Linux needs permission to open the serial port. Managed browsers may block device access.
+If checks stop before writing, reconnect or power cycle. For an interrupted write or bad
+startup reopen Install.html, choose Restore backup, select the original .fdx and reconnect
+the same device in download mode. Use only your own unmodified backup. Checksums detect
+corruption, not malicious files. Restore rewrites the backed-up regions and verifies them.
+A factory restore removes the Dex software and voice patterns but does not erase later saves
+or undo changes in NVS. This is not a whole-device factory reset. If USB no longer enumerates,
+stop and seek hardware support. Do not use a generic erase or flash-all operation.
+
+This is an unofficial noncommercial fan project. See credits and licenses. Code and asset
+permissions differ. Check redistribution rights before sharing, especially game art and audio.

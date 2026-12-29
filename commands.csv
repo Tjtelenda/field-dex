@@ -1,0 +1,2850 @@
+bank,local_id,phrase,action_or_dex
+1,1,bulbasaur,1
+1,2,bulba sore,1
+1,3,ivysaur,2
+1,4,ivy sore,2
+1,5,venusaur,3
+1,6,venus sore,3
+1,7,charmander,4
+1,8,char man der,4
+1,9,charmeleon,5
+1,10,char million,5
+1,11,charizard,6
+1,12,char iz ard,6
+1,13,squirtle,7
+1,14,squirt all,7
+1,15,wartortle,8
+1,16,war turtle,8
+1,17,blastoise,9
+1,18,blast toys,9
+1,19,caterpie,10
+1,20,metapod,11
+1,21,butterfree,12
+1,22,weedle,13
+1,23,kakuna,14
+1,24,beedrill,15
+1,25,pidgey,16
+1,26,pidgeotto,17
+1,27,pidgeot,18
+1,28,rattata,19
+1,29,raticate,20
+1,30,spearow,21
+1,31,fearow,22
+1,32,ekans,23
+1,33,arbok,24
+1,34,pikachu,25
+1,35,pea ka chew,25
+1,36,raichu,26
+1,37,rye chew,26
+1,38,sandshrew,27
+1,39,sandslash,28
+1,40,nidoran female,29
+1,41,nidorina,30
+1,42,nidoqueen,31
+1,43,nidoran male,32
+1,44,nidorino,33
+1,45,nidoking,34
+1,46,clefairy,35
+1,47,clefable,36
+1,48,vulpix,37
+1,49,ninetales,38
+1,50,jigglypuff,39
+1,51,jiggly puff,39
+1,52,wigglytuff,40
+1,53,zubat,41
+1,54,golbat,42
+1,55,oddish,43
+1,56,gloom,44
+1,57,vileplume,45
+1,58,paras,46
+1,59,parasect,47
+1,60,venonat,48
+1,61,venomoth,49
+1,62,diglett,50
+1,63,dugtrio,51
+1,64,meowth,52
+1,65,meow th,52
+1,66,persian,53
+1,67,psyduck,54
+1,68,sigh duck,54
+1,69,golduck,55
+1,70,mankey,56
+1,71,primeape,57
+1,72,growlithe,58
+1,73,arcanine,59
+1,74,poliwag,60
+1,75,poliwhirl,61
+1,76,poliwrath,62
+1,77,abra,63
+1,78,kadabra,64
+1,79,alakazam,65
+1,80,machop,66
+1,81,machoke,67
+1,82,machamp,68
+1,83,bellsprout,69
+1,84,weepinbell,70
+1,85,victreebel,71
+1,86,tentacool,72
+1,87,tentacruel,73
+1,88,geodude,74
+1,89,graveler,75
+1,90,golem,76
+1,91,ponyta,77
+1,92,rapidash,78
+1,93,slowpoke,79
+1,94,slowbro,80
+1,95,magnemite,81
+1,96,magneton,82
+1,97,far fetched,83
+1,98,doduo,84
+1,99,dodrio,85
+1,100,seel,86
+1,101,dewgong,87
+1,102,grimer,88
+1,103,muk,89
+1,104,shellder,90
+1,105,cloyster,91
+1,106,gastly,92
+1,107,haunter,93
+1,108,gengar,94
+1,109,gang gar,94
+1,110,onix,95
+1,111,onyx,95
+1,112,drowzee,96
+1,113,hypno,97
+1,114,krabby,98
+1,115,kingler,99
+1,116,voltorb,100
+1,117,electrode,101
+1,118,exeggcute,102
+1,119,exeggutor,103
+1,120,cubone,104
+1,121,marowak,105
+1,122,hitmonlee,106
+1,123,hitmonchan,107
+1,124,lickitung,108
+1,125,koffing,109
+1,126,weezing,110
+1,127,rhyhorn,111
+1,128,rhydon,112
+1,129,chansey,113
+1,130,tangela,114
+1,131,kangaskhan,115
+1,132,horsea,116
+1,133,seadra,117
+1,134,goldeen,118
+1,135,seaking,119
+1,136,staryu,120
+1,137,starmie,121
+1,138,mister mime,122
+1,139,scyther,123
+1,140,jynx,124
+1,141,electabuzz,125
+1,142,magmar,126
+1,143,pinsir,127
+1,144,tauros,128
+1,145,magikarp,129
+1,146,magic carp,129
+1,147,gyarados,130
+1,148,gary dose,130
+1,149,lapras,131
+1,150,ditto,132
+1,151,eevee,133
+1,152,ee vee,133
+1,153,vaporeon,134
+1,154,jolteon,135
+1,155,flareon,136
+1,156,porygon,137
+1,157,omanyte,138
+1,158,omastar,139
+1,159,kabuto,140
+1,160,kabutops,141
+1,161,aerodactyl,142
+1,162,snorlax,143
+1,163,snore lax,143
+1,164,articuno,144
+1,165,zapdos,145
+1,166,moltres,146
+1,167,dratini,147
+1,168,dragonair,148
+1,169,dragonite,149
+1,170,dragon night,149
+1,171,mewtwo,150
+1,172,mew two,150
+1,173,mew,151
+1,174,next entry,1100
+1,175,previous entry,1101
+1,176,play cry,1102
+1,177,show stats,1103
+1,178,show profile,1104
+1,179,show family,1105
+1,180,show weakness,1106
+1,181,show entry,1107
+1,182,next generation,1108
+1,183,previous generation,1109
+1,184,number search,1110
+1,185,quiet mode,1111
+1,186,sound on,1112
+1,187,help,1113
+1,188,repeat cry,1114
+1,189,generation one,1115
+1,190,generation two,1116
+1,191,generation three,1117
+1,192,generation four,1118
+1,193,generation five,1119
+1,194,generation six,1120
+1,195,generation seven,1121
+1,196,generation eight,1122
+1,197,generation nine,1123
+1,198,zero,1124
+1,199,one,1125
+1,200,two,1126
+1,201,three,1127
+1,202,four,1128
+1,203,five,1129
+1,204,six,1130
+1,205,seven,1131
+1,206,eight,1132
+1,207,nine,1133
+1,208,look up,1134
+1,209,clear number,1135
+1,210,cancel,1136
+1,211,next page,1137
+1,212,first entry,1138
+1,213,surprise me,1139
+1,214,volume up,1140
+1,215,volume down,1141
+1,216,back,1142
+1,217,what is good against bulbasaur,2001
+1,218,what is good against bulba sore,2001
+1,219,what is good against ivysaur,2002
+1,220,what is good against ivy sore,2002
+1,221,what is good against venusaur,2003
+1,222,what is good against venus sore,2003
+1,223,what is good against charmander,2004
+1,224,what is good against char man der,2004
+1,225,what is good against charmeleon,2005
+1,226,what is good against char million,2005
+1,227,what is good against charizard,2006
+1,228,what is good against char iz ard,2006
+1,229,what is good against squirtle,2007
+1,230,what is good against squirt all,2007
+1,231,what is good against wartortle,2008
+1,232,what is good against war turtle,2008
+1,233,what is good against blastoise,2009
+1,234,what is good against blast toys,2009
+1,235,what is good against caterpie,2010
+1,236,what is good against metapod,2011
+1,237,what is good against butterfree,2012
+1,238,what is good against weedle,2013
+1,239,what is good against kakuna,2014
+1,240,what is good against beedrill,2015
+1,241,what is good against pidgey,2016
+1,242,what is good against pidgeotto,2017
+1,243,what is good against pidgeot,2018
+1,244,what is good against rattata,2019
+1,245,what is good against raticate,2020
+1,246,what is good against spearow,2021
+1,247,what is good against fearow,2022
+1,248,what is good against ekans,2023
+1,249,what is good against arbok,2024
+1,250,what is good against pikachu,2025
+1,251,what is good against pea ka chew,2025
+1,252,what is good against raichu,2026
+1,253,what is good against rye chew,2026
+1,254,what is good against sandshrew,2027
+1,255,what is good against sandslash,2028
+1,256,what is good against nidoran female,2029
+1,257,what is good against nidorina,2030
+1,258,what is good against nidoqueen,2031
+1,259,what is good against nidoran male,2032
+1,260,what is good against nidorino,2033
+1,261,what is good against nidoking,2034
+1,262,what is good against clefairy,2035
+1,263,what is good against clefable,2036
+1,264,what is good against vulpix,2037
+1,265,what is good against ninetales,2038
+1,266,what is good against jigglypuff,2039
+1,267,what is good against jiggly puff,2039
+1,268,what is good against wigglytuff,2040
+1,269,what is good against zubat,2041
+1,270,what is good against golbat,2042
+1,271,what is good against oddish,2043
+1,272,what is good against gloom,2044
+1,273,what is good against vileplume,2045
+1,274,what is good against paras,2046
+1,275,what is good against parasect,2047
+1,276,what is good against venonat,2048
+1,277,what is good against venomoth,2049
+1,278,what is good against diglett,2050
+1,279,what is good against dugtrio,2051
+1,280,what is good against meowth,2052
+1,281,what is good against meow th,2052
+1,282,what is good against persian,2053
+1,283,what is good against psyduck,2054
+1,284,what is good against sigh duck,2054
+1,285,what is good against golduck,2055
+1,286,what is good against mankey,2056
+1,287,what is good against primeape,2057
+1,288,what is good against growlithe,2058
+1,289,what is good against arcanine,2059
+1,290,what is good against poliwag,2060
+1,291,what is good against poliwhirl,2061
+1,292,what is good against poliwrath,2062
+1,293,what is good against abra,2063
+1,294,what is good against kadabra,2064
+1,295,what is good against alakazam,2065
+1,296,what is good against machop,2066
+1,297,what is good against machoke,2067
+1,298,what is good against machamp,2068
+1,299,what is good against bellsprout,2069
+1,300,what is good against weepinbell,2070
+1,301,what is good against victreebel,2071
+1,302,what is good against tentacool,2072
+1,303,what is good against tentacruel,2073
+1,304,what is good against geodude,2074
+1,305,what is good against graveler,2075
+1,306,what is good against golem,2076
+1,307,what is good against ponyta,2077
+1,308,what is good against rapidash,2078
+1,309,what is good against slowpoke,2079
+1,310,what is good against slowbro,2080
+1,311,what is good against magnemite,2081
+1,312,what is good against magneton,2082
+1,313,what is good against far fetched,2083
+1,314,what is good against doduo,2084
+1,315,what is good against dodrio,2085
+1,316,what is good against seel,2086
+1,317,what is good against dewgong,2087
+1,318,what is good against grimer,2088
+1,319,what is good against muk,2089
+1,320,what is good against shellder,2090
+1,321,what is good against cloyster,2091
+1,322,what is good against gastly,2092
+1,323,what is good against haunter,2093
+1,324,what is good against gengar,2094
+1,325,what is good against gang gar,2094
+1,326,what is good against onix,2095
+1,327,what is good against onyx,2095
+1,328,what is good against drowzee,2096
+1,329,what is good against hypno,2097
+1,330,what is good against krabby,2098
+1,331,what is good against kingler,2099
+1,332,what is good against voltorb,2100
+1,333,what is good against electrode,2101
+1,334,what is good against exeggcute,2102
+1,335,what is good against exeggutor,2103
+1,336,what is good against cubone,2104
+1,337,what is good against marowak,2105
+1,338,what is good against hitmonlee,2106
+1,339,what is good against hitmonchan,2107
+1,340,what is good against lickitung,2108
+1,341,what is good against koffing,2109
+1,342,what is good against weezing,2110
+1,343,what is good against rhyhorn,2111
+1,344,what is good against rhydon,2112
+1,345,what is good against chansey,2113
+1,346,what is good against tangela,2114
+1,347,what is good against kangaskhan,2115
+1,348,what is good against horsea,2116
+1,349,what is good against seadra,2117
+1,350,what is good against goldeen,2118
+1,351,what is good against seaking,2119
+1,352,what is good against staryu,2120
+1,353,what is good against starmie,2121
+1,354,what is good against mister mime,2122
+1,355,what is good against scyther,2123
+1,356,what is good against jynx,2124
+1,357,what is good against electabuzz,2125
+1,358,what is good against magmar,2126
+1,359,what is good against pinsir,2127
+1,360,what is good against tauros,2128
+1,361,what is good against magikarp,2129
+1,362,what is good against magic carp,2129
+1,363,what is good against gyarados,2130
+1,364,what is good against gary dose,2130
+1,365,what is good against lapras,2131
+1,366,what is good against ditto,2132
+1,367,what is good against eevee,2133
+1,368,what is good against ee vee,2133
+1,369,what is good against vaporeon,2134
+1,370,what is good against jolteon,2135
+1,371,what is good against flareon,2136
+1,372,what is good against porygon,2137
+1,373,what is good against omanyte,2138
+1,374,what is good against omastar,2139
+1,375,what is good against kabuto,2140
+1,376,what is good against kabutops,2141
+1,377,what is good against aerodactyl,2142
+1,378,what is good against snorlax,2143
+1,379,what is good against snore lax,2143
+1,380,what is good against articuno,2144
+1,381,what is good against zapdos,2145
+1,382,what is good against moltres,2146
+1,383,what is good against dratini,2147
+1,384,what is good against dragonair,2148
+1,385,what is good against dragonite,2149
+1,386,what is good against dragon night,2149
+1,387,what is good against mewtwo,2150
+1,388,what is good against mew two,2150
+1,389,what is good against mew,2151
+1,390,type mode,3500
+2,1,chikorita,152
+2,2,chick oh ree ta,152
+2,3,bayleef,153
+2,4,meganium,154
+2,5,cyndaquil,155
+2,6,sin da quill,155
+2,7,quilava,156
+2,8,typhlosion,157
+2,9,totodile,158
+2,10,toe toe dial,158
+2,11,croconaw,159
+2,12,feraligatr,160
+2,13,sentret,161
+2,14,furret,162
+2,15,hoothoot,163
+2,16,noctowl,164
+2,17,ledyba,165
+2,18,ledian,166
+2,19,spinarak,167
+2,20,ariados,168
+2,21,crobat,169
+2,22,chinchou,170
+2,23,lanturn,171
+2,24,pichu,172
+2,25,cleffa,173
+2,26,igglybuff,174
+2,27,togepi,175
+2,28,toe guh pee,175
+2,29,togetic,176
+2,30,natu,177
+2,31,xatu,178
+2,32,mareep,179
+2,33,flaaffy,180
+2,34,ampharos,181
+2,35,bellossom,182
+2,36,marill,183
+2,37,azumarill,184
+2,38,sudowoodo,185
+2,39,politoed,186
+2,40,hoppip,187
+2,41,skiploom,188
+2,42,jumpluff,189
+2,43,aipom,190
+2,44,sunkern,191
+2,45,sunflora,192
+2,46,yanma,193
+2,47,wooper,194
+2,48,quagsire,195
+2,49,espeon,196
+2,50,umbreon,197
+2,51,um bree on,197
+2,52,murkrow,198
+2,53,slowking,199
+2,54,misdreavus,200
+2,55,unown,201
+2,56,wobbuffet,202
+2,57,girafarig,203
+2,58,pineco,204
+2,59,forretress,205
+2,60,dunsparce,206
+2,61,gligar,207
+2,62,steelix,208
+2,63,snubbull,209
+2,64,granbull,210
+2,65,qwilfish,211
+2,66,scizor,212
+2,67,shuckle,213
+2,68,heracross,214
+2,69,sneasel,215
+2,70,teddiursa,216
+2,71,ursaring,217
+2,72,slugma,218
+2,73,magcargo,219
+2,74,swinub,220
+2,75,piloswine,221
+2,76,corsola,222
+2,77,remoraid,223
+2,78,octillery,224
+2,79,delibird,225
+2,80,mantine,226
+2,81,skarmory,227
+2,82,houndour,228
+2,83,houndoom,229
+2,84,kingdra,230
+2,85,phanpy,231
+2,86,donphan,232
+2,87,porygon two,233
+2,88,stantler,234
+2,89,smeargle,235
+2,90,tyrogue,236
+2,91,hitmontop,237
+2,92,smoochum,238
+2,93,elekid,239
+2,94,magby,240
+2,95,miltank,241
+2,96,blissey,242
+2,97,raikou,243
+2,98,entei,244
+2,99,suicune,245
+2,100,larvitar,246
+2,101,pupitar,247
+2,102,tyranitar,248
+2,103,lugia,249
+2,104,loo gee uh,249
+2,105,ho oh,250
+2,106,celebi,251
+2,107,next entry,1100
+2,108,previous entry,1101
+2,109,play cry,1102
+2,110,show stats,1103
+2,111,show profile,1104
+2,112,show family,1105
+2,113,show weakness,1106
+2,114,show entry,1107
+2,115,next generation,1108
+2,116,previous generation,1109
+2,117,number search,1110
+2,118,quiet mode,1111
+2,119,sound on,1112
+2,120,help,1113
+2,121,repeat cry,1114
+2,122,generation one,1115
+2,123,generation two,1116
+2,124,generation three,1117
+2,125,generation four,1118
+2,126,generation five,1119
+2,127,generation six,1120
+2,128,generation seven,1121
+2,129,generation eight,1122
+2,130,generation nine,1123
+2,131,zero,1124
+2,132,one,1125
+2,133,two,1126
+2,134,three,1127
+2,135,four,1128
+2,136,five,1129
+2,137,six,1130
+2,138,seven,1131
+2,139,eight,1132
+2,140,nine,1133
+2,141,look up,1134
+2,142,clear number,1135
+2,143,cancel,1136
+2,144,next page,1137
+2,145,first entry,1138
+2,146,surprise me,1139
+2,147,volume up,1140
+2,148,volume down,1141
+2,149,back,1142
+2,150,what is good against chikorita,2152
+2,151,what is good against chick oh ree ta,2152
+2,152,what is good against bayleef,2153
+2,153,what is good against meganium,2154
+2,154,what is good against cyndaquil,2155
+2,155,what is good against sin da quill,2155
+2,156,what is good against quilava,2156
+2,157,what is good against typhlosion,2157
+2,158,what is good against totodile,2158
+2,159,what is good against toe toe dial,2158
+2,160,what is good against croconaw,2159
+2,161,what is good against feraligatr,2160
+2,162,what is good against sentret,2161
+2,163,what is good against furret,2162
+2,164,what is good against hoothoot,2163
+2,165,what is good against noctowl,2164
+2,166,what is good against ledyba,2165
+2,167,what is good against ledian,2166
+2,168,what is good against spinarak,2167
+2,169,what is good against ariados,2168
+2,170,what is good against crobat,2169
+2,171,what is good against chinchou,2170
+2,172,what is good against lanturn,2171
+2,173,what is good against pichu,2172
+2,174,what is good against cleffa,2173
+2,175,what is good against igglybuff,2174
+2,176,what is good against togepi,2175
+2,177,what is good against toe guh pee,2175
+2,178,what is good against togetic,2176
+2,179,what is good against natu,2177
+2,180,what is good against xatu,2178
+2,181,what is good against mareep,2179
+2,182,what is good against flaaffy,2180
+2,183,what is good against ampharos,2181
+2,184,what is good against bellossom,2182
+2,185,what is good against marill,2183
+2,186,what is good against azumarill,2184
+2,187,what is good against sudowoodo,2185
+2,188,what is good against politoed,2186
+2,189,what is good against hoppip,2187
+2,190,what is good against skiploom,2188
+2,191,what is good against jumpluff,2189
+2,192,what is good against aipom,2190
+2,193,what is good against sunkern,2191
+2,194,what is good against sunflora,2192
+2,195,what is good against yanma,2193
+2,196,what is good against wooper,2194
+2,197,what is good against quagsire,2195
+2,198,what is good against espeon,2196
+2,199,what is good against umbreon,2197
+2,200,what is good against um bree on,2197
+2,201,what is good against murkrow,2198
+2,202,what is good against slowking,2199
+2,203,what is good against misdreavus,2200
+2,204,what is good against unown,2201
+2,205,what is good against wobbuffet,2202
+2,206,what is good against girafarig,2203
+2,207,what is good against pineco,2204
+2,208,what is good against forretress,2205
+2,209,what is good against dunsparce,2206
+2,210,what is good against gligar,2207
+2,211,what is good against steelix,2208
+2,212,what is good against snubbull,2209
+2,213,what is good against granbull,2210
+2,214,what is good against qwilfish,2211
+2,215,what is good against scizor,2212
+2,216,what is good against shuckle,2213
+2,217,what is good against heracross,2214
+2,218,what is good against sneasel,2215
+2,219,what is good against teddiursa,2216
+2,220,what is good against ursaring,2217
+2,221,what is good against slugma,2218
+2,222,what is good against magcargo,2219
+2,223,what is good against swinub,2220
+2,224,what is good against piloswine,2221
+2,225,what is good against corsola,2222
+2,226,what is good against remoraid,2223
+2,227,what is good against octillery,2224
+2,228,what is good against delibird,2225
+2,229,what is good against mantine,2226
+2,230,what is good against skarmory,2227
+2,231,what is good against houndour,2228
+2,232,what is good against houndoom,2229
+2,233,what is good against kingdra,2230
+2,234,what is good against phanpy,2231
+2,235,what is good against donphan,2232
+2,236,what is good against porygon two,2233
+2,237,what is good against stantler,2234
+2,238,what is good against smeargle,2235
+2,239,what is good against tyrogue,2236
+2,240,what is good against hitmontop,2237
+2,241,what is good against smoochum,2238
+2,242,what is good against elekid,2239
+2,243,what is good against magby,2240
+2,244,what is good against miltank,2241
+2,245,what is good against blissey,2242
+2,246,what is good against raikou,2243
+2,247,what is good against entei,2244
+2,248,what is good against suicune,2245
+2,249,what is good against larvitar,2246
+2,250,what is good against pupitar,2247
+2,251,what is good against tyranitar,2248
+2,252,what is good against lugia,2249
+2,253,what is good against loo gee uh,2249
+2,254,what is good against ho oh,2250
+2,255,what is good against celebi,2251
+2,256,type mode,3500
+3,1,treecko,252
+3,2,tree co,252
+3,3,grovyle,253
+3,4,sceptile,254
+3,5,torchic,255
+3,6,torch chick,255
+3,7,combusken,256
+3,8,blaziken,257
+3,9,mudkip,258
+3,10,mud kip,258
+3,11,marshtomp,259
+3,12,swampert,260
+3,13,poochyena,261
+3,14,mightyena,262
+3,15,zigzagoon,263
+3,16,linoone,264
+3,17,wurmple,265
+3,18,silcoon,266
+3,19,beautifly,267
+3,20,cascoon,268
+3,21,dustox,269
+3,22,lotad,270
+3,23,lombre,271
+3,24,ludicolo,272
+3,25,seedot,273
+3,26,nuzleaf,274
+3,27,shiftry,275
+3,28,taillow,276
+3,29,swellow,277
+3,30,wingull,278
+3,31,pelipper,279
+3,32,ralts,280
+3,33,kirlia,281
+3,34,gardevoir,282
+3,35,guard eh voir,282
+3,36,surskit,283
+3,37,masquerain,284
+3,38,shroomish,285
+3,39,breloom,286
+3,40,slakoth,287
+3,41,vigoroth,288
+3,42,slaking,289
+3,43,nincada,290
+3,44,ninjask,291
+3,45,shedinja,292
+3,46,whismur,293
+3,47,loudred,294
+3,48,exploud,295
+3,49,makuhita,296
+3,50,hariyama,297
+3,51,azurill,298
+3,52,nosepass,299
+3,53,skitty,300
+3,54,delcatty,301
+3,55,sableye,302
+3,56,mawile,303
+3,57,aron,304
+3,58,lairon,305
+3,59,aggron,306
+3,60,meditite,307
+3,61,medicham,308
+3,62,electrike,309
+3,63,manectric,310
+3,64,plusle,311
+3,65,minun,312
+3,66,volbeat,313
+3,67,illumise,314
+3,68,roselia,315
+3,69,gulpin,316
+3,70,swalot,317
+3,71,carvanha,318
+3,72,sharpedo,319
+3,73,wailmer,320
+3,74,wailord,321
+3,75,numel,322
+3,76,camerupt,323
+3,77,torkoal,324
+3,78,spoink,325
+3,79,grumpig,326
+3,80,spinda,327
+3,81,trapinch,328
+3,82,vibrava,329
+3,83,flygon,330
+3,84,cacnea,331
+3,85,cacturne,332
+3,86,swablu,333
+3,87,altaria,334
+3,88,zangoose,335
+3,89,seviper,336
+3,90,lunatone,337
+3,91,solrock,338
+3,92,barboach,339
+3,93,whiscash,340
+3,94,corphish,341
+3,95,crawdaunt,342
+3,96,baltoy,343
+3,97,claydol,344
+3,98,lileep,345
+3,99,cradily,346
+3,100,anorith,347
+3,101,armaldo,348
+3,102,feebas,349
+3,103,milotic,350
+3,104,castform,351
+3,105,kecleon,352
+3,106,shuppet,353
+3,107,banette,354
+3,108,duskull,355
+3,109,dusclops,356
+3,110,tropius,357
+3,111,chimecho,358
+3,112,absol,359
+3,113,wynaut,360
+3,114,snorunt,361
+3,115,glalie,362
+3,116,spheal,363
+3,117,sealeo,364
+3,118,walrein,365
+3,119,clamperl,366
+3,120,huntail,367
+3,121,gorebyss,368
+3,122,relicanth,369
+3,123,luvdisc,370
+3,124,bagon,371
+3,125,shelgon,372
+3,126,salamence,373
+3,127,beldum,374
+3,128,metang,375
+3,129,metagross,376
+3,130,regirock,377
+3,131,regice,378
+3,132,registeel,379
+3,133,latias,380
+3,134,latios,381
+3,135,kyogre,382
+3,136,groudon,383
+3,137,rayquaza,384
+3,138,ray quay za,384
+3,139,jirachi,385
+3,140,deoxys,386
+3,141,next entry,1100
+3,142,previous entry,1101
+3,143,play cry,1102
+3,144,show stats,1103
+3,145,show profile,1104
+3,146,show family,1105
+3,147,show weakness,1106
+3,148,show entry,1107
+3,149,next generation,1108
+3,150,previous generation,1109
+3,151,number search,1110
+3,152,quiet mode,1111
+3,153,sound on,1112
+3,154,help,1113
+3,155,repeat cry,1114
+3,156,generation one,1115
+3,157,generation two,1116
+3,158,generation three,1117
+3,159,generation four,1118
+3,160,generation five,1119
+3,161,generation six,1120
+3,162,generation seven,1121
+3,163,generation eight,1122
+3,164,generation nine,1123
+3,165,zero,1124
+3,166,one,1125
+3,167,two,1126
+3,168,three,1127
+3,169,four,1128
+3,170,five,1129
+3,171,six,1130
+3,172,seven,1131
+3,173,eight,1132
+3,174,nine,1133
+3,175,look up,1134
+3,176,clear number,1135
+3,177,cancel,1136
+3,178,next page,1137
+3,179,first entry,1138
+3,180,surprise me,1139
+3,181,volume up,1140
+3,182,volume down,1141
+3,183,back,1142
+3,184,what is good against treecko,2252
+3,185,what is good against tree co,2252
+3,186,what is good against grovyle,2253
+3,187,what is good against sceptile,2254
+3,188,what is good against torchic,2255
+3,189,what is good against torch chick,2255
+3,190,what is good against combusken,2256
+3,191,what is good against blaziken,2257
+3,192,what is good against mudkip,2258
+3,193,what is good against mud kip,2258
+3,194,what is good against marshtomp,2259
+3,195,what is good against swampert,2260
+3,196,what is good against poochyena,2261
+3,197,what is good against mightyena,2262
+3,198,what is good against zigzagoon,2263
+3,199,what is good against linoone,2264
+3,200,what is good against wurmple,2265
+3,201,what is good against silcoon,2266
+3,202,what is good against beautifly,2267
+3,203,what is good against cascoon,2268
+3,204,what is good against dustox,2269
+3,205,what is good against lotad,2270
+3,206,what is good against lombre,2271
+3,207,what is good against ludicolo,2272
+3,208,what is good against seedot,2273
+3,209,what is good against nuzleaf,2274
+3,210,what is good against shiftry,2275
+3,211,what is good against taillow,2276
+3,212,what is good against swellow,2277
+3,213,what is good against wingull,2278
+3,214,what is good against pelipper,2279
+3,215,what is good against ralts,2280
+3,216,what is good against kirlia,2281
+3,217,what is good against gardevoir,2282
+3,218,what is good against guard eh voir,2282
+3,219,what is good against surskit,2283
+3,220,what is good against masquerain,2284
+3,221,what is good against shroomish,2285
+3,222,what is good against breloom,2286
+3,223,what is good against slakoth,2287
+3,224,what is good against vigoroth,2288
+3,225,what is good against slaking,2289
+3,226,what is good against nincada,2290
+3,227,what is good against ninjask,2291
+3,228,what is good against shedinja,2292
+3,229,what is good against whismur,2293
+3,230,what is good against loudred,2294
+3,231,what is good against exploud,2295
+3,232,what is good against makuhita,2296
+3,233,what is good against hariyama,2297
+3,234,what is good against azurill,2298
+3,235,what is good against nosepass,2299
+3,236,what is good against skitty,2300
+3,237,what is good against delcatty,2301
+3,238,what is good against sableye,2302
+3,239,what is good against mawile,2303
+3,240,what is good against aron,2304
+3,241,what is good against lairon,2305
+3,242,what is good against aggron,2306
+3,243,what is good against meditite,2307
+3,244,what is good against medicham,2308
+3,245,what is good against electrike,2309
+3,246,what is good against manectric,2310
+3,247,what is good against plusle,2311
+3,248,what is good against minun,2312
+3,249,what is good against volbeat,2313
+3,250,what is good against illumise,2314
+3,251,what is good against roselia,2315
+3,252,what is good against gulpin,2316
+3,253,what is good against swalot,2317
+3,254,what is good against carvanha,2318
+3,255,what is good against sharpedo,2319
+3,256,what is good against wailmer,2320
+3,257,what is good against wailord,2321
+3,258,what is good against numel,2322
+3,259,what is good against camerupt,2323
+3,260,what is good against torkoal,2324
+3,261,what is good against spoink,2325
+3,262,what is good against grumpig,2326
+3,263,what is good against spinda,2327
+3,264,what is good against trapinch,2328
+3,265,what is good against vibrava,2329
+3,266,what is good against flygon,2330
+3,267,what is good against cacnea,2331
+3,268,what is good against cacturne,2332
+3,269,what is good against swablu,2333
+3,270,what is good against altaria,2334
+3,271,what is good against zangoose,2335
+3,272,what is good against seviper,2336
+3,273,what is good against lunatone,2337
+3,274,what is good against solrock,2338
+3,275,what is good against barboach,2339
+3,276,what is good against whiscash,2340
+3,277,what is good against corphish,2341
+3,278,what is good against crawdaunt,2342
+3,279,what is good against baltoy,2343
+3,280,what is good against claydol,2344
+3,281,what is good against lileep,2345
+3,282,what is good against cradily,2346
+3,283,what is good against anorith,2347
+3,284,what is good against armaldo,2348
+3,285,what is good against feebas,2349
+3,286,what is good against milotic,2350
+3,287,what is good against castform,2351
+3,288,what is good against kecleon,2352
+3,289,what is good against shuppet,2353
+3,290,what is good against banette,2354
+3,291,what is good against duskull,2355
+3,292,what is good against dusclops,2356
+3,293,what is good against tropius,2357
+3,294,what is good against chimecho,2358
+3,295,what is good against absol,2359
+3,296,what is good against wynaut,2360
+3,297,what is good against snorunt,2361
+3,298,what is good against glalie,2362
+3,299,what is good against spheal,2363
+3,300,what is good against sealeo,2364
+3,301,what is good against walrein,2365
+3,302,what is good against clamperl,2366
+3,303,what is good against huntail,2367
+3,304,what is good against gorebyss,2368
+3,305,what is good against relicanth,2369
+3,306,what is good against luvdisc,2370
+3,307,what is good against bagon,2371
+3,308,what is good against shelgon,2372
+3,309,what is good against salamence,2373
+3,310,what is good against beldum,2374
+3,311,what is good against metang,2375
+3,312,what is good against metagross,2376
+3,313,what is good against regirock,2377
+3,314,what is good against regice,2378
+3,315,what is good against registeel,2379
+3,316,what is good against latias,2380
+3,317,what is good against latios,2381
+3,318,what is good against kyogre,2382
+3,319,what is good against groudon,2383
+3,320,what is good against rayquaza,2384
+3,321,what is good against ray quay za,2384
+3,322,what is good against jirachi,2385
+3,323,what is good against deoxys,2386
+3,324,type mode,3500
+4,1,turtwig,387
+4,2,grotle,388
+4,3,torterra,389
+4,4,chimchar,390
+4,5,monferno,391
+4,6,infernape,392
+4,7,piplup,393
+4,8,prinplup,394
+4,9,empoleon,395
+4,10,starly,396
+4,11,staravia,397
+4,12,staraptor,398
+4,13,bidoof,399
+4,14,bibarel,400
+4,15,kricketot,401
+4,16,kricketune,402
+4,17,shinx,403
+4,18,luxio,404
+4,19,luxray,405
+4,20,budew,406
+4,21,roserade,407
+4,22,cranidos,408
+4,23,rampardos,409
+4,24,shieldon,410
+4,25,bastiodon,411
+4,26,burmy,412
+4,27,wormadam,413
+4,28,mothim,414
+4,29,combee,415
+4,30,vespiquen,416
+4,31,pachirisu,417
+4,32,buizel,418
+4,33,floatzel,419
+4,34,cherubi,420
+4,35,cherrim,421
+4,36,shellos,422
+4,37,gastrodon,423
+4,38,ambipom,424
+4,39,drifloon,425
+4,40,drifblim,426
+4,41,buneary,427
+4,42,lopunny,428
+4,43,mismagius,429
+4,44,honchkrow,430
+4,45,glameow,431
+4,46,purugly,432
+4,47,chingling,433
+4,48,stunky,434
+4,49,skuntank,435
+4,50,bronzor,436
+4,51,bronzong,437
+4,52,bonsly,438
+4,53,mime junior,439
+4,54,happiny,440
+4,55,chatot,441
+4,56,spiritomb,442
+4,57,gible,443
+4,58,gabite,444
+4,59,garchomp,445
+4,60,munchlax,446
+4,61,riolu,447
+4,62,lucario,448
+4,63,loo car ee oh,448
+4,64,hippopotas,449
+4,65,hippowdon,450
+4,66,skorupi,451
+4,67,drapion,452
+4,68,croagunk,453
+4,69,toxicroak,454
+4,70,carnivine,455
+4,71,finneon,456
+4,72,lumineon,457
+4,73,mantyke,458
+4,74,snover,459
+4,75,abomasnow,460
+4,76,weavile,461
+4,77,magnezone,462
+4,78,lickilicky,463
+4,79,rhyperior,464
+4,80,tangrowth,465
+4,81,electivire,466
+4,82,magmortar,467
+4,83,togekiss,468
+4,84,yanmega,469
+4,85,leafeon,470
+4,86,glaceon,471
+4,87,gliscor,472
+4,88,mamoswine,473
+4,89,porygon zee,474
+4,90,gallade,475
+4,91,probopass,476
+4,92,dusknoir,477
+4,93,froslass,478
+4,94,rotom,479
+4,95,uxie,480
+4,96,mesprit,481
+4,97,azelf,482
+4,98,dialga,483
+4,99,palkia,484
+4,100,heatran,485
+4,101,regigigas,486
+4,102,giratina,487
+4,103,cresselia,488
+4,104,phione,489
+4,105,manaphy,490
+4,106,darkrai,491
+4,107,shaymin,492
+4,108,arceus,493
+4,109,ar key us,493
+4,110,next entry,1100
+4,111,previous entry,1101
+4,112,play cry,1102
+4,113,show stats,1103
+4,114,show profile,1104
+4,115,show family,1105
+4,116,show weakness,1106
+4,117,show entry,1107
+4,118,next generation,1108
+4,119,previous generation,1109
+4,120,number search,1110
+4,121,quiet mode,1111
+4,122,sound on,1112
+4,123,help,1113
+4,124,repeat cry,1114
+4,125,generation one,1115
+4,126,generation two,1116
+4,127,generation three,1117
+4,128,generation four,1118
+4,129,generation five,1119
+4,130,generation six,1120
+4,131,generation seven,1121
+4,132,generation eight,1122
+4,133,generation nine,1123
+4,134,zero,1124
+4,135,one,1125
+4,136,two,1126
+4,137,three,1127
+4,138,four,1128
+4,139,five,1129
+4,140,six,1130
+4,141,seven,1131
+4,142,eight,1132
+4,143,nine,1133
+4,144,look up,1134
+4,145,clear number,1135
+4,146,cancel,1136
+4,147,next page,1137
+4,148,first entry,1138
+4,149,surprise me,1139
+4,150,volume up,1140
+4,151,volume down,1141
+4,152,back,1142
+4,153,what is good against turtwig,2387
+4,154,what is good against grotle,2388
+4,155,what is good against torterra,2389
+4,156,what is good against chimchar,2390
+4,157,what is good against monferno,2391
+4,158,what is good against infernape,2392
+4,159,what is good against piplup,2393
+4,160,what is good against prinplup,2394
+4,161,what is good against empoleon,2395
+4,162,what is good against starly,2396
+4,163,what is good against staravia,2397
+4,164,what is good against staraptor,2398
+4,165,what is good against bidoof,2399
+4,166,what is good against bibarel,2400
+4,167,what is good against kricketot,2401
+4,168,what is good against kricketune,2402
+4,169,what is good against shinx,2403
+4,170,what is good against luxio,2404
+4,171,what is good against luxray,2405
+4,172,what is good against budew,2406
+4,173,what is good against roserade,2407
+4,174,what is good against cranidos,2408
+4,175,what is good against rampardos,2409
+4,176,what is good against shieldon,2410
+4,177,what is good against bastiodon,2411
+4,178,what is good against burmy,2412
+4,179,what is good against wormadam,2413
+4,180,what is good against mothim,2414
+4,181,what is good against combee,2415
+4,182,what is good against vespiquen,2416
+4,183,what is good against pachirisu,2417
+4,184,what is good against buizel,2418
+4,185,what is good against floatzel,2419
+4,186,what is good against cherubi,2420
+4,187,what is good against cherrim,2421
+4,188,what is good against shellos,2422
+4,189,what is good against gastrodon,2423
+4,190,what is good against ambipom,2424
+4,191,what is good against drifloon,2425
+4,192,what is good against drifblim,2426
+4,193,what is good against buneary,2427
+4,194,what is good against lopunny,2428
+4,195,what is good against mismagius,2429
+4,196,what is good against honchkrow,2430
+4,197,what is good against glameow,2431
+4,198,what is good against purugly,2432
+4,199,what is good against chingling,2433
+4,200,what is good against stunky,2434
+4,201,what is good against skuntank,2435
+4,202,what is good against bronzor,2436
+4,203,what is good against bronzong,2437
+4,204,what is good against bonsly,2438
+4,205,what is good against mime junior,2439
+4,206,what is good against happiny,2440
+4,207,what is good against chatot,2441
+4,208,what is good against spiritomb,2442
+4,209,what is good against gible,2443
+4,210,what is good against gabite,2444
+4,211,what is good against garchomp,2445
+4,212,what is good against munchlax,2446
+4,213,what is good against riolu,2447
+4,214,what is good against lucario,2448
+4,215,what is good against loo car ee oh,2448
+4,216,what is good against hippopotas,2449
+4,217,what is good against hippowdon,2450
+4,218,what is good against skorupi,2451
+4,219,what is good against drapion,2452
+4,220,what is good against croagunk,2453
+4,221,what is good against toxicroak,2454
+4,222,what is good against carnivine,2455
+4,223,what is good against finneon,2456
+4,224,what is good against lumineon,2457
+4,225,what is good against mantyke,2458
+4,226,what is good against snover,2459
+4,227,what is good against abomasnow,2460
+4,228,what is good against weavile,2461
+4,229,what is good against magnezone,2462
+4,230,what is good against lickilicky,2463
+4,231,what is good against rhyperior,2464
+4,232,what is good against tangrowth,2465
+4,233,what is good against electivire,2466
+4,234,what is good against magmortar,2467
+4,235,what is good against togekiss,2468
+4,236,what is good against yanmega,2469
+4,237,what is good against leafeon,2470
+4,238,what is good against glaceon,2471
+4,239,what is good against gliscor,2472
+4,240,what is good against mamoswine,2473
+4,241,what is good against porygon zee,2474
+4,242,what is good against gallade,2475
+4,243,what is good against probopass,2476
+4,244,what is good against dusknoir,2477
+4,245,what is good against froslass,2478
+4,246,what is good against rotom,2479
+4,247,what is good against uxie,2480
+4,248,what is good against mesprit,2481
+4,249,what is good against azelf,2482
+4,250,what is good against dialga,2483
+4,251,what is good against palkia,2484
+4,252,what is good against heatran,2485
+4,253,what is good against regigigas,2486
+4,254,what is good against giratina,2487
+4,255,what is good against cresselia,2488
+4,256,what is good against phione,2489
+4,257,what is good against manaphy,2490
+4,258,what is good against darkrai,2491
+4,259,what is good against shaymin,2492
+4,260,what is good against arceus,2493
+4,261,what is good against ar key us,2493
+4,262,type mode,3500
+5,1,victini,494
+5,2,snivy,495
+5,3,servine,496
+5,4,serperior,497
+5,5,tepig,498
+5,6,pignite,499
+5,7,emboar,500
+5,8,oshawott,501
+5,9,dewott,502
+5,10,samurott,503
+5,11,patrat,504
+5,12,watchog,505
+5,13,lillipup,506
+5,14,herdier,507
+5,15,stoutland,508
+5,16,purrloin,509
+5,17,liepard,510
+5,18,pansage,511
+5,19,simisage,512
+5,20,pansear,513
+5,21,simisear,514
+5,22,panpour,515
+5,23,simipour,516
+5,24,munna,517
+5,25,musharna,518
+5,26,pidove,519
+5,27,tranquill,520
+5,28,unfezant,521
+5,29,blitzle,522
+5,30,zebstrika,523
+5,31,roggenrola,524
+5,32,boldore,525
+5,33,gigalith,526
+5,34,woobat,527
+5,35,swoobat,528
+5,36,drilbur,529
+5,37,excadrill,530
+5,38,audino,531
+5,39,timburr,532
+5,40,gurdurr,533
+5,41,conkeldurr,534
+5,42,tympole,535
+5,43,palpitoad,536
+5,44,seismitoad,537
+5,45,throh,538
+5,46,sawk,539
+5,47,sewaddle,540
+5,48,swadloon,541
+5,49,leavanny,542
+5,50,venipede,543
+5,51,whirlipede,544
+5,52,scolipede,545
+5,53,cottonee,546
+5,54,whimsicott,547
+5,55,petilil,548
+5,56,lilligant,549
+5,57,basculin,550
+5,58,sandile,551
+5,59,krokorok,552
+5,60,krookodile,553
+5,61,darumaka,554
+5,62,darmanitan,555
+5,63,maractus,556
+5,64,dwebble,557
+5,65,crustle,558
+5,66,scraggy,559
+5,67,scrafty,560
+5,68,sigilyph,561
+5,69,yamask,562
+5,70,cofagrigus,563
+5,71,tirtouga,564
+5,72,carracosta,565
+5,73,archen,566
+5,74,archeops,567
+5,75,trubbish,568
+5,76,garbodor,569
+5,77,zorua,570
+5,78,zoroark,571
+5,79,minccino,572
+5,80,cinccino,573
+5,81,gothita,574
+5,82,gothorita,575
+5,83,gothitelle,576
+5,84,solosis,577
+5,85,duosion,578
+5,86,reuniclus,579
+5,87,ducklett,580
+5,88,swanna,581
+5,89,vanillite,582
+5,90,vanillish,583
+5,91,vanilluxe,584
+5,92,deerling,585
+5,93,sawsbuck,586
+5,94,emolga,587
+5,95,karrablast,588
+5,96,escavalier,589
+5,97,foongus,590
+5,98,amoonguss,591
+5,99,frillish,592
+5,100,jellicent,593
+5,101,alomomola,594
+5,102,joltik,595
+5,103,galvantula,596
+5,104,ferroseed,597
+5,105,ferrothorn,598
+5,106,klink,599
+5,107,klang,600
+5,108,klinklang,601
+5,109,tynamo,602
+5,110,eelektrik,603
+5,111,eelektross,604
+5,112,elgyem,605
+5,113,beheeyem,606
+5,114,litwick,607
+5,115,lampent,608
+5,116,chandelure,609
+5,117,axew,610
+5,118,fraxure,611
+5,119,haxorus,612
+5,120,cubchoo,613
+5,121,beartic,614
+5,122,cryogonal,615
+5,123,shelmet,616
+5,124,accelgor,617
+5,125,stunfisk,618
+5,126,mienfoo,619
+5,127,mienshao,620
+5,128,druddigon,621
+5,129,golett,622
+5,130,golurk,623
+5,131,pawniard,624
+5,132,bisharp,625
+5,133,bouffalant,626
+5,134,rufflet,627
+5,135,braviary,628
+5,136,vullaby,629
+5,137,mandibuzz,630
+5,138,heatmor,631
+5,139,durant,632
+5,140,deino,633
+5,141,zweilous,634
+5,142,hydreigon,635
+5,143,larvesta,636
+5,144,volcarona,637
+5,145,cobalion,638
+5,146,terrakion,639
+5,147,virizion,640
+5,148,tornadus,641
+5,149,thundurus,642
+5,150,reshiram,643
+5,151,zekrom,644
+5,152,landorus,645
+5,153,kyurem,646
+5,154,keldeo,647
+5,155,meloetta,648
+5,156,genesect,649
+5,157,next entry,1100
+5,158,previous entry,1101
+5,159,play cry,1102
+5,160,show stats,1103
+5,161,show profile,1104
+5,162,show family,1105
+5,163,show weakness,1106
+5,164,show entry,1107
+5,165,next generation,1108
+5,166,previous generation,1109
+5,167,number search,1110
+5,168,quiet mode,1111
+5,169,sound on,1112
+5,170,help,1113
+5,171,repeat cry,1114
+5,172,generation one,1115
+5,173,generation two,1116
+5,174,generation three,1117
+5,175,generation four,1118
+5,176,generation five,1119
+5,177,generation six,1120
+5,178,generation seven,1121
+5,179,generation eight,1122
+5,180,generation nine,1123
+5,181,zero,1124
+5,182,one,1125
+5,183,two,1126
+5,184,three,1127
+5,185,four,1128
+5,186,five,1129
+5,187,six,1130
+5,188,seven,1131
+5,189,eight,1132
+5,190,nine,1133
+5,191,look up,1134
+5,192,clear number,1135
+5,193,cancel,1136
+5,194,next page,1137
+5,195,first entry,1138
+5,196,surprise me,1139
+5,197,volume up,1140
+5,198,volume down,1141
+5,199,back,1142
+5,200,what is good against victini,2494
+5,201,what is good against snivy,2495
+5,202,what is good against servine,2496
+5,203,what is good against serperior,2497
+5,204,what is good against tepig,2498
+5,205,what is good against pignite,2499
+5,206,what is good against emboar,2500
+5,207,what is good against oshawott,2501
+5,208,what is good against dewott,2502
+5,209,what is good against samurott,2503
+5,210,what is good against patrat,2504
+5,211,what is good against watchog,2505
+5,212,what is good against lillipup,2506
+5,213,what is good against herdier,2507
+5,214,what is good against stoutland,2508
+5,215,what is good against purrloin,2509
+5,216,what is good against liepard,2510
+5,217,what is good against pansage,2511
+5,218,what is good against simisage,2512
+5,219,what is good against pansear,2513
+5,220,what is good against simisear,2514
+5,221,what is good against panpour,2515
+5,222,what is good against simipour,2516
+5,223,what is good against munna,2517
+5,224,what is good against musharna,2518
+5,225,what is good against pidove,2519
+5,226,what is good against tranquill,2520
+5,227,what is good against unfezant,2521
+5,228,what is good against blitzle,2522
+5,229,what is good against zebstrika,2523
+5,230,what is good against roggenrola,2524
+5,231,what is good against boldore,2525
+5,232,what is good against gigalith,2526
+5,233,what is good against woobat,2527
+5,234,what is good against swoobat,2528
+5,235,what is good against drilbur,2529
+5,236,what is good against excadrill,2530
+5,237,what is good against audino,2531
+5,238,what is good against timburr,2532
+5,239,what is good against gurdurr,2533
+5,240,what is good against conkeldurr,2534
+5,241,what is good against tympole,2535
+5,242,what is good against palpitoad,2536
+5,243,what is good against seismitoad,2537
+5,244,what is good against throh,2538
+5,245,what is good against sawk,2539
+5,246,what is good against sewaddle,2540
+5,247,what is good against swadloon,2541
+5,248,what is good against leavanny,2542
+5,249,what is good against venipede,2543
+5,250,what is good against whirlipede,2544
+5,251,what is good against scolipede,2545
+5,252,what is good against cottonee,2546
+5,253,what is good against whimsicott,2547
+5,254,what is good against petilil,2548
+5,255,what is good against lilligant,2549
+5,256,what is good against basculin,2550
+5,257,what is good against sandile,2551
+5,258,what is good against krokorok,2552
+5,259,what is good against krookodile,2553
+5,260,what is good against darumaka,2554
+5,261,what is good against darmanitan,2555
+5,262,what is good against maractus,2556
+5,263,what is good against dwebble,2557
+5,264,what is good against crustle,2558
+5,265,what is good against scraggy,2559
+5,266,what is good against scrafty,2560
+5,267,what is good against sigilyph,2561
+5,268,what is good against yamask,2562
+5,269,what is good against cofagrigus,2563
+5,270,what is good against tirtouga,2564
+5,271,what is good against carracosta,2565
+5,272,what is good against archen,2566
+5,273,what is good against archeops,2567
+5,274,what is good against trubbish,2568
+5,275,what is good against garbodor,2569
+5,276,what is good against zorua,2570
+5,277,what is good against zoroark,2571
+5,278,what is good against minccino,2572
+5,279,what is good against cinccino,2573
+5,280,what is good against gothita,2574
+5,281,what is good against gothorita,2575
+5,282,what is good against gothitelle,2576
+5,283,what is good against solosis,2577
+5,284,what is good against duosion,2578
+5,285,what is good against reuniclus,2579
+5,286,what is good against ducklett,2580
+5,287,what is good against swanna,2581
+5,288,what is good against vanillite,2582
+5,289,what is good against vanillish,2583
+5,290,what is good against vanilluxe,2584
+5,291,what is good against deerling,2585
+5,292,what is good against sawsbuck,2586
+5,293,what is good against emolga,2587
+5,294,what is good against karrablast,2588
+5,295,what is good against escavalier,2589
+5,296,what is good against foongus,2590
+5,297,what is good against amoonguss,2591
+5,298,what is good against frillish,2592
+5,299,what is good against jellicent,2593
+5,300,what is good against alomomola,2594
+5,301,what is good against joltik,2595
+5,302,what is good against galvantula,2596
+5,303,what is good against ferroseed,2597
+5,304,what is good against ferrothorn,2598
+5,305,what is good against klink,2599
+5,306,what is good against klang,2600
+5,307,what is good against klinklang,2601
+5,308,what is good against tynamo,2602
+5,309,what is good against eelektrik,2603
+5,310,what is good against eelektross,2604
+5,311,what is good against elgyem,2605
+5,312,what is good against beheeyem,2606
+5,313,what is good against litwick,2607
+5,314,what is good against lampent,2608
+5,315,what is good against chandelure,2609
+5,316,what is good against axew,2610
+5,317,what is good against fraxure,2611
+5,318,what is good against haxorus,2612
+5,319,what is good against cubchoo,2613
+5,320,what is good against beartic,2614
+5,321,what is good against cryogonal,2615
+5,322,what is good against shelmet,2616
+5,323,what is good against accelgor,2617
+5,324,what is good against stunfisk,2618
+5,325,what is good against mienfoo,2619
+5,326,what is good against mienshao,2620
+5,327,what is good against druddigon,2621
+5,328,what is good against golett,2622
+5,329,what is good against golurk,2623
+5,330,what is good against pawniard,2624
+5,331,what is good against bisharp,2625
+5,332,what is good against bouffalant,2626
+5,333,what is good against rufflet,2627
+5,334,what is good against braviary,2628
+5,335,what is good against vullaby,2629
+5,336,what is good against mandibuzz,2630
+5,337,what is good against heatmor,2631
+5,338,what is good against durant,2632
+5,339,what is good against deino,2633
+5,340,what is good against zweilous,2634
+5,341,what is good against hydreigon,2635
+5,342,what is good against larvesta,2636
+5,343,what is good against volcarona,2637
+5,344,what is good against cobalion,2638
+5,345,what is good against terrakion,2639
+5,346,what is good against virizion,2640
+5,347,what is good against tornadus,2641
+5,348,what is good against thundurus,2642
+5,349,what is good against reshiram,2643
+5,350,what is good against zekrom,2644
+5,351,what is good against landorus,2645
+5,352,what is good against kyurem,2646
+5,353,what is good against keldeo,2647
+5,354,what is good against meloetta,2648
+5,355,what is good against genesect,2649
+5,356,type mode,3500
+6,1,chespin,650
+6,2,quilladin,651
+6,3,chesnaught,652
+6,4,fennekin,653
+6,5,braixen,654
+6,6,delphox,655
+6,7,froakie,656
+6,8,frogadier,657
+6,9,greninja,658
+6,10,gren ninja,658
+6,11,bunnelby,659
+6,12,diggersby,660
+6,13,fletchling,661
+6,14,fletchinder,662
+6,15,talonflame,663
+6,16,scatterbug,664
+6,17,spewpa,665
+6,18,vivillon,666
+6,19,litleo,667
+6,20,pyroar,668
+6,21,flabebe,669
+6,22,floette,670
+6,23,florges,671
+6,24,skiddo,672
+6,25,gogoat,673
+6,26,pancham,674
+6,27,pangoro,675
+6,28,furfrou,676
+6,29,espurr,677
+6,30,meowstic,678
+6,31,honedge,679
+6,32,doublade,680
+6,33,aegislash,681
+6,34,spritzee,682
+6,35,aromatisse,683
+6,36,swirlix,684
+6,37,slurpuff,685
+6,38,inkay,686
+6,39,malamar,687
+6,40,binacle,688
+6,41,barbaracle,689
+6,42,skrelp,690
+6,43,dragalge,691
+6,44,clauncher,692
+6,45,clawitzer,693
+6,46,helioptile,694
+6,47,heliolisk,695
+6,48,tyrunt,696
+6,49,tyrantrum,697
+6,50,amaura,698
+6,51,aurorus,699
+6,52,sylveon,700
+6,53,hawlucha,701
+6,54,dedenne,702
+6,55,carbink,703
+6,56,goomy,704
+6,57,sliggoo,705
+6,58,goodra,706
+6,59,klefki,707
+6,60,phantump,708
+6,61,trevenant,709
+6,62,pumpkaboo,710
+6,63,gourgeist,711
+6,64,bergmite,712
+6,65,avalugg,713
+6,66,noibat,714
+6,67,noivern,715
+6,68,xerneas,716
+6,69,yveltal,717
+6,70,zygarde,718
+6,71,diancie,719
+6,72,hoopa,720
+6,73,volcanion,721
+6,74,next entry,1100
+6,75,previous entry,1101
+6,76,play cry,1102
+6,77,show stats,1103
+6,78,show profile,1104
+6,79,show family,1105
+6,80,show weakness,1106
+6,81,show entry,1107
+6,82,next generation,1108
+6,83,previous generation,1109
+6,84,number search,1110
+6,85,quiet mode,1111
+6,86,sound on,1112
+6,87,help,1113
+6,88,repeat cry,1114
+6,89,generation one,1115
+6,90,generation two,1116
+6,91,generation three,1117
+6,92,generation four,1118
+6,93,generation five,1119
+6,94,generation six,1120
+6,95,generation seven,1121
+6,96,generation eight,1122
+6,97,generation nine,1123
+6,98,zero,1124
+6,99,one,1125
+6,100,two,1126
+6,101,three,1127
+6,102,four,1128
+6,103,five,1129
+6,104,six,1130
+6,105,seven,1131
+6,106,eight,1132
+6,107,nine,1133
+6,108,look up,1134
+6,109,clear number,1135
+6,110,cancel,1136
+6,111,next page,1137
+6,112,first entry,1138
+6,113,surprise me,1139
+6,114,volume up,1140
+6,115,volume down,1141
+6,116,back,1142
+6,117,what is good against chespin,2650
+6,118,what is good against quilladin,2651
+6,119,what is good against chesnaught,2652
+6,120,what is good against fennekin,2653
+6,121,what is good against braixen,2654
+6,122,what is good against delphox,2655
+6,123,what is good against froakie,2656
+6,124,what is good against frogadier,2657
+6,125,what is good against greninja,2658
+6,126,what is good against gren ninja,2658
+6,127,what is good against bunnelby,2659
+6,128,what is good against diggersby,2660
+6,129,what is good against fletchling,2661
+6,130,what is good against fletchinder,2662
+6,131,what is good against talonflame,2663
+6,132,what is good against scatterbug,2664
+6,133,what is good against spewpa,2665
+6,134,what is good against vivillon,2666
+6,135,what is good against litleo,2667
+6,136,what is good against pyroar,2668
+6,137,what is good against flabebe,2669
+6,138,what is good against floette,2670
+6,139,what is good against florges,2671
+6,140,what is good against skiddo,2672
+6,141,what is good against gogoat,2673
+6,142,what is good against pancham,2674
+6,143,what is good against pangoro,2675
+6,144,what is good against furfrou,2676
+6,145,what is good against espurr,2677
+6,146,what is good against meowstic,2678
+6,147,what is good against honedge,2679
+6,148,what is good against doublade,2680
+6,149,what is good against aegislash,2681
+6,150,what is good against spritzee,2682
+6,151,what is good against aromatisse,2683
+6,152,what is good against swirlix,2684
+6,153,what is good against slurpuff,2685
+6,154,what is good against inkay,2686
+6,155,what is good against malamar,2687
+6,156,what is good against binacle,2688
+6,157,what is good against barbaracle,2689
+6,158,what is good against skrelp,2690
+6,159,what is good against dragalge,2691
+6,160,what is good against clauncher,2692
+6,161,what is good against clawitzer,2693
+6,162,what is good against helioptile,2694
+6,163,what is good against heliolisk,2695
+6,164,what is good against tyrunt,2696
+6,165,what is good against tyrantrum,2697
+6,166,what is good against amaura,2698
+6,167,what is good against aurorus,2699
+6,168,what is good against sylveon,2700
+6,169,what is good against hawlucha,2701
+6,170,what is good against dedenne,2702
+6,171,what is good against carbink,2703
+6,172,what is good against goomy,2704
+6,173,what is good against sliggoo,2705
+6,174,what is good against goodra,2706
+6,175,what is good against klefki,2707
+6,176,what is good against phantump,2708
+6,177,what is good against trevenant,2709
+6,178,what is good against pumpkaboo,2710
+6,179,what is good against gourgeist,2711
+6,180,what is good against bergmite,2712
+6,181,what is good against avalugg,2713
+6,182,what is good against noibat,2714
+6,183,what is good against noivern,2715
+6,184,what is good against xerneas,2716
+6,185,what is good against yveltal,2717
+6,186,what is good against zygarde,2718
+6,187,what is good against diancie,2719
+6,188,what is good against hoopa,2720
+6,189,what is good against volcanion,2721
+6,190,type mode,3500
+7,1,rowlet,722
+7,2,dartrix,723
+7,3,decidueye,724
+7,4,litten,725
+7,5,torracat,726
+7,6,incineroar,727
+7,7,popplio,728
+7,8,brionne,729
+7,9,primarina,730
+7,10,pikipek,731
+7,11,trumbeak,732
+7,12,toucannon,733
+7,13,yungoos,734
+7,14,gumshoos,735
+7,15,grubbin,736
+7,16,charjabug,737
+7,17,vikavolt,738
+7,18,crabrawler,739
+7,19,crabominable,740
+7,20,oricorio,741
+7,21,cutiefly,742
+7,22,ribombee,743
+7,23,rockruff,744
+7,24,lycanroc,745
+7,25,wishiwashi,746
+7,26,mareanie,747
+7,27,toxapex,748
+7,28,mudbray,749
+7,29,mudsdale,750
+7,30,dewpider,751
+7,31,araquanid,752
+7,32,fomantis,753
+7,33,lurantis,754
+7,34,morelull,755
+7,35,shiinotic,756
+7,36,salandit,757
+7,37,salazzle,758
+7,38,stufful,759
+7,39,bewear,760
+7,40,bounsweet,761
+7,41,steenee,762
+7,42,tsareena,763
+7,43,comfey,764
+7,44,oranguru,765
+7,45,passimian,766
+7,46,wimpod,767
+7,47,golisopod,768
+7,48,sandygast,769
+7,49,palossand,770
+7,50,pyukumuku,771
+7,51,type null,772
+7,52,silvally,773
+7,53,minior,774
+7,54,komala,775
+7,55,turtonator,776
+7,56,togedemaru,777
+7,57,mimikyu,778
+7,58,mimic you,778
+7,59,bruxish,779
+7,60,drampa,780
+7,61,dhelmise,781
+7,62,jangmo o,782
+7,63,hakamo o,783
+7,64,kommo o,784
+7,65,tapu koko,785
+7,66,tapu lele,786
+7,67,tapu bulu,787
+7,68,tapu fini,788
+7,69,cosmog,789
+7,70,cosmoem,790
+7,71,solgaleo,791
+7,72,lunala,792
+7,73,nihilego,793
+7,74,buzzwole,794
+7,75,pheromosa,795
+7,76,xurkitree,796
+7,77,celesteela,797
+7,78,kartana,798
+7,79,guzzlord,799
+7,80,necrozma,800
+7,81,magearna,801
+7,82,marshadow,802
+7,83,poipole,803
+7,84,naganadel,804
+7,85,stakataka,805
+7,86,blacephalon,806
+7,87,zeraora,807
+7,88,meltan,808
+7,89,melmetal,809
+7,90,next entry,1100
+7,91,previous entry,1101
+7,92,play cry,1102
+7,93,show stats,1103
+7,94,show profile,1104
+7,95,show family,1105
+7,96,show weakness,1106
+7,97,show entry,1107
+7,98,next generation,1108
+7,99,previous generation,1109
+7,100,number search,1110
+7,101,quiet mode,1111
+7,102,sound on,1112
+7,103,help,1113
+7,104,repeat cry,1114
+7,105,generation one,1115
+7,106,generation two,1116
+7,107,generation three,1117
+7,108,generation four,1118
+7,109,generation five,1119
+7,110,generation six,1120
+7,111,generation seven,1121
+7,112,generation eight,1122
+7,113,generation nine,1123
+7,114,zero,1124
+7,115,one,1125
+7,116,two,1126
+7,117,three,1127
+7,118,four,1128
+7,119,five,1129
+7,120,six,1130
+7,121,seven,1131
+7,122,eight,1132
+7,123,nine,1133
+7,124,look up,1134
+7,125,clear number,1135
+7,126,cancel,1136
+7,127,next page,1137
+7,128,first entry,1138
+7,129,surprise me,1139
+7,130,volume up,1140
+7,131,volume down,1141
+7,132,back,1142
+7,133,what is good against rowlet,2722
+7,134,what is good against dartrix,2723
+7,135,what is good against decidueye,2724
+7,136,what is good against litten,2725
+7,137,what is good against torracat,2726
+7,138,what is good against incineroar,2727
+7,139,what is good against popplio,2728
+7,140,what is good against brionne,2729
+7,141,what is good against primarina,2730
+7,142,what is good against pikipek,2731
+7,143,what is good against trumbeak,2732
+7,144,what is good against toucannon,2733
+7,145,what is good against yungoos,2734
+7,146,what is good against gumshoos,2735
+7,147,what is good against grubbin,2736
+7,148,what is good against charjabug,2737
+7,149,what is good against vikavolt,2738
+7,150,what is good against crabrawler,2739
+7,151,what is good against crabominable,2740
+7,152,what is good against oricorio,2741
+7,153,what is good against cutiefly,2742
+7,154,what is good against ribombee,2743
+7,155,what is good against rockruff,2744
+7,156,what is good against lycanroc,2745
+7,157,what is good against wishiwashi,2746
+7,158,what is good against mareanie,2747
+7,159,what is good against toxapex,2748
+7,160,what is good against mudbray,2749
+7,161,what is good against mudsdale,2750
+7,162,what is good against dewpider,2751
+7,163,what is good against araquanid,2752
+7,164,what is good against fomantis,2753
+7,165,what is good against lurantis,2754
+7,166,what is good against morelull,2755
+7,167,what is good against shiinotic,2756
+7,168,what is good against salandit,2757
+7,169,what is good against salazzle,2758
+7,170,what is good against stufful,2759
+7,171,what is good against bewear,2760
+7,172,what is good against bounsweet,2761
+7,173,what is good against steenee,2762
+7,174,what is good against tsareena,2763
+7,175,what is good against comfey,2764
+7,176,what is good against oranguru,2765
+7,177,what is good against passimian,2766
+7,178,what is good against wimpod,2767
+7,179,what is good against golisopod,2768
+7,180,what is good against sandygast,2769
+7,181,what is good against palossand,2770
+7,182,what is good against pyukumuku,2771
+7,183,what is good against type null,2772
+7,184,what is good against silvally,2773
+7,185,what is good against minior,2774
+7,186,what is good against komala,2775
+7,187,what is good against turtonator,2776
+7,188,what is good against togedemaru,2777
+7,189,what is good against mimikyu,2778
+7,190,what is good against mimic you,2778
+7,191,what is good against bruxish,2779
+7,192,what is good against drampa,2780
+7,193,what is good against dhelmise,2781
+7,194,what is good against jangmo o,2782
+7,195,what is good against hakamo o,2783
+7,196,what is good against kommo o,2784
+7,197,what is good against tapu koko,2785
+7,198,what is good against tapu lele,2786
+7,199,what is good against tapu bulu,2787
+7,200,what is good against tapu fini,2788
+7,201,what is good against cosmog,2789
+7,202,what is good against cosmoem,2790
+7,203,what is good against solgaleo,2791
+7,204,what is good against lunala,2792
+7,205,what is good against nihilego,2793
+7,206,what is good against buzzwole,2794
+7,207,what is good against pheromosa,2795
+7,208,what is good against xurkitree,2796
+7,209,what is good against celesteela,2797
+7,210,what is good against kartana,2798
+7,211,what is good against guzzlord,2799
+7,212,what is good against necrozma,2800
+7,213,what is good against magearna,2801
+7,214,what is good against marshadow,2802
+7,215,what is good against poipole,2803
+7,216,what is good against naganadel,2804
+7,217,what is good against stakataka,2805
+7,218,what is good against blacephalon,2806
+7,219,what is good against zeraora,2807
+7,220,what is good against meltan,2808
+7,221,what is good against melmetal,2809
+7,222,type mode,3500
+8,1,grookey,810
+8,2,thwackey,811
+8,3,rillaboom,812
+8,4,scorbunny,813
+8,5,raboot,814
+8,6,cinderace,815
+8,7,sobble,816
+8,8,drizzile,817
+8,9,inteleon,818
+8,10,skwovet,819
+8,11,greedent,820
+8,12,rookidee,821
+8,13,corvisquire,822
+8,14,corviknight,823
+8,15,blipbug,824
+8,16,dottler,825
+8,17,orbeetle,826
+8,18,nickit,827
+8,19,thievul,828
+8,20,gossifleur,829
+8,21,eldegoss,830
+8,22,wooloo,831
+8,23,dubwool,832
+8,24,chewtle,833
+8,25,drednaw,834
+8,26,yamper,835
+8,27,boltund,836
+8,28,rolycoly,837
+8,29,carkol,838
+8,30,coalossal,839
+8,31,applin,840
+8,32,flapple,841
+8,33,appletun,842
+8,34,silicobra,843
+8,35,sandaconda,844
+8,36,cramorant,845
+8,37,arrokuda,846
+8,38,barraskewda,847
+8,39,toxel,848
+8,40,toxtricity,849
+8,41,sizzlipede,850
+8,42,centiskorch,851
+8,43,clobbopus,852
+8,44,grapploct,853
+8,45,sinistea,854
+8,46,polteageist,855
+8,47,hatenna,856
+8,48,hattrem,857
+8,49,hatterene,858
+8,50,impidimp,859
+8,51,morgrem,860
+8,52,grimmsnarl,861
+8,53,obstagoon,862
+8,54,perrserker,863
+8,55,cursola,864
+8,56,sir fetched,865
+8,57,mister rime,866
+8,58,runerigus,867
+8,59,milcery,868
+8,60,alcremie,869
+8,61,falinks,870
+8,62,pincurchin,871
+8,63,snom,872
+8,64,frosmoth,873
+8,65,stonjourner,874
+8,66,eiscue,875
+8,67,indeedee,876
+8,68,morpeko,877
+8,69,cufant,878
+8,70,copperajah,879
+8,71,dracozolt,880
+8,72,arctozolt,881
+8,73,dracovish,882
+8,74,arctovish,883
+8,75,duraludon,884
+8,76,dreepy,885
+8,77,drakloak,886
+8,78,dragapult,887
+8,79,zacian,888
+8,80,zamazenta,889
+8,81,eternatus,890
+8,82,kubfu,891
+8,83,urshifu,892
+8,84,zarude,893
+8,85,regieleki,894
+8,86,regidrago,895
+8,87,glastrier,896
+8,88,spectrier,897
+8,89,calyrex,898
+8,90,wyrdeer,899
+8,91,kleavor,900
+8,92,ursaluna,901
+8,93,basculegion,902
+8,94,sneasler,903
+8,95,overqwil,904
+8,96,enamorus,905
+8,97,next entry,1100
+8,98,previous entry,1101
+8,99,play cry,1102
+8,100,show stats,1103
+8,101,show profile,1104
+8,102,show family,1105
+8,103,show weakness,1106
+8,104,show entry,1107
+8,105,next generation,1108
+8,106,previous generation,1109
+8,107,number search,1110
+8,108,quiet mode,1111
+8,109,sound on,1112
+8,110,help,1113
+8,111,repeat cry,1114
+8,112,generation one,1115
+8,113,generation two,1116
+8,114,generation three,1117
+8,115,generation four,1118
+8,116,generation five,1119
+8,117,generation six,1120
+8,118,generation seven,1121
+8,119,generation eight,1122
+8,120,generation nine,1123
+8,121,zero,1124
+8,122,one,1125
+8,123,two,1126
+8,124,three,1127
+8,125,four,1128
+8,126,five,1129
+8,127,six,1130
+8,128,seven,1131
+8,129,eight,1132
+8,130,nine,1133
+8,131,look up,1134
+8,132,clear number,1135
+8,133,cancel,1136
+8,134,next page,1137
+8,135,first entry,1138
+8,136,surprise me,1139
+8,137,volume up,1140
+8,138,volume down,1141
+8,139,back,1142
+8,140,what is good against grookey,2810
+8,141,what is good against thwackey,2811
+8,142,what is good against rillaboom,2812
+8,143,what is good against scorbunny,2813
+8,144,what is good against raboot,2814
+8,145,what is good against cinderace,2815
+8,146,what is good against sobble,2816
+8,147,what is good against drizzile,2817
+8,148,what is good against inteleon,2818
+8,149,what is good against skwovet,2819
+8,150,what is good against greedent,2820
+8,151,what is good against rookidee,2821
+8,152,what is good against corvisquire,2822
+8,153,what is good against corviknight,2823
+8,154,what is good against blipbug,2824
+8,155,what is good against dottler,2825
+8,156,what is good against orbeetle,2826
+8,157,what is good against nickit,2827
+8,158,what is good against thievul,2828
+8,159,what is good against gossifleur,2829
+8,160,what is good against eldegoss,2830
+8,161,what is good against wooloo,2831
+8,162,what is good against dubwool,2832
+8,163,what is good against chewtle,2833
+8,164,what is good against drednaw,2834
+8,165,what is good against yamper,2835
+8,166,what is good against boltund,2836
+8,167,what is good against rolycoly,2837
+8,168,what is good against carkol,2838
+8,169,what is good against coalossal,2839
+8,170,what is good against applin,2840
+8,171,what is good against flapple,2841
+8,172,what is good against appletun,2842
+8,173,what is good against silicobra,2843
+8,174,what is good against sandaconda,2844
+8,175,what is good against cramorant,2845
+8,176,what is good against arrokuda,2846
+8,177,what is good against barraskewda,2847
+8,178,what is good against toxel,2848
+8,179,what is good against toxtricity,2849
+8,180,what is good against sizzlipede,2850
+8,181,what is good against centiskorch,2851
+8,182,what is good against clobbopus,2852
+8,183,what is good against grapploct,2853
+8,184,what is good against sinistea,2854
+8,185,what is good against polteageist,2855
+8,186,what is good against hatenna,2856
+8,187,what is good against hattrem,2857
+8,188,what is good against hatterene,2858
+8,189,what is good against impidimp,2859
+8,190,what is good against morgrem,2860
+8,191,what is good against grimmsnarl,2861
+8,192,what is good against obstagoon,2862
+8,193,what is good against perrserker,2863
+8,194,what is good against cursola,2864
+8,195,what is good against sir fetched,2865
+8,196,what is good against mister rime,2866
+8,197,what is good against runerigus,2867
+8,198,what is good against milcery,2868
+8,199,what is good against alcremie,2869
+8,200,what is good against falinks,2870
+8,201,what is good against pincurchin,2871
+8,202,what is good against snom,2872
+8,203,what is good against frosmoth,2873
+8,204,what is good against stonjourner,2874
+8,205,what is good against eiscue,2875
+8,206,what is good against indeedee,2876
+8,207,what is good against morpeko,2877
+8,208,what is good against cufant,2878
+8,209,what is good against copperajah,2879
+8,210,what is good against dracozolt,2880
+8,211,what is good against arctozolt,2881
+8,212,what is good against dracovish,2882
+8,213,what is good against arctovish,2883
+8,214,what is good against duraludon,2884
+8,215,what is good against dreepy,2885
+8,216,what is good against drakloak,2886
+8,217,what is good against dragapult,2887
+8,218,what is good against zacian,2888
+8,219,what is good against zamazenta,2889
+8,220,what is good against eternatus,2890
+8,221,what is good against kubfu,2891
+8,222,what is good against urshifu,2892
+8,223,what is good against zarude,2893
+8,224,what is good against regieleki,2894
+8,225,what is good against regidrago,2895
+8,226,what is good against glastrier,2896
+8,227,what is good against spectrier,2897
+8,228,what is good against calyrex,2898
+8,229,what is good against wyrdeer,2899
+8,230,what is good against kleavor,2900
+8,231,what is good against ursaluna,2901
+8,232,what is good against basculegion,2902
+8,233,what is good against sneasler,2903
+8,234,what is good against overqwil,2904
+8,235,what is good against enamorus,2905
+8,236,type mode,3500
+9,1,sprigatito,906
+9,2,sprig uh tee toe,906
+9,3,floragato,907
+9,4,meowscarada,908
+9,5,fuecoco,909
+9,6,crocalor,910
+9,7,skeledirge,911
+9,8,quaxly,912
+9,9,quaxwell,913
+9,10,quaquaval,914
+9,11,lechonk,915
+9,12,oinkologne,916
+9,13,tarountula,917
+9,14,spidops,918
+9,15,nymble,919
+9,16,lokix,920
+9,17,pawmi,921
+9,18,pawmo,922
+9,19,pawmot,923
+9,20,tandemaus,924
+9,21,maushold,925
+9,22,fidough,926
+9,23,dachsbun,927
+9,24,smoliv,928
+9,25,dolliv,929
+9,26,arboliva,930
+9,27,squawkabilly,931
+9,28,nacli,932
+9,29,naclstack,933
+9,30,garganacl,934
+9,31,charcadet,935
+9,32,armarouge,936
+9,33,ceruledge,937
+9,34,tadbulb,938
+9,35,bellibolt,939
+9,36,wattrel,940
+9,37,kilowattrel,941
+9,38,maschiff,942
+9,39,mabosstiff,943
+9,40,shroodle,944
+9,41,grafaiai,945
+9,42,bramblin,946
+9,43,brambleghast,947
+9,44,toedscool,948
+9,45,toedscruel,949
+9,46,klawf,950
+9,47,capsakid,951
+9,48,scovillain,952
+9,49,rellor,953
+9,50,rabsca,954
+9,51,flittle,955
+9,52,espathra,956
+9,53,tinkatink,957
+9,54,tinkatuff,958
+9,55,tinkaton,959
+9,56,wiglett,960
+9,57,wugtrio,961
+9,58,bombirdier,962
+9,59,finizen,963
+9,60,palafin,964
+9,61,varoom,965
+9,62,revavroom,966
+9,63,cyclizar,967
+9,64,orthworm,968
+9,65,glimmet,969
+9,66,glimmora,970
+9,67,greavard,971
+9,68,houndstone,972
+9,69,flamigo,973
+9,70,cetoddle,974
+9,71,cetitan,975
+9,72,veluza,976
+9,73,dondozo,977
+9,74,tatsugiri,978
+9,75,annihilape,979
+9,76,clodsire,980
+9,77,farigiraf,981
+9,78,dudunsparce,982
+9,79,kingambit,983
+9,80,great tusk,984
+9,81,scream tail,985
+9,82,brute bonnet,986
+9,83,flutter mane,987
+9,84,slither wing,988
+9,85,sandy shocks,989
+9,86,iron treads,990
+9,87,iron bundle,991
+9,88,iron hands,992
+9,89,iron jugulis,993
+9,90,iron moth,994
+9,91,iron thorns,995
+9,92,frigibax,996
+9,93,arctibax,997
+9,94,baxcalibur,998
+9,95,gimmighoul,999
+9,96,gholdengo,1000
+9,97,wo chien,1001
+9,98,chien pao,1002
+9,99,ting lu,1003
+9,100,chi yu,1004
+9,101,roaring moon,1005
+9,102,iron valiant,1006
+9,103,koraidon,1007
+9,104,miraidon,1008
+9,105,walking wake,1009
+9,106,iron leaves,1010
+9,107,dipplin,1011
+9,108,poltchageist,1012
+9,109,sinistcha,1013
+9,110,okidogi,1014
+9,111,munkidori,1015
+9,112,fezandipiti,1016
+9,113,ogerpon,1017
+9,114,archaludon,1018
+9,115,hydrapple,1019
+9,116,gouging fire,1020
+9,117,raging bolt,1021
+9,118,iron boulder,1022
+9,119,iron crown,1023
+9,120,terapagos,1024
+9,121,pecharunt,1025
+9,122,next entry,1100
+9,123,previous entry,1101
+9,124,play cry,1102
+9,125,show stats,1103
+9,126,show profile,1104
+9,127,show family,1105
+9,128,show weakness,1106
+9,129,show entry,1107
+9,130,next generation,1108
+9,131,previous generation,1109
+9,132,number search,1110
+9,133,quiet mode,1111
+9,134,sound on,1112
+9,135,help,1113
+9,136,repeat cry,1114
+9,137,generation one,1115
+9,138,generation two,1116
+9,139,generation three,1117
+9,140,generation four,1118
+9,141,generation five,1119
+9,142,generation six,1120
+9,143,generation seven,1121
+9,144,generation eight,1122
+9,145,generation nine,1123
+9,146,zero,1124
+9,147,one,1125
+9,148,two,1126
+9,149,three,1127
+9,150,four,1128
+9,151,five,1129
+9,152,six,1130
+9,153,seven,1131
+9,154,eight,1132
+9,155,nine,1133
+9,156,look up,1134
+9,157,clear number,1135
+9,158,cancel,1136
+9,159,next page,1137
+9,160,first entry,1138
+9,161,surprise me,1139
+9,162,volume up,1140
+9,163,volume down,1141
+9,164,back,1142
+9,165,what is good against sprigatito,2906
+9,166,what is good against sprig uh tee toe,2906
+9,167,what is good against floragato,2907
+9,168,what is good against meowscarada,2908
+9,169,what is good against fuecoco,2909
+9,170,what is good against crocalor,2910
+9,171,what is good against skeledirge,2911
+9,172,what is good against quaxly,2912
+9,173,what is good against quaxwell,2913
+9,174,what is good against quaquaval,2914
+9,175,what is good against lechonk,2915
+9,176,what is good against oinkologne,2916
+9,177,what is good against tarountula,2917
+9,178,what is good against spidops,2918
+9,179,what is good against nymble,2919
+9,180,what is good against lokix,2920
+9,181,what is good against pawmi,2921
+9,182,what is good against pawmo,2922
+9,183,what is good against pawmot,2923
+9,184,what is good against tandemaus,2924
+9,185,what is good against maushold,2925
+9,186,what is good against fidough,2926
+9,187,what is good against dachsbun,2927
+9,188,what is good against smoliv,2928
+9,189,what is good against dolliv,2929
+9,190,what is good against arboliva,2930
+9,191,what is good against squawkabilly,2931
+9,192,what is good against nacli,2932
+9,193,what is good against naclstack,2933
+9,194,what is good against garganacl,2934
+9,195,what is good against charcadet,2935
+9,196,what is good against armarouge,2936
+9,197,what is good against ceruledge,2937
+9,198,what is good against tadbulb,2938
+9,199,what is good against bellibolt,2939
+9,200,what is good against wattrel,2940
+9,201,what is good against kilowattrel,2941
+9,202,what is good against maschiff,2942
+9,203,what is good against mabosstiff,2943
+9,204,what is good against shroodle,2944
+9,205,what is good against grafaiai,2945
+9,206,what is good against bramblin,2946
+9,207,what is good against brambleghast,2947
+9,208,what is good against toedscool,2948
+9,209,what is good against toedscruel,2949
+9,210,what is good against klawf,2950
+9,211,what is good against capsakid,2951
+9,212,what is good against scovillain,2952
+9,213,what is good against rellor,2953
+9,214,what is good against rabsca,2954
+9,215,what is good against flittle,2955
+9,216,what is good against espathra,2956
+9,217,what is good against tinkatink,2957
+9,218,what is good against tinkatuff,2958
+9,219,what is good against tinkaton,2959
+9,220,what is good against wiglett,2960
+9,221,what is good against wugtrio,2961
+9,222,what is good against bombirdier,2962
+9,223,what is good against finizen,2963
+9,224,what is good against palafin,2964
+9,225,what is good against varoom,2965
+9,226,what is good against revavroom,2966
+9,227,what is good against cyclizar,2967
+9,228,what is good against orthworm,2968
+9,229,what is good against glimmet,2969
+9,230,what is good against glimmora,2970
+9,231,what is good against greavard,2971
+9,232,what is good against houndstone,2972
+9,233,what is good against flamigo,2973
+9,234,what is good against cetoddle,2974
+9,235,what is good against cetitan,2975
+9,236,what is good against veluza,2976
+9,237,what is good against dondozo,2977
+9,238,what is good against tatsugiri,2978
+9,239,what is good against annihilape,2979
+9,240,what is good against clodsire,2980
+9,241,what is good against farigiraf,2981
+9,242,what is good against dudunsparce,2982
+9,243,what is good against kingambit,2983
+9,244,what is good against great tusk,2984
+9,245,what is good against scream tail,2985
+9,246,what is good against brute bonnet,2986
+9,247,what is good against flutter mane,2987
+9,248,what is good against slither wing,2988
+9,249,what is good against sandy shocks,2989
+9,250,what is good against iron treads,2990
+9,251,what is good against iron bundle,2991
+9,252,what is good against iron hands,2992
+9,253,what is good against iron jugulis,2993
+9,254,what is good against iron moth,2994
+9,255,what is good against iron thorns,2995
+9,256,what is good against frigibax,2996
+9,257,what is good against arctibax,2997
+9,258,what is good against baxcalibur,2998
+9,259,what is good against gimmighoul,2999
+9,260,what is good against gholdengo,3000
+9,261,what is good against wo chien,3001
+9,262,what is good against chien pao,3002
+9,263,what is good against ting lu,3003
+9,264,what is good against chi yu,3004
+9,265,what is good against roaring moon,3005
+9,266,what is good against iron valiant,3006
+9,267,what is good against koraidon,3007
+9,268,what is good against miraidon,3008
+9,269,what is good against walking wake,3009
+9,270,what is good against iron leaves,3010
+9,271,what is good against dipplin,3011
+9,272,what is good against poltchageist,3012
+9,273,what is good against sinistcha,3013
+9,274,what is good against okidogi,3014
+9,275,what is good against munkidori,3015
+9,276,what is good against fezandipiti,3016
+9,277,what is good against ogerpon,3017
+9,278,what is good against archaludon,3018
+9,279,what is good against hydrapple,3019
+9,280,what is good against gouging fire,3020
+9,281,what is good against raging bolt,3021
+9,282,what is good against iron boulder,3022
+9,283,what is good against iron crown,3023
+9,284,what is good against terapagos,3024
+9,285,what is good against pecharunt,3025
+9,286,type mode,3500
+10,1,what is good against normal,4000
+10,2,what is good against normal fire,4001
+10,3,what is good against normal water,4002
+10,4,what is good against normal electric,4003
+10,5,what is good against normal grass,4004
+10,6,what is good against normal ice,4005
+10,7,what is good against normal fighting,4006
+10,8,what is good against normal poison,4007
+10,9,what is good against normal ground,4008
+10,10,what is good against normal flying,4009
+10,11,what is good against normal psychic,4010
+10,12,what is good against normal bug,4011
+10,13,what is good against normal rock,4012
+10,14,what is good against normal ghost,4013
+10,15,what is good against normal dragon,4014
+10,16,what is good against normal dark,4015
+10,17,what is good against normal steel,4016
+10,18,what is good against normal fairy,4017
+10,19,what is good against fire normal,4018
+10,20,what is good against fire,4019
+10,21,what is good against fire water,4020
+10,22,what is good against fire electric,4021
+10,23,what is good against fire grass,4022
+10,24,what is good against fire ice,4023
+10,25,what is good against fire fighting,4024
+10,26,what is good against fire poison,4025
+10,27,what is good against fire ground,4026
+10,28,what is good against fire flying,4027
+10,29,what is good against fire psychic,4028
+10,30,what is good against fire bug,4029
+10,31,what is good against fire rock,4030
+10,32,what is good against fire ghost,4031
+10,33,what is good against fire dragon,4032
+10,34,what is good against fire dark,4033
+10,35,what is good against fire steel,4034
+10,36,what is good against fire fairy,4035
+10,37,what is good against water normal,4036
+10,38,what is good against water fire,4037
+10,39,what is good against water,4038
+10,40,what is good against water electric,4039
+10,41,what is good against water grass,4040
+10,42,what is good against water ice,4041
+10,43,what is good against water fighting,4042
+10,44,what is good against water poison,4043
+10,45,what is good against water ground,4044
+10,46,what is good against water flying,4045
+10,47,what is good against water psychic,4046
+10,48,what is good against water bug,4047
+10,49,what is good against water rock,4048
+10,50,what is good against water ghost,4049
+10,51,what is good against water dragon,4050
+10,52,what is good against water dark,4051
+10,53,what is good against water steel,4052
+10,54,what is good against water fairy,4053
+10,55,what is good against electric normal,4054
+10,56,what is good against electric fire,4055
+10,57,what is good against electric water,4056
+10,58,what is good against electric,4057
+10,59,what is good against electric grass,4058
+10,60,what is good against electric ice,4059
+10,61,what is good against electric fighting,4060
+10,62,what is good against electric poison,4061
+10,63,what is good against electric ground,4062
+10,64,what is good against electric flying,4063
+10,65,what is good against electric psychic,4064
+10,66,what is good against electric bug,4065
+10,67,what is good against electric rock,4066
+10,68,what is good against electric ghost,4067
+10,69,what is good against electric dragon,4068
+10,70,what is good against electric dark,4069
+10,71,what is good against electric steel,4070
+10,72,what is good against electric fairy,4071
+10,73,what is good against grass normal,4072
+10,74,what is good against grass fire,4073
+10,75,what is good against grass water,4074
+10,76,what is good against grass electric,4075
+10,77,what is good against grass,4076
+10,78,what is good against grass ice,4077
+10,79,what is good against grass fighting,4078
+10,80,what is good against grass poison,4079
+10,81,what is good against grass ground,4080
+10,82,what is good against grass flying,4081
+10,83,what is good against grass psychic,4082
+10,84,what is good against grass bug,4083
+10,85,what is good against grass rock,4084
+10,86,what is good against grass ghost,4085
+10,87,what is good against grass dragon,4086
+10,88,what is good against grass dark,4087
+10,89,what is good against grass steel,4088
+10,90,what is good against grass fairy,4089
+10,91,what is good against ice normal,4090
+10,92,what is good against ice fire,4091
+10,93,what is good against ice water,4092
+10,94,what is good against ice electric,4093
+10,95,what is good against ice grass,4094
+10,96,what is good against ice,4095
+10,97,what is good against ice fighting,4096
+10,98,what is good against ice poison,4097
+10,99,what is good against ice ground,4098
+10,100,what is good against ice flying,4099
+10,101,what is good against ice psychic,4100
+10,102,what is good against ice bug,4101
+10,103,what is good against ice rock,4102
+10,104,what is good against ice ghost,4103
+10,105,what is good against ice dragon,4104
+10,106,what is good against ice dark,4105
+10,107,what is good against ice steel,4106
+10,108,what is good against ice fairy,4107
+10,109,what is good against fighting normal,4108
+10,110,what is good against fighting fire,4109
+10,111,what is good against fighting water,4110
+10,112,what is good against fighting electric,4111
+10,113,what is good against fighting grass,4112
+10,114,what is good against fighting ice,4113
+10,115,what is good against fighting,4114
+10,116,what is good against fighting poison,4115
+10,117,what is good against fighting ground,4116
+10,118,what is good against fighting flying,4117
+10,119,what is good against fighting psychic,4118
+10,120,what is good against fighting bug,4119
+10,121,what is good against fighting rock,4120
+10,122,what is good against fighting ghost,4121
+10,123,what is good against fighting dragon,4122
+10,124,what is good against fighting dark,4123
+10,125,what is good against fighting steel,4124
+10,126,what is good against fighting fairy,4125
+10,127,what is good against poison normal,4126
+10,128,what is good against poison fire,4127
+10,129,what is good against poison water,4128
+10,130,what is good against poison electric,4129
+10,131,what is good against poison grass,4130
+10,132,what is good against poison ice,4131
+10,133,what is good against poison fighting,4132
+10,134,what is good against poison,4133
+10,135,what is good against poison ground,4134
+10,136,what is good against poison flying,4135
+10,137,what is good against poison psychic,4136
+10,138,what is good against poison bug,4137
+10,139,what is good against poison rock,4138
+10,140,what is good against poison ghost,4139
+10,141,what is good against poison dragon,4140
+10,142,what is good against poison dark,4141
+10,143,what is good against poison steel,4142
+10,144,what is good against poison fairy,4143
+10,145,what is good against ground normal,4144
+10,146,what is good against ground fire,4145
+10,147,what is good against ground water,4146
+10,148,what is good against ground electric,4147
+10,149,what is good against ground grass,4148
+10,150,what is good against ground ice,4149
+10,151,what is good against ground fighting,4150
+10,152,what is good against ground poison,4151
+10,153,what is good against ground,4152
+10,154,what is good against ground flying,4153
+10,155,what is good against ground psychic,4154
+10,156,what is good against ground bug,4155
+10,157,what is good against ground rock,4156
+10,158,what is good against ground ghost,4157
+10,159,what is good against ground dragon,4158
+10,160,what is good against ground dark,4159
+10,161,what is good against ground steel,4160
+10,162,what is good against ground fairy,4161
+10,163,what is good against flying normal,4162
+10,164,what is good against flying fire,4163
+10,165,what is good against flying water,4164
+10,166,what is good against flying electric,4165
+10,167,what is good against flying grass,4166
+10,168,what is good against flying ice,4167
+10,169,what is good against flying fighting,4168
+10,170,what is good against flying poison,4169
+10,171,what is good against flying ground,4170
+10,172,what is good against flying,4171
+10,173,what is good against flying psychic,4172
+10,174,what is good against flying bug,4173
+10,175,what is good against flying rock,4174
+10,176,what is good against flying ghost,4175
+10,177,what is good against flying dragon,4176
+10,178,what is good against flying dark,4177
+10,179,what is good against flying steel,4178
+10,180,what is good against flying fairy,4179
+10,181,what is good against psychic normal,4180
+10,182,what is good against psychic fire,4181
+10,183,what is good against psychic water,4182
+10,184,what is good against psychic electric,4183
+10,185,what is good against psychic grass,4184
+10,186,what is good against psychic ice,4185
+10,187,what is good against psychic fighting,4186
+10,188,what is good against psychic poison,4187
+10,189,what is good against psychic ground,4188
+10,190,what is good against psychic flying,4189
+10,191,what is good against psychic,4190
+10,192,what is good against psychic bug,4191
+10,193,what is good against psychic rock,4192
+10,194,what is good against psychic ghost,4193
+10,195,what is good against psychic dragon,4194
+10,196,what is good against psychic dark,4195
+10,197,what is good against psychic steel,4196
+10,198,what is good against psychic fairy,4197
+10,199,what is good against bug normal,4198
+10,200,what is good against bug fire,4199
+10,201,what is good against bug water,4200
+10,202,what is good against bug electric,4201
+10,203,what is good against bug grass,4202
+10,204,what is good against bug ice,4203
+10,205,what is good against bug fighting,4204
+10,206,what is good against bug poison,4205
+10,207,what is good against bug ground,4206
+10,208,what is good against bug flying,4207
+10,209,what is good against bug psychic,4208
+10,210,what is good against bug,4209
+10,211,what is good against bug rock,4210
+10,212,what is good against bug ghost,4211
+10,213,what is good against bug dragon,4212
+10,214,what is good against bug dark,4213
+10,215,what is good against bug steel,4214
+10,216,what is good against bug fairy,4215
+10,217,what is good against rock normal,4216
+10,218,what is good against rock fire,4217
+10,219,what is good against rock water,4218
+10,220,what is good against rock electric,4219
+10,221,what is good against rock grass,4220
+10,222,what is good against rock ice,4221
+10,223,what is good against rock fighting,4222
+10,224,what is good against rock poison,4223
+10,225,what is good against rock ground,4224
+10,226,what is good against rock flying,4225
+10,227,what is good against rock psychic,4226
+10,228,what is good against rock bug,4227
+10,229,what is good against rock,4228
+10,230,what is good against rock ghost,4229
+10,231,what is good against rock dragon,4230
+10,232,what is good against rock dark,4231
+10,233,what is good against rock steel,4232
+10,234,what is good against rock fairy,4233
+10,235,what is good against ghost normal,4234
+10,236,what is good against ghost fire,4235
+10,237,what is good against ghost water,4236
+10,238,what is good against ghost electric,4237
+10,239,what is good against ghost grass,4238
+10,240,what is good against ghost ice,4239
+10,241,what is good against ghost fighting,4240
+10,242,what is good against ghost poison,4241
+10,243,what is good against ghost ground,4242
+10,244,what is good against ghost flying,4243
+10,245,what is good against ghost psychic,4244
+10,246,what is good against ghost bug,4245
+10,247,what is good against ghost rock,4246
+10,248,what is good against ghost,4247
+10,249,what is good against ghost dragon,4248
+10,250,what is good against ghost dark,4249
+10,251,what is good against ghost steel,4250
+10,252,what is good against ghost fairy,4251
+10,253,what is good against dragon normal,4252
+10,254,what is good against dragon fire,4253
+10,255,what is good against dragon water,4254
+10,256,what is good against dragon electric,4255
+10,257,what is good against dragon grass,4256
+10,258,what is good against dragon ice,4257
+10,259,what is good against dragon fighting,4258
+10,260,what is good against dragon poison,4259
+10,261,what is good against dragon ground,4260
+10,262,what is good against dragon flying,4261
+10,263,what is good against dragon psychic,4262
+10,264,what is good against dragon bug,4263
+10,265,what is good against dragon rock,4264
+10,266,what is good against dragon ghost,4265
+10,267,what is good against dragon,4266
+10,268,what is good against dragon dark,4267
+10,269,what is good against dragon steel,4268
+10,270,what is good against dragon fairy,4269
+10,271,what is good against dark normal,4270
+10,272,what is good against dark fire,4271
+10,273,what is good against dark water,4272
+10,274,what is good against dark electric,4273
+10,275,what is good against dark grass,4274
+10,276,what is good against dark ice,4275
+10,277,what is good against dark fighting,4276
+10,278,what is good against dark poison,4277
+10,279,what is good against dark ground,4278
+10,280,what is good against dark flying,4279
+10,281,what is good against dark psychic,4280
+10,282,what is good against dark bug,4281
+10,283,what is good against dark rock,4282
+10,284,what is good against dark ghost,4283
+10,285,what is good against dark dragon,4284
+10,286,what is good against dark,4285
+10,287,what is good against dark steel,4286
+10,288,what is good against dark fairy,4287
+10,289,what is good against steel normal,4288
+10,290,what is good against steel fire,4289
+10,291,what is good against steel water,4290
+10,292,what is good against steel electric,4291
+10,293,what is good against steel grass,4292
+10,294,what is good against steel ice,4293
+10,295,what is good against steel fighting,4294
+10,296,what is good against steel poison,4295
+10,297,what is good against steel ground,4296
+10,298,what is good against steel flying,4297
+10,299,what is good against steel psychic,4298
+10,300,what is good against steel bug,4299
+10,301,what is good against steel rock,4300
+10,302,what is good against steel ghost,4301
+10,303,what is good against steel dragon,4302
+10,304,what is good against steel dark,4303
+10,305,what is good against steel,4304
+10,306,what is good against steel fairy,4305
+10,307,what is good against fairy normal,4306
+10,308,what is good against fairy fire,4307
+10,309,what is good against fairy water,4308
+10,310,what is good against fairy electric,4309
+10,311,what is good against fairy grass,4310
+10,312,what is good against fairy ice,4311
+10,313,what is good against fairy fighting,4312
+10,314,what is good against fairy poison,4313
+10,315,what is good against fairy ground,4314
+10,316,what is good against fairy flying,4315
+10,317,what is good against fairy psychic,4316
+10,318,what is good against fairy bug,4317
+10,319,what is good against fairy rock,4318
+10,320,what is good against fairy ghost,4319
+10,321,what is good against fairy dragon,4320
+10,322,what is good against fairy dark,4321
+10,323,what is good against fairy steel,4322
+10,324,what is good against fairy,4323
+10,325,back,1142
+10,326,name mode,1142
+10,327,show entry,1107

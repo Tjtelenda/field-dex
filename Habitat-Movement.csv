@@ -1,0 +1,989 @@
+﻿No,Species,Scene,Placement,Animation,Sheet path,Contributors
+1,Bulbasaur,Deepgreen,Ground,Idle / Walk,sprite/0001/,CHUNSOFT
+2,Ivysaur,Deepgreen,Ground,Idle / Walk,sprite/0002/,CHUNSOFT
+3,Venusaur,Deepgreen,Ground,Idle / Walk,sprite/0003/,CHUNSOFT
+4,Charmander,Ember Ridge,Ground,Idle / Walk,sprite/0004/,CHUNSOFT
+5,Charmeleon,Ember Ridge,Ground,Idle / Walk,sprite/0005/,CHUNSOFT / <@!199989579682414592> / bwappi / Grimlin
+6,Charizard,Ember Ridge,Ground,Idle / Walk,sprite/0006/,CHUNSOFT / Emboarger
+7,Squirtle,Reed Bank,Ground,Idle / Walk,sprite/0007/,CHUNSOFT
+8,Wartortle,Reed Bank,Ground,Idle / Walk,sprite/0008/,CHUNSOFT
+9,Blastoise,Reed Bank,Ground,Idle / Walk,sprite/0009/,CHUNSOFT
+10,Caterpie,Deepgreen,Ground,Idle / Walk,sprite/0010/,CHUNSOFT
+11,Metapod,Deepgreen,Ground,Idle / Walk,sprite/0011/,CHUNSOFT
+12,Butterfree,Deepgreen,Air,FlapAround,sprite/0012/,CHUNSOFT
+13,Weedle,Deepgreen,Ground,Idle / Walk,sprite/0013/,CHUNSOFT
+14,Kakuna,Deepgreen,Ground,Idle / Walk,sprite/0014/,CHUNSOFT
+15,Beedrill,Deepgreen,Air,Hover,sprite/0015/,CHUNSOFT
+16,Pidgey,Sky Isle,Air,FlapAround,sprite/0016/,CHUNSOFT / JFain
+17,Pidgeotto,Sky Isle,Air,FlapAround,sprite/0017/,CHUNSOFT
+18,Pidgeot,Sky Isle,Air,FlapAround,sprite/0018/,CHUNSOFT
+19,Rattata,Deepgreen,Ground,Idle / Walk,sprite/0019/,CHUNSOFT
+20,Raticate,Deepgreen,Ground,Idle / Walk,sprite/0020/,CHUNSOFT
+21,Spearow,Sky Isle,Air,Hover,sprite/0021/,CHUNSOFT
+22,Fearow,Sky Isle,Air,Hover,sprite/0022/,CHUNSOFT
+23,Ekans,Deepgreen,Ground,Idle / Walk,sprite/0023/,CHUNSOFT / Emmuffin
+24,Arbok,Deepgreen,Ground,Idle / Walk,sprite/0024/,CHUNSOFT
+25,Pikachu,Deepgreen,Ground,Idle / Walk,sprite/0025/,CHUNSOFT
+26,Raichu,Deepgreen,Ground,Idle / Walk,sprite/0026/,CHUNSOFT / Grimlin / Top_Kec
+27,Sandshrew,Sun Canyon,Ground,Idle / Walk,sprite/0027/,CHUNSOFT / Emboarger / 3P1C
+28,Sandslash,Sun Canyon,Ground,Idle / Walk,sprite/0028/,CHUNSOFT / Emmuffin
+29,Nidoran♀,Deepgreen,Ground,Idle / Walk,sprite/0029/,CHUNSOFT
+30,Nidorina,Deepgreen,Ground,Idle / Walk,sprite/0030/,CHUNSOFT
+31,Nidoqueen,Sun Canyon,Ground,Idle / Walk,sprite/0031/,CHUNSOFT
+32,Nidoran♂,Deepgreen,Ground,Idle / Walk,sprite/0032/,CHUNSOFT
+33,Nidorino,Deepgreen,Ground,Idle / Walk,sprite/0033/,CHUNSOFT
+34,Nidoking,Sun Canyon,Ground,Idle / Walk,sprite/0034/,CHUNSOFT
+35,Clefairy,Sky Isle,Ground,Idle / Walk,sprite/0035/,CHUNSOFT
+36,Clefable,Sky Isle,Ground,Idle / Walk,sprite/0036/,CHUNSOFT
+37,Vulpix,Ember Ridge,Ground,Idle / Walk,sprite/0037/,CHUNSOFT
+38,Ninetales,Ember Ridge,Ground,Idle / Walk,sprite/0038/,CHUNSOFT / baronessfaron
+39,Jigglypuff,Deepgreen,Ground,Idle / Walk,sprite/0039/,CHUNSOFT / JFain
+40,Wigglytuff,Deepgreen,Ground,Idle / Walk,sprite/0040/,CHUNSOFT
+41,Zubat,Sky Isle,Air,Hover / Shoot,sprite/0041/,CHUNSOFT
+42,Golbat,Sky Isle,Air,Hover,sprite/0042/,CHUNSOFT
+43,Oddish,Deepgreen,Ground,Idle / Walk,sprite/0043/,CHUNSOFT
+44,Gloom,Deepgreen,Ground,Idle / Walk,sprite/0044/,CHUNSOFT
+45,Vileplume,Deepgreen,Ground,Idle / Walk,sprite/0045/,CHUNSOFT
+46,Paras,Deepgreen,Ground,Idle / Walk,sprite/0046/,CHUNSOFT
+47,Parasect,Deepgreen,Ground,Idle / Walk,sprite/0047/,CHUNSOFT
+48,Venonat,Deepgreen,Ground,Idle / Walk,sprite/0048/,CHUNSOFT / anomalocaris
+49,Venomoth,Deepgreen,Air,FlapAround,sprite/0049/,CHUNSOFT
+50,Diglett,Sun Canyon,Ground,Idle / Walk,sprite/0050/,CHUNSOFT
+51,Dugtrio,Sun Canyon,Ground,Idle / Walk,sprite/0051/,CHUNSOFT
+52,Meowth,Deepgreen,Ground,Idle / Walk,sprite/0052/,CHUNSOFT
+53,Persian,Deepgreen,Ground,Idle / Walk,sprite/0053/,CHUNSOFT
+54,Psyduck,Reed Bank,Ground,Idle / Walk,sprite/0054/,CHUNSOFT
+55,Golduck,Reed Bank,Ground,Idle / Walk,sprite/0055/,CHUNSOFT
+56,Mankey,Sun Canyon,Ground,Idle / Walk,sprite/0056/,CHUNSOFT
+57,Primeape,Sun Canyon,Ground,Idle / Walk,sprite/0057/,CHUNSOFT
+58,Growlithe,Ember Ridge,Ground,Idle / Walk,sprite/0058/,CHUNSOFT / Emmuffin / JustAGunk
+59,Arcanine,Ember Ridge,Ground,Idle / Walk,sprite/0059/,CHUNSOFT
+60,Poliwag,Reed Bank,Ground,Idle / Walk,sprite/0060/,CHUNSOFT
+61,Poliwhirl,Reed Bank,Ground,Idle / Walk,sprite/0061/,CHUNSOFT
+62,Poliwrath,Reed Bank,Ground,Idle / Walk,sprite/0062/,CHUNSOFT
+63,Abra,Moon Grove,Ground,Idle / Walk,sprite/0063/,CHUNSOFT / Emmuffin
+64,Kadabra,Moon Grove,Ground,Idle / Walk,sprite/0064/,CHUNSOFT
+65,Alakazam,Moon Grove,Ground,Idle / Walk,sprite/0065/,CHUNSOFT
+66,Machop,Sun Canyon,Ground,Idle / Walk,sprite/0066/,CHUNSOFT / Emboarger
+67,Machoke,Sun Canyon,Ground,Idle / Walk,sprite/0067/,CHUNSOFT
+68,Machamp,Sun Canyon,Ground,Idle / Walk,sprite/0068/,CHUNSOFT
+69,Bellsprout,Deepgreen,Ground,Idle / Walk,sprite/0069/,CHUNSOFT
+70,Weepinbell,Deepgreen,Ground,Idle / Walk,sprite/0070/,CHUNSOFT
+71,Victreebel,Deepgreen,Ground,Idle / Walk,sprite/0071/,CHUNSOFT
+72,Tentacool,Coral Reef,Swim,Walk,sprite/0072/,CHUNSOFT
+73,Tentacruel,Coral Reef,Swim,Walk,sprite/0073/,CHUNSOFT
+74,Geodude,Sun Canyon,Ground,Idle / Walk,sprite/0074/,CHUNSOFT
+75,Graveler,Sun Canyon,Ground,Idle / Walk,sprite/0075/,CHUNSOFT / Emmuffin
+76,Golem,Sun Canyon,Ground,Idle / Walk,sprite/0076/,CHUNSOFT / Emmuffin
+77,Ponyta,Ember Ridge,Ground,Idle / Walk,sprite/0077/,CHUNSOFT / JFain
+78,Rapidash,Ember Ridge,Ground,Idle / Walk,sprite/0078/,CHUNSOFT
+79,Slowpoke,Reed Bank,Ground,Idle / Walk,sprite/0079/,CHUNSOFT
+80,Slowbro,Reed Bank,Ground,Idle / Walk,sprite/0080/,CHUNSOFT
+81,Magnemite,Sun Canyon,Air,Idle,sprite/0081/,CHUNSOFT
+82,Magneton,Sun Canyon,Air,Idle,sprite/0082/,CHUNSOFT
+83,Farfetch’d,Sky Isle,Ground,Idle / Walk,sprite/0083/,CHUNSOFT
+84,Doduo,Sky Isle,Ground,Idle / Walk,sprite/0084/,CHUNSOFT
+85,Dodrio,Sky Isle,Ground,Idle / Walk,sprite/0085/,CHUNSOFT
+86,Seel,Reed Bank,Ground,Idle / Walk,sprite/0086/,CHUNSOFT
+87,Dewgong,Snowcap,Ground,Idle / Walk,sprite/0087/,CHUNSOFT
+88,Grimer,Deepgreen,Ground,Idle / Walk,sprite/0088/,CHUNSOFT
+89,Muk,Deepgreen,Ground,Idle / Walk,sprite/0089/,CHUNSOFT
+90,Shellder,Coral Reef,Seabed,Walk,sprite/0090/,CHUNSOFT
+91,Cloyster,Coral Reef,Seabed,Walk,sprite/0091/,CHUNSOFT
+92,Gastly,Moon Grove,Air,Idle,sprite/0092/,CHUNSOFT
+93,Haunter,Moon Grove,Air,Idle,sprite/0093/,CHUNSOFT
+94,Gengar,Moon Grove,Ground,Idle / Walk,sprite/0094/,CHUNSOFT / Emboarger
+95,Onix,Sun Canyon,Ground,Idle / Walk,sprite/0095/,CHUNSOFT
+96,Drowzee,Moon Grove,Ground,Idle / Walk,sprite/0096/,CHUNSOFT
+97,Hypno,Moon Grove,Ground,Idle / Walk,sprite/0097/,CHUNSOFT
+98,Krabby,Coral Reef,Seabed,Walk,sprite/0098/,CHUNSOFT
+99,Kingler,Coral Reef,Seabed,Walk,sprite/0099/,CHUNSOFT
+100,Voltorb,Deepgreen,Ground,Idle / Walk,sprite/0100/,CHUNSOFT / Emboarger
+101,Electrode,Deepgreen,Ground,Idle / Walk,sprite/0101/,CHUNSOFT
+102,Exeggcute,Moon Grove,Ground,Idle / Walk,sprite/0102/,CHUNSOFT
+103,Exeggutor,Moon Grove,Ground,Idle / Walk,sprite/0103/,CHUNSOFT
+104,Cubone,Sun Canyon,Ground,Idle / Walk,sprite/0104/,CHUNSOFT / Emmuffin / Sceptile / Some_Shinx
+105,Marowak,Sun Canyon,Ground,Idle / Walk,sprite/0105/,CHUNSOFT
+106,Hitmonlee,Sun Canyon,Ground,Idle / Walk,sprite/0106/,CHUNSOFT
+107,Hitmonchan,Sun Canyon,Ground,Idle / Walk,sprite/0107/,CHUNSOFT
+108,Lickitung,Deepgreen,Ground,Idle / Walk,sprite/0108/,CHUNSOFT
+109,Koffing,Deepgreen,Air,Idle,sprite/0109/,CHUNSOFT
+110,Weezing,Deepgreen,Air,Idle,sprite/0110/,CHUNSOFT
+111,Rhyhorn,Sun Canyon,Ground,Idle / Walk,sprite/0111/,CHUNSOFT
+112,Rhydon,Sun Canyon,Ground,Idle / Walk,sprite/0112/,CHUNSOFT
+113,Chansey,Deepgreen,Ground,Idle / Walk,sprite/0113/,CHUNSOFT
+114,Tangela,Deepgreen,Ground,Idle / Walk,sprite/0114/,CHUNSOFT
+115,Kangaskhan,Deepgreen,Ground,Idle / Walk,sprite/0115/,CHUNSOFT
+116,Horsea,Coral Reef,Swim,Walk,sprite/0116/,CHUNSOFT
+117,Seadra,Coral Reef,Swim,Walk,sprite/0117/,CHUNSOFT
+118,Goldeen,Coral Reef,Swim,Walk,sprite/0118/,CHUNSOFT
+119,Seaking,Coral Reef,Swim,Walk,sprite/0119/,CHUNSOFT
+120,Staryu,Coral Reef,Swim,Walk,sprite/0120/,CHUNSOFT
+121,Starmie,Coral Reef,Swim,Walk,sprite/0121/,CHUNSOFT
+122,Mr. Mime,Moon Grove,Ground,Idle / Walk,sprite/0122/,CHUNSOFT
+123,Scyther,Sky Isle,Air,Idle,sprite/0123/,CHUNSOFT
+124,Jynx,Snowcap,Ground,Idle / Walk,sprite/0124/,CHUNSOFT
+125,Electabuzz,Deepgreen,Ground,Idle / Walk,sprite/0125/,CHUNSOFT
+126,Magmar,Ember Ridge,Ground,Idle / Walk,sprite/0126/,CHUNSOFT
+127,Pinsir,Deepgreen,Ground,Idle / Walk,sprite/0127/,CHUNSOFT
+128,Tauros,Deepgreen,Ground,Idle / Walk,sprite/0128/,CHUNSOFT
+129,Magikarp,Coral Reef,Swim,Walk,sprite/0129/,CHUNSOFT
+130,Gyarados,Coral Reef,Swim,Walk,sprite/0130/,CHUNSOFT
+131,Lapras,Snowcap,Ground,Idle / Walk,sprite/0131/,CHUNSOFT
+132,Ditto,Deepgreen,Ground,Idle / Walk,sprite/0132/,CHUNSOFT / Caitemis
+133,Eevee,Deepgreen,Ground,Idle / Walk,sprite/0133/,CHUNSOFT
+134,Vaporeon,Deepgreen,Ground,Idle / Walk,sprite/0134/,CHUNSOFT
+135,Jolteon,Deepgreen,Ground,Idle / Walk,sprite/0135/,CHUNSOFT / dmDash
+136,Flareon,Deepgreen,Ground,Idle / Walk,sprite/0136/,CHUNSOFT / Ginnie / JFain
+137,Porygon,Deepgreen,Ground,Idle / Walk,sprite/0137/,CHUNSOFT
+138,Omanyte,Coral Reef,Seabed,Walk,sprite/0138/,CHUNSOFT
+139,Omastar,Coral Reef,Seabed,Walk,sprite/0139/,CHUNSOFT
+140,Kabuto,Coral Reef,Seabed,Walk,sprite/0140/,CHUNSOFT / anomalocaris
+141,Kabutops,Coral Reef,Seabed,Walk,sprite/0141/,CHUNSOFT
+142,Aerodactyl,Sky Isle,Air,Hover,sprite/0142/,CHUNSOFT
+143,Snorlax,Deepgreen,Ground,Idle / Walk,sprite/0143/,CHUNSOFT
+144,Articuno,Snowcap,Ground,Idle / Walk,sprite/0144/,CHUNSOFT
+145,Zapdos,Sky Isle,Air,Idle,sprite/0145/,CHUNSOFT
+146,Moltres,Ember Ridge,Air,Hover,sprite/0146/,CHUNSOFT
+147,Dratini,Sun Canyon,Ground,Idle / Walk,sprite/0147/,CHUNSOFT / JFain
+148,Dragonair,Sun Canyon,Ground,Idle / Walk,sprite/0148/,CHUNSOFT
+149,Dragonite,Sky Isle,Ground,Idle / Walk,sprite/0149/,CHUNSOFT / SethY / Deeshura
+150,Mewtwo,Moon Grove,Air,Hover,sprite/0150/,CHUNSOFT / JFain
+151,Mew,Moon Grove,Ground,Idle / Walk,sprite/0151/,CHUNSOFT / JFain
+152,Chikorita,Deepgreen,Ground,Idle / Walk,sprite/0152/,CHUNSOFT
+153,Bayleef,Deepgreen,Ground,Idle / Walk,sprite/0153/,CHUNSOFT
+154,Meganium,Deepgreen,Ground,Idle / Walk,sprite/0154/,CHUNSOFT
+155,Cyndaquil,Ember Ridge,Ground,Idle / Walk,sprite/0155/,CHUNSOFT
+156,Quilava,Ember Ridge,Ground,Idle / Walk,sprite/0156/,CHUNSOFT / JFain
+157,Typhlosion,Ember Ridge,Ground,Idle / Walk,sprite/0157/,CHUNSOFT / Emmuffin
+158,Totodile,Reed Bank,Ground,Idle / Walk,sprite/0158/,CHUNSOFT
+159,Croconaw,Reed Bank,Ground,Idle / Walk,sprite/0159/,CHUNSOFT
+160,Feraligatr,Reed Bank,Ground,Idle / Walk,sprite/0160/,CHUNSOFT
+161,Sentret,Deepgreen,Ground,Idle / Walk,sprite/0161/,CHUNSOFT / Emmuffin / Neat_Neato
+162,Furret,Deepgreen,Ground,Idle / Walk,sprite/0162/,CHUNSOFT / Neat_Neato
+163,Hoothoot,Sky Isle,Ground,Idle / Walk,sprite/0163/,CHUNSOFT
+164,Noctowl,Sky Isle,Ground,Idle / Walk,sprite/0164/,CHUNSOFT / Emmuffin
+165,Ledyba,Sky Isle,Air,Hover,sprite/0165/,CHUNSOFT / JFain
+166,Ledian,Sky Isle,Air,Hover,sprite/0166/,CHUNSOFT
+167,Spinarak,Deepgreen,Ground,Idle / Walk,sprite/0167/,CHUNSOFT
+168,Ariados,Deepgreen,Ground,Idle / Walk,sprite/0168/,CHUNSOFT
+169,Crobat,Sky Isle,Air,Idle,sprite/0169/,CHUNSOFT
+170,Chinchou,Coral Reef,Swim,Walk,sprite/0170/,CHUNSOFT
+171,Lanturn,Coral Reef,Swim,Float,sprite/0171/,CHUNSOFT / JFain
+172,Pichu,Deepgreen,Ground,Idle / Walk,sprite/0172/,CHUNSOFT / Spikey-Valentine
+173,Cleffa,Sky Isle,Ground,Idle / Walk,sprite/0173/,CHUNSOFT
+174,Igglybuff,Deepgreen,Ground,Idle / Walk,sprite/0174/,CHUNSOFT
+175,Togepi,Deepgreen,Ground,Idle / Walk,sprite/0175/,CHUNSOFT
+176,Togetic,Sky Isle,Air,Hover,sprite/0176/,CHUNSOFT / Emmuffin
+177,Natu,Moon Grove,Air,Hover,sprite/0177/,CHUNSOFT / Hanbei
+178,Xatu,Moon Grove,Ground,Idle / Walk,sprite/0178/,CHUNSOFT
+179,Mareep,Deepgreen,Ground,Idle / Walk,sprite/0179/,CHUNSOFT / Emmuffin
+180,Flaaffy,Deepgreen,Ground,Idle / Walk,sprite/0180/,CHUNSOFT / Emmuffin
+181,Ampharos,Deepgreen,Ground,Idle / Walk,sprite/0181/,CHUNSOFT
+182,Bellossom,Deepgreen,Ground,Idle / Walk,sprite/0182/,CHUNSOFT
+183,Marill,Reed Bank,Ground,Idle / Walk,sprite/0183/,CHUNSOFT / JFain
+184,Azumarill,Reed Bank,Ground,Idle / Walk,sprite/0184/,CHUNSOFT
+185,Sudowoodo,Sun Canyon,Ground,Idle / Walk,sprite/0185/,CHUNSOFT
+186,Politoed,Reed Bank,Ground,Idle / Walk,sprite/0186/,CHUNSOFT
+187,Hoppip,Sky Isle,Air,FlapAround / Twirl,sprite/0187/,CHUNSOFT
+188,Skiploom,Sky Isle,Air,FlapAround / Twirl,sprite/0188/,CHUNSOFT
+189,Jumpluff,Sky Isle,Air,Hover,sprite/0189/,CHUNSOFT
+190,Aipom,Deepgreen,Ground,Idle / Walk,sprite/0190/,CHUNSOFT / JFain
+191,Sunkern,Deepgreen,Ground,Idle / Walk,sprite/0191/,CHUNSOFT / Emboarger
+192,Sunflora,Deepgreen,Ground,Idle / Walk,sprite/0192/,CHUNSOFT
+193,Yanma,Sky Isle,Air,Idle,sprite/0193/,CHUNSOFT
+194,Wooper,Reed Bank,Ground,Idle / Walk,sprite/0194/,CHUNSOFT / Caitemis / Anon / Uni
+195,Quagsire,Reed Bank,Ground,Idle / Walk,sprite/0195/,CHUNSOFT
+196,Espeon,Deepgreen,Ground,Idle / Walk,sprite/0196/,CHUNSOFT
+197,Umbreon,Deepgreen,Ground,Idle / Walk,sprite/0197/,CHUNSOFT / Emmuffin
+198,Murkrow,Moon Grove,Air,FlapAround,sprite/0198/,CHUNSOFT / Smalusion / Caitemis
+199,Slowking,Reed Bank,Ground,Idle / Walk,sprite/0199/,CHUNSOFT
+200,Misdreavus,Moon Grove,Ground,Idle / Walk,sprite/0200/,CHUNSOFT / Emboarger
+201,Unown,Moon Grove,Air,Idle,sprite/0201/,CHUNSOFT
+202,Wobbuffet,Moon Grove,Ground,Idle / Walk,sprite/0202/,CHUNSOFT
+203,Girafarig,Moon Grove,Ground,Idle / Walk,sprite/0203/,CHUNSOFT / JFain
+204,Pineco,Deepgreen,Ground,Idle / Walk,sprite/0204/,CHUNSOFT
+205,Forretress,Deepgreen,Ground,Idle / Walk,sprite/0205/,CHUNSOFT
+206,Dunsparce,Deepgreen,Ground,Idle / Walk,sprite/0206/,CHUNSOFT / G〜 / Hanbei
+207,Gligar,Sky Isle,Air,Idle,sprite/0207/,CHUNSOFT / JFain
+208,Steelix,Sun Canyon,Ground,Idle / Walk,sprite/0208/,CHUNSOFT
+209,Snubbull,Deepgreen,Ground,Idle / Walk,sprite/0209/,CHUNSOFT / Emmuffin
+210,Granbull,Deepgreen,Ground,Idle / Walk,sprite/0210/,CHUNSOFT
+211,Qwilfish,Coral Reef,Swim,Walk,sprite/0211/,CHUNSOFT
+212,Scizor,Deepgreen,Ground,Idle / Walk,sprite/0212/,CHUNSOFT
+213,Shuckle,Deepgreen,Ground,Idle / Walk,sprite/0213/,CHUNSOFT
+214,Heracross,Deepgreen,Ground,Idle / Walk,sprite/0214/,CHUNSOFT
+215,Sneasel,Snowcap,Ground,Idle / Walk,sprite/0215/,CHUNSOFT / JFain / Grimlin
+216,Teddiursa,Deepgreen,Ground,Idle / Walk,sprite/0216/,CHUNSOFT / Emmuffin
+217,Ursaring,Deepgreen,Ground,Idle / Walk,sprite/0217/,CHUNSOFT
+218,Slugma,Ember Ridge,Ground,Idle / Walk,sprite/0218/,CHUNSOFT
+219,Magcargo,Ember Ridge,Ground,Idle / Walk,sprite/0219/,CHUNSOFT
+220,Swinub,Snowcap,Ground,Idle / Walk,sprite/0220/,CHUNSOFT / Caitemis
+221,Piloswine,Snowcap,Ground,Idle / Walk,sprite/0221/,CHUNSOFT
+222,Corsola,Coral Reef,Seabed,Walk,sprite/0222/,CHUNSOFT
+223,Remoraid,Coral Reef,Swim,Walk,sprite/0223/,CHUNSOFT
+224,Octillery,Coral Reef,Swim,Walk,sprite/0224/,CHUNSOFT
+225,Delibird,Snowcap,Ground,Idle / Walk,sprite/0225/,CHUNSOFT / G〜 / FlowerSnek
+226,Mantine,Coral Reef,Swim,Hover,sprite/0226/,CHUNSOFT
+227,Skarmory,Sky Isle,Air,Idle,sprite/0227/,CHUNSOFT
+228,Houndour,Ember Ridge,Ground,Idle / Walk,sprite/0228/,CHUNSOFT / JFain
+229,Houndoom,Ember Ridge,Ground,Idle / Walk,sprite/0229/,CHUNSOFT
+230,Kingdra,Coral Reef,Swim,Walk,sprite/0230/,CHUNSOFT
+231,Phanpy,Sun Canyon,Ground,Idle / Walk,sprite/0231/,CHUNSOFT
+232,Donphan,Sun Canyon,Ground,Idle / Walk,sprite/0232/,CHUNSOFT / Emmuffin
+233,Porygon2,Deepgreen,Ground,Idle / Walk,sprite/0233/,CHUNSOFT
+234,Stantler,Deepgreen,Ground,Idle / Walk,sprite/0234/,CHUNSOFT
+235,Smeargle,Deepgreen,Ground,Idle / Walk,sprite/0235/,CHUNSOFT / Emmuffin
+236,Tyrogue,Sun Canyon,Ground,Idle / Walk,sprite/0236/,CHUNSOFT / Caitemis
+237,Hitmontop,Sun Canyon,Ground,Idle / Walk,sprite/0237/,CHUNSOFT
+238,Smoochum,Snowcap,Ground,Idle / Walk,sprite/0238/,CHUNSOFT / baronessfaron
+239,Elekid,Deepgreen,Ground,Idle / Walk,sprite/0239/,CHUNSOFT
+240,Magby,Ember Ridge,Ground,Idle / Walk,sprite/0240/,CHUNSOFT / Emboarger
+241,Miltank,Deepgreen,Ground,Idle / Walk,sprite/0241/,CHUNSOFT
+242,Blissey,Deepgreen,Ground,Idle / Walk,sprite/0242/,CHUNSOFT
+243,Raikou,Deepgreen,Ground,Idle / Walk,sprite/0243/,CHUNSOFT
+244,Entei,Ember Ridge,Ground,Idle / Walk,sprite/0244/,CHUNSOFT
+245,Suicune,Reed Bank,Ground,Idle / Walk,sprite/0245/,CHUNSOFT
+246,Larvitar,Sun Canyon,Ground,Idle / Walk,sprite/0246/,CHUNSOFT / JFain
+247,Pupitar,Sun Canyon,Ground,Idle / Walk,sprite/0247/,CHUNSOFT
+248,Tyranitar,Moon Grove,Ground,Idle / Walk,sprite/0248/,CHUNSOFT
+249,Lugia,Moon Grove,Air,Hover,sprite/0249/,CHUNSOFT
+250,Ho-Oh,Ember Ridge,Air,Hover,sprite/0250/,CHUNSOFT
+251,Celebi,Moon Grove,Ground,Idle / Walk,sprite/0251/,CHUNSOFT / Smalusion / Emmuffin
+252,Treecko,Deepgreen,Ground,Idle / Walk,sprite/0252/,CHUNSOFT
+253,Grovyle,Deepgreen,Ground,Idle / Walk,sprite/0253/,CHUNSOFT / Deeshura / JFain
+254,Sceptile,Deepgreen,Ground,Idle / Walk,sprite/0254/,CHUNSOFT
+255,Torchic,Ember Ridge,Ground,Idle / Walk,sprite/0255/,CHUNSOFT
+256,Combusken,Ember Ridge,Ground,Idle / Walk,sprite/0256/,CHUNSOFT
+257,Blaziken,Ember Ridge,Ground,Idle / Walk,sprite/0257/,CHUNSOFT
+258,Mudkip,Reed Bank,Surface,Float,sprite/0258/,CHUNSOFT
+259,Marshtomp,Reed Bank,Ground,Idle / Walk,sprite/0259/,CHUNSOFT
+260,Swampert,Reed Bank,Surface,Float,sprite/0260/,CHUNSOFT / Emmuffin
+261,Poochyena,Moon Grove,Ground,Idle / Walk,sprite/0261/,CHUNSOFT / Smalusion
+262,Mightyena,Moon Grove,Ground,Idle / Walk,sprite/0262/,CHUNSOFT / KCN015
+263,Zigzagoon,Deepgreen,Ground,Idle / Walk,sprite/0263/,CHUNSOFT / Caitemis / Emmuffin
+264,Linoone,Deepgreen,Ground,Idle / Walk,sprite/0264/,CHUNSOFT
+265,Wurmple,Deepgreen,Ground,Idle / Walk,sprite/0265/,CHUNSOFT
+266,Silcoon,Deepgreen,Ground,Idle / Walk,sprite/0266/,CHUNSOFT
+267,Beautifly,Sky Isle,Air,FlapAround,sprite/0267/,CHUNSOFT
+268,Cascoon,Deepgreen,Ground,Idle / Walk,sprite/0268/,CHUNSOFT
+269,Dustox,Deepgreen,Air,FlapAround,sprite/0269/,CHUNSOFT
+270,Lotad,Reed Bank,Ground,Idle / Walk,sprite/0270/,CHUNSOFT
+271,Lombre,Reed Bank,Ground,Idle / Walk,sprite/0271/,CHUNSOFT
+272,Ludicolo,Reed Bank,Ground,Idle / Walk,sprite/0272/,CHUNSOFT
+273,Seedot,Deepgreen,Ground,Idle / Walk,sprite/0273/,CHUNSOFT / Caitemis
+274,Nuzleaf,Moon Grove,Ground,Idle / Walk,sprite/0274/,CHUNSOFT / JFain
+275,Shiftry,Moon Grove,Ground,Idle / Walk,sprite/0275/,CHUNSOFT
+276,Taillow,Sky Isle,Air,FlapAround,sprite/0276/,CHUNSOFT
+277,Swellow,Sky Isle,Air,FlapAround,sprite/0277/,CHUNSOFT / Emmuffin
+278,Wingull,Reed Bank,Air,Hover,sprite/0278/,CHUNSOFT
+279,Pelipper,Reed Bank,Air,Idle,sprite/0279/,CHUNSOFT
+280,Ralts,Moon Grove,Ground,Idle / Walk,sprite/0280/,CHUNSOFT / JFain / NeroIntruder
+281,Kirlia,Moon Grove,Ground,Idle / Walk,sprite/0281/,CHUNSOFT / JFain
+282,Gardevoir,Moon Grove,Ground,Idle / Walk,sprite/0282/,CHUNSOFT
+283,Surskit,Reed Bank,Ground,Idle / Walk,sprite/0283/,CHUNSOFT
+284,Masquerain,Sky Isle,Air,Hover,sprite/0284/,CHUNSOFT
+285,Shroomish,Deepgreen,Ground,Idle / Walk,sprite/0285/,CHUNSOFT
+286,Breloom,Deepgreen,Ground,Idle / Walk,sprite/0286/,CHUNSOFT / Emmuffin
+287,Slakoth,Deepgreen,Ground,Idle / Walk,sprite/0287/,CHUNSOFT
+288,Vigoroth,Deepgreen,Ground,Idle / Walk,sprite/0288/,CHUNSOFT
+289,Slaking,Deepgreen,Ground,Idle / Walk,sprite/0289/,CHUNSOFT
+290,Nincada,Deepgreen,Ground,Idle / Walk,sprite/0290/,CHUNSOFT
+291,Ninjask,Sky Isle,Air,Hover,sprite/0291/,CHUNSOFT
+292,Shedinja,Moon Grove,Air,Idle,sprite/0292/,CHUNSOFT
+293,Whismur,Deepgreen,Ground,Idle / Walk,sprite/0293/,CHUNSOFT
+294,Loudred,Deepgreen,Ground,Idle / Walk,sprite/0294/,CHUNSOFT
+295,Exploud,Deepgreen,Ground,Idle / Walk,sprite/0295/,CHUNSOFT
+296,Makuhita,Sun Canyon,Ground,Idle / Walk,sprite/0296/,CHUNSOFT / anomalocaris
+297,Hariyama,Sun Canyon,Ground,Idle / Walk,sprite/0297/,CHUNSOFT
+298,Azurill,Deepgreen,Ground,Idle / Walk,sprite/0298/,CHUNSOFT
+299,Nosepass,Sun Canyon,Ground,Idle / Walk,sprite/0299/,CHUNSOFT
+300,Skitty,Deepgreen,Ground,Idle / Walk,sprite/0300/,CHUNSOFT
+301,Delcatty,Deepgreen,Ground,Idle / Walk,sprite/0301/,CHUNSOFT / Ginnie
+302,Sableye,Moon Grove,Ground,Idle / Walk,sprite/0302/,CHUNSOFT
+303,Mawile,Sun Canyon,Ground,Idle / Walk,sprite/0303/,CHUNSOFT
+304,Aron,Sun Canyon,Ground,Idle / Walk,sprite/0304/,CHUNSOFT / Emboarger
+305,Lairon,Sun Canyon,Ground,Idle / Walk,sprite/0305/,CHUNSOFT
+306,Aggron,Sun Canyon,Ground,Idle / Walk,sprite/0306/,CHUNSOFT
+307,Meditite,Moon Grove,Ground,Idle / Walk,sprite/0307/,CHUNSOFT
+308,Medicham,Moon Grove,Ground,Idle / Walk,sprite/0308/,CHUNSOFT
+309,Electrike,Deepgreen,Ground,Idle / Walk,sprite/0309/,CHUNSOFT / JFain
+310,Manectric,Deepgreen,Ground,Idle / Walk,sprite/0310/,CHUNSOFT / Caitemis
+311,Plusle,Deepgreen,Ground,Idle / Walk,sprite/0311/,CHUNSOFT / baronessfaron
+312,Minun,Deepgreen,Ground,Idle / Walk,sprite/0312/,CHUNSOFT / baronessfaron
+313,Volbeat,Deepgreen,Ground,Idle / Walk,sprite/0313/,CHUNSOFT
+314,Illumise,Deepgreen,Air,Hover,sprite/0314/,CHUNSOFT
+315,Roselia,Deepgreen,Ground,Idle / Walk,sprite/0315/,CHUNSOFT / JFain
+316,Gulpin,Deepgreen,Ground,Idle / Walk,sprite/0316/,CHUNSOFT
+317,Swalot,Deepgreen,Ground,Idle / Walk,sprite/0317/,CHUNSOFT
+318,Carvanha,Coral Reef,Swim,Walk,sprite/0318/,CHUNSOFT
+319,Sharpedo,Coral Reef,Swim,Walk,sprite/0319/,CHUNSOFT
+320,Wailmer,Coral Reef,Swim,Walk,sprite/0320/,CHUNSOFT
+321,Wailord,Coral Reef,Swim,Walk,sprite/0321/,CHUNSOFT
+322,Numel,Ember Ridge,Ground,Idle / Walk,sprite/0322/,CHUNSOFT
+323,Camerupt,Ember Ridge,Ground,Idle / Walk,sprite/0323/,CHUNSOFT
+324,Torkoal,Ember Ridge,Ground,Idle / Walk,sprite/0324/,CHUNSOFT
+325,Spoink,Moon Grove,Ground,Idle / Walk,sprite/0325/,CHUNSOFT
+326,Grumpig,Moon Grove,Ground,Idle / Walk,sprite/0326/,CHUNSOFT
+327,Spinda,Deepgreen,Ground,Idle / Walk,sprite/0327/,CHUNSOFT / JFain
+328,Trapinch,Sun Canyon,Ground,Idle / Walk,sprite/0328/,CHUNSOFT / Caitemis / Emmuffin
+329,Vibrava,Sun Canyon,Ground,Idle / Walk,sprite/0329/,CHUNSOFT
+330,Flygon,Sun Canyon,Air,FlapAround,sprite/0330/,CHUNSOFT
+331,Cacnea,Deepgreen,Ground,Idle / Walk,sprite/0331/,CHUNSOFT
+332,Cacturne,Moon Grove,Ground,Idle / Walk,sprite/0332/,CHUNSOFT
+333,Swablu,Sky Isle,Air,Hover,sprite/0333/,CHUNSOFT / Emmuffin
+334,Altaria,Sky Isle,Air,Hover,sprite/0334/,CHUNSOFT / TawnySoup
+335,Zangoose,Deepgreen,Ground,Idle / Walk,sprite/0335/,CHUNSOFT / KCN015
+336,Seviper,Deepgreen,Ground,Idle / Walk,sprite/0336/,CHUNSOFT
+337,Lunatone,Moon Grove,Air,Idle,sprite/0337/,CHUNSOFT
+338,Solrock,Moon Grove,Air,Idle,sprite/0338/,CHUNSOFT
+339,Barboach,Coral Reef,Swim,Walk,sprite/0339/,CHUNSOFT
+340,Whiscash,Coral Reef,Swim,Walk,sprite/0340/,CHUNSOFT
+341,Corphish,Coral Reef,Seabed,Walk,sprite/0341/,CHUNSOFT / Caitemis
+342,Crawdaunt,Coral Reef,Seabed,Walk,sprite/0342/,CHUNSOFT
+343,Baltoy,Moon Grove,Ground,Idle / Walk,sprite/0343/,CHUNSOFT
+344,Claydol,Moon Grove,Ground,Idle / Walk,sprite/0344/,CHUNSOFT
+345,Lileep,Deepgreen,Ground,Idle / Walk,sprite/0345/,CHUNSOFT
+346,Cradily,Deepgreen,Ground,Idle / Walk,sprite/0346/,CHUNSOFT / JFain
+347,Anorith,Deepgreen,Ground,Idle / Walk,sprite/0347/,CHUNSOFT
+348,Armaldo,Deepgreen,Ground,Idle / Walk,sprite/0348/,CHUNSOFT
+349,Feebas,Coral Reef,Swim,FlapAround / Dance,sprite/0349/,CHUNSOFT
+350,Milotic,Coral Reef,Swim,Walk,sprite/0350/,CHUNSOFT
+351,Castform,Deepgreen,Ground,Idle / Walk,sprite/0351/,CHUNSOFT
+352,Kecleon,Deepgreen,Ground,Idle / Walk,sprite/0352/,CHUNSOFT / Top_Kec
+353,Shuppet,Moon Grove,Ground,Idle / Walk,sprite/0353/,CHUNSOFT / Caitemis
+354,Banette,Moon Grove,Ground,Idle / Walk,sprite/0354/,CHUNSOFT
+355,Duskull,Moon Grove,Air,Idle,sprite/0355/,CHUNSOFT / JFain
+356,Dusclops,Moon Grove,Ground,Idle / Walk,sprite/0356/,CHUNSOFT
+357,Tropius,Sky Isle,Air,Hover,sprite/0357/,CHUNSOFT / Emmuffin
+358,Chimecho,Moon Grove,Air,Idle,sprite/0358/,CHUNSOFT
+359,Absol,Moon Grove,Ground,Idle / Walk,sprite/0359/,CHUNSOFT / Deeshura / Top_Kec
+360,Wynaut,Moon Grove,Ground,Idle / Walk,sprite/0360/,CHUNSOFT
+361,Snorunt,Snowcap,Ground,Idle / Walk,sprite/0361/,CHUNSOFT / JFain
+362,Glalie,Snowcap,Ground,Idle / Walk,sprite/0362/,CHUNSOFT
+363,Spheal,Snowcap,Ground,Idle / Walk,sprite/0363/,CHUNSOFT / JFain
+364,Sealeo,Snowcap,Ground,Idle / Walk,sprite/0364/,CHUNSOFT
+365,Walrein,Snowcap,Ground,Idle / Walk,sprite/0365/,CHUNSOFT
+366,Clamperl,Coral Reef,Seabed,Walk,sprite/0366/,CHUNSOFT
+367,Huntail,Coral Reef,Swim,Hover,sprite/0367/,CHUNSOFT
+368,Gorebyss,Coral Reef,Swim,Walk,sprite/0368/,CHUNSOFT
+369,Relicanth,Coral Reef,Swim,Walk,sprite/0369/,CHUNSOFT
+370,Luvdisc,Coral Reef,Swim,Walk,sprite/0370/,CHUNSOFT
+371,Bagon,Sun Canyon,Ground,Idle / Walk,sprite/0371/,CHUNSOFT / JFain
+372,Shelgon,Sun Canyon,Ground,Idle / Walk,sprite/0372/,CHUNSOFT
+373,Salamence,Sky Isle,Air,Idle,sprite/0373/,CHUNSOFT / Emmuffin
+374,Beldum,Moon Grove,Air,Idle,sprite/0374/,CHUNSOFT
+375,Metang,Moon Grove,Air,Idle,sprite/0375/,CHUNSOFT
+376,Metagross,Moon Grove,Ground,Idle / Walk,sprite/0376/,CHUNSOFT
+377,Regirock,Sun Canyon,Ground,Idle / Walk,sprite/0377/,CHUNSOFT
+378,Regice,Snowcap,Ground,Idle / Walk,sprite/0378/,CHUNSOFT
+379,Registeel,Sun Canyon,Ground,Idle / Walk,sprite/0379/,CHUNSOFT
+380,Latias,Moon Grove,Ground,Idle / Walk,sprite/0380/,CHUNSOFT / Emmuffin
+381,Latios,Moon Grove,Ground,Idle / Walk,sprite/0381/,CHUNSOFT
+382,Kyogre,Coral Reef,Swim,Walk,sprite/0382/,CHUNSOFT
+383,Groudon,Sun Canyon,Ground,Idle / Walk,sprite/0383/,CHUNSOFT
+384,Rayquaza,Sky Isle,Air,Idle,sprite/0384/,CHUNSOFT
+385,Jirachi,Moon Grove,Air,Hover,sprite/0385/,CHUNSOFT / Grimlin
+386,Deoxys,Moon Grove,Ground,Idle / Walk,sprite/0386/,CHUNSOFT
+387,Turtwig,Deepgreen,Ground,Idle / Walk,sprite/0387/,CHUNSOFT
+388,Grotle,Deepgreen,Ground,Idle / Walk,sprite/0388/,CHUNSOFT / Caitemis
+389,Torterra,Deepgreen,Ground,Idle / Walk,sprite/0389/,CHUNSOFT
+390,Chimchar,Ember Ridge,Ground,Idle / Walk,sprite/0390/,CHUNSOFT
+391,Monferno,Ember Ridge,Ground,Idle / Walk,sprite/0391/,CHUNSOFT
+392,Infernape,Ember Ridge,Ground,Idle / Walk,sprite/0392/,CHUNSOFT / Caitemis
+393,Piplup,Reed Bank,Surface,Hover,sprite/0393/,CHUNSOFT
+394,Prinplup,Reed Bank,Surface,Hover,sprite/0394/,CHUNSOFT
+395,Empoleon,Reed Bank,Surface,Hover,sprite/0395/,CHUNSOFT
+396,Starly,Sky Isle,Air,Hover,sprite/0396/,CHUNSOFT / Emboarger / JFain
+397,Staravia,Sky Isle,Air,Hover,sprite/0397/,CHUNSOFT
+398,Staraptor,Sky Isle,Air,Hover,sprite/0398/,CHUNSOFT / Audino
+399,Bidoof,Deepgreen,Ground,Idle / Walk,sprite/0399/,CHUNSOFT / Emmuffin
+400,Bibarel,Reed Bank,Ground,Idle / Walk,sprite/0400/,CHUNSOFT
+401,Kricketot,Deepgreen,Ground,Idle / Walk,sprite/0401/,CHUNSOFT
+402,Kricketune,Deepgreen,Ground,Idle / Walk,sprite/0402/,CHUNSOFT
+403,Shinx,Deepgreen,Ground,Idle / Walk,sprite/0403/,CHUNSOFT
+404,Luxio,Deepgreen,Ground,Idle / Walk,sprite/0404/,CHUNSOFT / Caitemis
+405,Luxray,Deepgreen,Ground,Idle / Walk,sprite/0405/,CHUNSOFT
+406,Budew,Deepgreen,Ground,Idle / Walk,sprite/0406/,CHUNSOFT / Uni
+407,Roserade,Deepgreen,Ground,Idle / Walk,sprite/0407/,CHUNSOFT / JFain / G〜
+408,Cranidos,Sun Canyon,Ground,Idle / Walk,sprite/0408/,CHUNSOFT
+409,Rampardos,Sun Canyon,Ground,Idle / Walk,sprite/0409/,CHUNSOFT
+410,Shieldon,Sun Canyon,Ground,Idle / Walk,sprite/0410/,CHUNSOFT
+411,Bastiodon,Sun Canyon,Ground,Idle / Walk,sprite/0411/,CHUNSOFT
+412,Burmy,Deepgreen,Ground,Idle / Walk,sprite/0412/,CHUNSOFT / Caitemis
+413,Wormadam,Deepgreen,Ground,Idle / Walk,sprite/0413/,CHUNSOFT
+414,Mothim,Sky Isle,Air,Hover,sprite/0414/,CHUNSOFT
+415,Combee,Sky Isle,Air,Hover,sprite/0415/,CHUNSOFT
+416,Vespiquen,Sky Isle,Air,Idle,sprite/0416/,CHUNSOFT
+417,Pachirisu,Deepgreen,Ground,Idle / Walk,sprite/0417/,CHUNSOFT / JFain / baronessfaron
+418,Buizel,Reed Bank,Surface,Float,sprite/0418/,CHUNSOFT / Reimu\_needs\_$$$
+419,Floatzel,Reed Bank,Ground,Idle / Walk,sprite/0419/,CHUNSOFT
+420,Cherubi,Deepgreen,Ground,Idle / Walk,sprite/0420/,CHUNSOFT
+421,Cherrim,Deepgreen,Ground,Idle / Walk,sprite/0421/,CHUNSOFT
+422,Shellos,Reed Bank,Ground,Idle / Walk,sprite/0422/,CHUNSOFT
+423,Gastrodon,Reed Bank,Ground,Idle / Walk,sprite/0423/,CHUNSOFT
+424,Ambipom,Deepgreen,Ground,Idle / Walk,sprite/0424/,CHUNSOFT
+425,Drifloon,Moon Grove,Air,Idle,sprite/0425/,CHUNSOFT
+426,Drifblim,Moon Grove,Air,Idle,sprite/0426/,CHUNSOFT
+427,Buneary,Deepgreen,Ground,Idle / Walk,sprite/0427/,CHUNSOFT / JFain
+428,Lopunny,Deepgreen,Ground,Idle / Walk,sprite/0428/,CHUNSOFT / JFain
+429,Mismagius,Moon Grove,Air,Idle,sprite/0429/,CHUNSOFT
+430,Honchkrow,Moon Grove,Air,Hover,sprite/0430/,CHUNSOFT / Caitemis
+431,Glameow,Deepgreen,Ground,Idle / Walk,sprite/0431/,CHUNSOFT / baronessfaron
+432,Purugly,Deepgreen,Ground,Idle / Walk,sprite/0432/,CHUNSOFT
+433,Chingling,Moon Grove,Air,Idle,sprite/0433/,CHUNSOFT / anomalocaris
+434,Stunky,Moon Grove,Ground,Idle / Walk,sprite/0434/,CHUNSOFT / JFain
+435,Skuntank,Moon Grove,Ground,Idle / Walk,sprite/0435/,CHUNSOFT
+436,Bronzor,Moon Grove,Air,Idle,sprite/0436/,CHUNSOFT
+437,Bronzong,Moon Grove,Air,Idle,sprite/0437/,CHUNSOFT
+438,Bonsly,Sun Canyon,Ground,Idle / Walk,sprite/0438/,CHUNSOFT
+439,Mime Jr.,Moon Grove,Ground,Idle / Walk,sprite/0439/,CHUNSOFT / JFain
+440,Happiny,Deepgreen,Ground,Idle / Walk,sprite/0440/,CHUNSOFT / JFain
+441,Chatot,Sky Isle,Ground,Idle / Walk,sprite/0441/,CHUNSOFT / JFain
+442,Spiritomb,Moon Grove,Ground,Idle / Walk,sprite/0442/,CHUNSOFT
+443,Gible,Sun Canyon,Ground,Idle / Walk,sprite/0443/,CHUNSOFT
+444,Gabite,Sun Canyon,Ground,Idle / Walk,sprite/0444/,CHUNSOFT
+445,Garchomp,Sun Canyon,Ground,Idle / Walk,sprite/0445/,CHUNSOFT
+446,Munchlax,Deepgreen,Ground,Idle / Walk,sprite/0446/,CHUNSOFT
+447,Riolu,Sun Canyon,Ground,Idle / Walk,sprite/0447/,CHUNSOFT
+448,Lucario,Sun Canyon,Ground,Idle / Walk,sprite/0448/,CHUNSOFT / Emmuffin
+449,Hippopotas,Sun Canyon,Ground,Idle / Walk,sprite/0449/,CHUNSOFT
+450,Hippowdon,Sun Canyon,Ground,Idle / Walk,sprite/0450/,CHUNSOFT
+451,Skorupi,Deepgreen,Ground,Idle / Walk,sprite/0451/,CHUNSOFT
+452,Drapion,Moon Grove,Ground,Idle / Walk,sprite/0452/,CHUNSOFT
+453,Croagunk,Reed Bank,Ground,Idle / Walk,sprite/0453/,CHUNSOFT / Caitemis
+454,Toxicroak,Reed Bank,Ground,Idle / Walk,sprite/0454/,CHUNSOFT
+455,Carnivine,Deepgreen,Ground,Idle / Walk,sprite/0455/,CHUNSOFT
+456,Finneon,Coral Reef,Swim,Float,sprite/0456/,CHUNSOFT / JFain
+457,Lumineon,Coral Reef,Swim,Walk,sprite/0457/,CHUNSOFT
+458,Mantyke,Coral Reef,Swim,Hover,sprite/0458/,CHUNSOFT
+459,Snover,Snowcap,Ground,Idle / Walk,sprite/0459/,CHUNSOFT
+460,Abomasnow,Snowcap,Ground,Idle / Walk,sprite/0460/,CHUNSOFT
+461,Weavile,Snowcap,Ground,Idle / Walk,sprite/0461/,CHUNSOFT
+462,Magnezone,Sun Canyon,Air,Idle,sprite/0462/,CHUNSOFT
+463,Lickilicky,Deepgreen,Ground,Idle / Walk,sprite/0463/,CHUNSOFT
+464,Rhyperior,Sun Canyon,Ground,Idle / Walk,sprite/0464/,CHUNSOFT
+465,Tangrowth,Deepgreen,Ground,Idle / Walk,sprite/0465/,CHUNSOFT
+466,Electivire,Deepgreen,Ground,Idle / Walk,sprite/0466/,CHUNSOFT
+467,Magmortar,Ember Ridge,Ground,Idle / Walk,sprite/0467/,CHUNSOFT
+468,Togekiss,Sky Isle,Air,Hover,sprite/0468/,CHUNSOFT
+469,Yanmega,Sky Isle,Air,Idle,sprite/0469/,CHUNSOFT
+470,Leafeon,Deepgreen,Ground,Idle / Walk,sprite/0470/,CHUNSOFT / baronessfaron
+471,Glaceon,Deepgreen,Ground,Idle / Walk,sprite/0471/,CHUNSOFT / JFain / baronessfaron
+472,Gliscor,Sky Isle,Air,Hover,sprite/0472/,CHUNSOFT
+473,Mamoswine,Snowcap,Ground,Idle / Walk,sprite/0473/,CHUNSOFT
+474,Porygon-Z,Deepgreen,Ground,Idle / Walk,sprite/0474/,CHUNSOFT / Caitemis
+475,Gallade,Moon Grove,Ground,Idle / Walk,sprite/0475/,CHUNSOFT
+476,Probopass,Sun Canyon,Ground,Idle / Walk,sprite/0476/,CHUNSOFT
+477,Dusknoir,Moon Grove,Ground,Idle / Walk,sprite/0477/,CHUNSOFT / Caitemis
+478,Froslass,Snowcap,Ground,Idle / Walk,sprite/0478/,CHUNSOFT
+479,Rotom,Moon Grove,Air,Idle,sprite/0479/,CHUNSOFT
+480,Uxie,Moon Grove,Air,Hover,sprite/0480/,CHUNSOFT
+481,Mesprit,Moon Grove,Air,Hover,sprite/0481/,CHUNSOFT / baronessfaron
+482,Azelf,Moon Grove,Air,Hover,sprite/0482/,CHUNSOFT
+483,Dialga,Sun Canyon,Ground,Idle / Walk,sprite/0483/,CHUNSOFT
+484,Palkia,Reed Bank,Ground,Idle / Walk,sprite/0484/,CHUNSOFT
+485,Heatran,Ember Ridge,Ground,Idle / Walk,sprite/0485/,CHUNSOFT
+486,Regigigas,Deepgreen,Ground,Idle / Walk,sprite/0486/,CHUNSOFT
+487,Giratina,Moon Grove,Ground,Idle / Walk,sprite/0487/,CHUNSOFT
+488,Cresselia,Moon Grove,Air,Idle,sprite/0488/,CHUNSOFT / baronessfaron
+489,Phione,Coral Reef,Swim,Walk,sprite/0489/,CHUNSOFT / Emmuffin
+490,Manaphy,Coral Reef,Swim,Walk,sprite/0490/,CHUNSOFT / JFain
+491,Darkrai,Moon Grove,Air,Idle,sprite/0491/,CHUNSOFT / baronessfaron
+492,Shaymin,Deepgreen,Ground,Idle / Walk,sprite/0492/,CHUNSOFT / JFain
+493,Arceus,Deepgreen,Ground,Idle / Walk,sprite/0493/,JFain / baronessfaron
+494,Victini,Ember Ridge,Ground,Idle / Walk,sprite/0494/,baronessfaron
+495,Snivy,Deepgreen,Ground,Idle / Walk,sprite/0495/,NeroIntruder / G〜
+496,Servine,Deepgreen,Ground,Idle / Walk,sprite/0496/,NeroIntruder
+497,Serperior,Deepgreen,Ground,Idle / Walk,sprite/0497/,NeroIntruder
+498,Tepig,Ember Ridge,Ground,Idle / Walk,sprite/0498/,NeroIntruder / Emboarger / NikolaP / 3P1C
+499,Pignite,Ember Ridge,Ground,Idle / Walk,sprite/0499/,NeroIntruder / Emboarger
+500,Emboar,Ember Ridge,Ground,Idle / Walk,sprite/0500/,NeroIntruder / Emboarger
+501,Oshawott,Reed Bank,Ground,Idle / Walk,sprite/0501/,Emmuffin / ◥θ┴θ◤
+502,Dewott,Reed Bank,Ground,Idle / Walk,sprite/0502/,JFain
+503,Samurott,Reed Bank,Ground,Idle / Walk,sprite/0503/,Top_Kec
+504,Patrat,Deepgreen,Ground,Idle / Walk,sprite/0504/,Pink_no_tori / baronessfaron
+505,Watchog,Deepgreen,Ground,Idle / Walk,sprite/0505/,baronessfaron
+506,Lillipup,Deepgreen,Ground,Idle / Walk,sprite/0506/,baronessfaron
+507,Herdier,Deepgreen,Ground,Idle / Walk,sprite/0507/,LightBlueBlaze
+508,Stoutland,Deepgreen,Ground,Idle / Walk,sprite/0508/,JFain
+509,Purrloin,Moon Grove,Ground,Idle / Walk,sprite/0509/,baronessfaron
+510,Liepard,Moon Grove,Ground,Idle / Walk,sprite/0510/,LightBlueBlaze
+511,Pansage,Deepgreen,Ground,Idle / Walk,sprite/0511/,Pokejavi.
+512,Simisage,Deepgreen,Ground,Idle / Walk,sprite/0512/,baronessfaron
+513,Pansear,Ember Ridge,Ground,Idle / Walk,sprite/0513/,AllPatchedUp
+515,Panpour,Reed Bank,Ground,Idle / Walk,sprite/0515/,Pokejavi.
+517,Munna,Moon Grove,Air,Idle,sprite/0517/,baronessfaron / ShyStarryRain
+518,Musharna,Moon Grove,Air,Idle,sprite/0518/,baronessfaron
+519,Pidove,Sky Isle,Air,FlapAround,sprite/0519/,powercristal / Caitemis
+521,Unfezant,Sky Isle,Air,Hover,sprite/0521/,Top_Kec
+524,Roggenrola,Sun Canyon,Ground,Idle / Walk,sprite/0524/,powercristal
+525,Boldore,Sun Canyon,Ground,Idle / Walk,sprite/0525/,Soulja
+526,Gigalith,Sun Canyon,Ground,Idle / Walk,sprite/0526/,Soulja
+527,Woobat,Moon Grove,Air,Hover / Shoot,sprite/0527/,NeroIntruder / ShyStarryRain
+528,Swoobat,Moon Grove,Air,Hover,sprite/0528/,NeroIntruder
+529,Drilbur,Sun Canyon,Ground,Idle / Walk,sprite/0529/,baronessfaron
+530,Excadrill,Sun Canyon,Ground,Idle / Walk,sprite/0530/,Soulja / Skycloud383
+531,Audino,Deepgreen,Ground,Idle / Walk,sprite/0531/,baronessfaron / Emmuffin
+532,Timburr,Sun Canyon,Ground,Idle / Walk,sprite/0532/,Katach314
+533,Gurdurr,Sun Canyon,Ground,Idle / Walk,sprite/0533/,Soulja / Inv3rse / Katach314
+534,Conkeldurr,Sun Canyon,Ground,Idle / Walk,sprite/0534/,Inv3rse / Soulja
+535,Tympole,Reed Bank,Ground,Idle / Walk,sprite/0535/,JFain
+536,Palpitoad,Reed Bank,Ground,Idle / Walk,sprite/0536/,JFain
+537,Seismitoad,Reed Bank,Ground,Idle / Walk,sprite/0537/,Soulja
+539,Sawk,Sun Canyon,Ground,Idle / Walk,sprite/0539/,Emmuffin
+540,Sewaddle,Deepgreen,Ground,Idle / Walk,sprite/0540/,Emboarger
+541,Swadloon,Deepgreen,Ground,Idle / Walk,sprite/0541/,baronessfaron
+542,Leavanny,Deepgreen,Ground,Idle / Walk,sprite/0542/,baronessfaron / G〜
+543,Venipede,Deepgreen,Ground,Idle / Walk,sprite/0543/,baronessfaron / pi3.14 / Soulja / JFain
+544,Whirlipede,Deepgreen,Ground,Idle / Walk,sprite/0544/,G〜 / Soulja
+545,Scolipede,Deepgreen,Ground,Idle / Walk,sprite/0545/,baronessfaron
+546,Cottonee,Deepgreen,Ground,Idle / Walk,sprite/0546/,Emmuffin
+547,Whimsicott,Deepgreen,Ground,Idle / Walk,sprite/0547/,JFain
+548,Petilil,Deepgreen,Ground,Idle / Walk,sprite/0548/,Emmuffin
+549,Lilligant,Deepgreen,Ground,Idle / Walk,sprite/0549/,metalbear / baronessfaron / powercristal / G〜
+550,Basculin,Coral Reef,Swim,Walk,sprite/0550/,Pink_no_tori
+551,Sandile,Moon Grove,Ground,Idle / Walk,sprite/0551/,Noivern / baronessfaron
+552,Krokorok,Moon Grove,Ground,Idle / Walk,sprite/0552/,Soulja
+553,Krookodile,Moon Grove,Ground,Idle / Walk,sprite/0553/,Soulja
+554,Darumaka,Ember Ridge,Ground,Idle / Walk,sprite/0554/,Pink_no_tori / baronessfaron
+555,Darmanitan,Ember Ridge,Ground,Idle / Walk,sprite/0555/,Soulja / Michael12
+556,Maractus,Deepgreen,Ground,Idle / Walk,sprite/0556/,JFain
+557,Dwebble,Deepgreen,Ground,Idle / Walk,sprite/0557/,Pink_no_tori / Leif
+559,Scraggy,Moon Grove,Ground,Idle / Walk,sprite/0559/,Soulja
+560,Scrafty,Moon Grove,Ground,Idle / Walk,sprite/0560/,baronessfaron
+561,Sigilyph,Moon Grove,Ground,Idle / Walk,sprite/0561/,Soulja
+562,Yamask,Moon Grove,Air,Idle,sprite/0562/,Michael12 / baronessfaron
+563,Cofagrigus,Moon Grove,Ground,Idle / Walk,sprite/0563/,Pink_no_tori / baronessfaron
+566,Archen,Sky Isle,Ground,Idle / Walk,sprite/0566/,Soulja
+567,Archeops,Sky Isle,Air,Hover,sprite/0567/,Top_Kec
+568,Trubbish,Deepgreen,Ground,Idle / Walk,sprite/0568/,powercristal / cyboy_bit
+569,Garbodor,Deepgreen,Ground,Idle / Walk,sprite/0569/,baronessfaron
+570,Zorua,Moon Grove,Ground,Idle / Walk,sprite/0570/,Emmuffin / baronessfaron
+571,Zoroark,Moon Grove,Ground,Idle / Walk,sprite/0571/,baronessfaron
+572,Minccino,Deepgreen,Ground,Idle / Walk,sprite/0572/,baronessfaron / powercristal
+573,Cinccino,Deepgreen,Ground,Idle / Walk,sprite/0573/,baronessfaron / Emmuffin
+574,Gothita,Moon Grove,Ground,Idle / Walk,sprite/0574/,baronessfaron
+575,Gothorita,Moon Grove,Ground,Idle / Walk,sprite/0575/,baronessfaron
+576,Gothitelle,Moon Grove,Ground,Idle / Walk,sprite/0576/,baronessfaron
+577,Solosis,Moon Grove,Air,Idle,sprite/0577/,◥θ┴θ◤ / Uni
+578,Duosion,Moon Grove,Air,Idle,sprite/0578/,powercristal / Caitemis / baronessfaron / Emmuffin
+579,Reuniclus,Moon Grove,Air,Idle,sprite/0579/,Emmuffin
+580,Ducklett,Reed Bank,Air,FlapAround,sprite/0580/,baronessfaron
+581,Swanna,Reed Bank,Air,FlapAround,sprite/0581/,Katach314
+582,Vanillite,Snowcap,Ground,Idle / Walk,sprite/0582/,baronessfaron
+583,Vanillish,Snowcap,Ground,Idle / Walk,sprite/0583/,JFain
+584,Vanilluxe,Snowcap,Ground,Idle / Walk,sprite/0584/,baronessfaron
+585,Deerling,Deepgreen,Ground,Idle / Walk,sprite/0585/,baronessfaron
+586,Sawsbuck,Deepgreen,Ground,Idle / Walk,sprite/0586/,baronessfaron
+587,Emolga,Deepgreen,Ground,Idle / Walk,sprite/0587/,baronessfaron
+588,Karrablast,Deepgreen,Ground,Idle / Walk,sprite/0588/,Pink_no_tori / Pokejavi.
+589,Escavalier,Deepgreen,Air,Hover / Charge,sprite/0589/,JFain
+590,Foongus,Deepgreen,Ground,Idle / Walk,sprite/0590/,JFain
+593,Jellicent,Reed Bank,Ground,Idle / Walk,sprite/0593/,G〜
+594,Alomomola,Coral Reef,Swim,Walk,sprite/0594/,baronessfaron / Inv3rse
+595,Joltik,Deepgreen,Ground,Idle / Walk,sprite/0595/,baronessfaron
+596,Galvantula,Deepgreen,Ground,Idle / Walk,sprite/0596/,JFain
+597,Ferroseed,Deepgreen,Ground,Idle / Walk,sprite/0597/,G〜 / Emmuffin
+598,Ferrothorn,Deepgreen,Ground,Idle / Walk,sprite/0598/,Top_Kec
+599,Klink,Sun Canyon,Ground,Idle / Walk,sprite/0599/,baronessfaron / stressparticles
+600,Klang,Sun Canyon,Ground,Idle / Walk,sprite/0600/,baronessfaron
+601,Klinklang,Sun Canyon,Ground,Idle / Walk,sprite/0601/,baronessfaron
+602,Tynamo,Coral Reef,Swim,Walk,sprite/0602/,mosscoated
+603,Eelektrik,Coral Reef,Swim,Walk,sprite/0603/,powercristal / Soulja / Emmuffin
+604,Eelektross,Coral Reef,Swim,Walk,sprite/0604/,Soulja
+605,Elgyem,Moon Grove,Ground,Idle / Walk,sprite/0605/,Limomon / Soulja
+606,Beheeyem,Moon Grove,Ground,Idle / Walk,sprite/0606/,Soulja
+607,Litwick,Ember Ridge,Air,Idle,sprite/0607/,Emmuffin
+608,Lampent,Ember Ridge,Air,Idle,sprite/0608/,baronessfaron
+609,Chandelure,Ember Ridge,Air,Idle,sprite/0609/,baronessfaron
+610,Axew,Sun Canyon,Ground,Idle / Walk,sprite/0610/,baronessfaron / G〜 / FrivolousAqua
+611,Fraxure,Sun Canyon,Ground,Idle / Walk,sprite/0611/,Top_Kec
+612,Haxorus,Sun Canyon,Ground,Idle / Walk,sprite/0612/,Pink_no_tori / baronessfaron / Deeshura
+613,Cubchoo,Snowcap,Ground,Idle / Walk,sprite/0613/,Emboarger
+614,Beartic,Snowcap,Ground,Idle / Walk,sprite/0614/,baronessfaron
+615,Cryogonal,Snowcap,Air,Idle,sprite/0615/,baronessfaron
+617,Accelgor,Deepgreen,Ground,Idle / Walk,sprite/0617/,Johanne2
+618,Stunfisk,Reed Bank,Ground,Idle / Walk,sprite/0618/,Emmuffin
+619,Mienfoo,Sun Canyon,Ground,Idle / Walk,sprite/0619/,JFain
+620,Mienshao,Sun Canyon,Ground,Idle / Walk,sprite/0620/,baronessfaron
+621,Druddigon,Sun Canyon,Ground,Idle / Walk,sprite/0621/,baronessfaron
+622,Golett,Moon Grove,Ground,Idle / Walk,sprite/0622/,Soulja
+623,Golurk,Moon Grove,Ground,Idle / Walk,sprite/0623/,Soulja / baronessfaron
+624,Pawniard,Moon Grove,Ground,Idle / Walk,sprite/0624/,baronessfaron
+625,Bisharp,Moon Grove,Ground,Idle / Walk,sprite/0625/,Emmuffin
+627,Rufflet,Sky Isle,Air,FlapAround,sprite/0627/,baronessfaron / ◥θ┴θ◤
+628,Braviary,Sky Isle,Air,Hover,sprite/0628/,Caitemis
+629,Vullaby,Moon Grove,Ground,Idle / Walk,sprite/0629/,baronessfaron
+630,Mandibuzz,Moon Grove,Ground,Idle / Walk,sprite/0630/,powercristal
+631,Heatmor,Ember Ridge,Ground,Idle / Walk,sprite/0631/,baronessfaron
+632,Durant,Deepgreen,Ground,Idle / Walk,sprite/0632/,baronessfaron
+633,Deino,Moon Grove,Ground,Idle / Walk,sprite/0633/,Jhony-Rex / Emboarger / Uni
+634,Zweilous,Moon Grove,Ground,Idle / Walk,sprite/0634/,Pink_no_tori / baronessfaron
+635,Hydreigon,Moon Grove,Ground,Idle / Walk,sprite/0635/,Top_Kec
+636,Larvesta,Ember Ridge,Ground,Idle / Walk,sprite/0636/,baronessfaron
+637,Volcarona,Ember Ridge,Ground,Idle / Walk,sprite/0637/,powercristal / pi3.14 / Soulja
+638,Cobalion,Sun Canyon,Ground,Idle / Walk,sprite/0638/,powercristal / Noo / Deeshura
+639,Terrakion,Sun Canyon,Ground,Idle / Walk,sprite/0639/,Emmuffin
+640,Virizion,Deepgreen,Ground,Idle / Walk,sprite/0640/,baronessfaron
+641,Tornadus,Sky Isle,Air,Idle,sprite/0641/,Top_Kec
+642,Thundurus,Sky Isle,Air,Idle,sprite/0642/,Top_Kec
+643,Reshiram,Ember Ridge,Ground,Idle / Walk,sprite/0643/,Top_Kec
+644,Zekrom,Sun Canyon,Ground,Idle / Walk,sprite/0644/,Top_Kec
+645,Landorus,Sky Isle,Air,Idle,sprite/0645/,Top_Kec
+646,Kyurem,Snowcap,Ground,Idle / Walk,sprite/0646/,Emmuffin
+647,Keldeo,Reed Bank,Ground,Idle / Walk,sprite/0647/,baronessfaron
+648,Meloetta,Moon Grove,Ground,Idle / Walk,sprite/0648/,baronessfaron / Ariakyu
+649,Genesect,Deepgreen,Ground,Idle / Walk,sprite/0649/,Emboarger
+650,Chespin,Deepgreen,Ground,Idle / Walk,sprite/0650/,Emmuffin / G〜
+651,Quilladin,Deepgreen,Ground,Idle / Walk,sprite/0651/,◥θ┴θ◤ / baronessfaron / Soulja
+652,Chesnaught,Deepgreen,Ground,Idle / Walk,sprite/0652/,Soulja
+653,Fennekin,Ember Ridge,Ground,Idle / Walk,sprite/0653/,Smalusion / Emmuffin
+654,Braixen,Ember Ridge,Ground,Idle / Walk,sprite/0654/,Emmuffin / baronessfaron
+655,Delphox,Ember Ridge,Ground,Idle / Walk,sprite/0655/,Jhony-Rex / Emmuffin
+656,Froakie,Reed Bank,Surface,Float,sprite/0656/,Emmuffin
+657,Frogadier,Reed Bank,Ground,Idle / Walk,sprite/0657/,Caitemis
+658,Greninja,Reed Bank,Ground,Idle / Walk,sprite/0658/,Jhony-Rex / Soulja
+659,Bunnelby,Deepgreen,Ground,Idle / Walk,sprite/0659/,pi3.14 / baronessfaron
+660,Diggersby,Sun Canyon,Ground,Idle / Walk,sprite/0660/,pi3.14 / Soulja
+661,Fletchling,Sky Isle,Air,FlapAround,sprite/0661/,Axcel
+662,Fletchinder,Ember Ridge,Air,Hover,sprite/0662/,Emmuffin / Soulja
+663,Talonflame,Ember Ridge,Air,Hover,sprite/0663/,Michael12 / Soulja / Emmuffin
+664,Scatterbug,Deepgreen,Ground,Idle / Walk,sprite/0664/,Riodise / baronessfaron
+665,Spewpa,Deepgreen,Ground,Idle / Walk,sprite/0665/,Emmuffin / baronessfaron
+666,Vivillon,Sky Isle,Air,FlapAround,sprite/0666/,Emmuffin
+667,Litleo,Ember Ridge,Ground,Idle / Walk,sprite/0667/,Caitemis
+668,Pyroar,Ember Ridge,Ground,Idle / Walk,sprite/0668/0000/0000/0002/,baronessfaron / ZoroarkDX
+669,Flabébé,Deepgreen,Ground,Idle / Walk,sprite/0669/,baronessfaron
+670,Floette,Deepgreen,Ground,Idle / Walk,sprite/0670/,baronessfaron
+671,Florges,Deepgreen,Ground,Idle / Walk,sprite/0671/,baronessfaron
+672,Skiddo,Deepgreen,Ground,Idle / Walk,sprite/0672/,TawnySoup
+673,Gogoat,Deepgreen,Ground,Idle / Walk,sprite/0673/,JFain
+674,Pancham,Sun Canyon,Ground,Idle / Walk,sprite/0674/,baronessfaron
+675,Pangoro,Moon Grove,Ground,Idle / Walk,sprite/0675/,Soulja
+676,Furfrou,Deepgreen,Ground,Idle / Walk,sprite/0676/,baronessfaron
+677,Espurr,Moon Grove,Ground,Idle / Walk,sprite/0677/,NeroIntruder
+678,Meowstic,Moon Grove,Ground,Idle / Walk,sprite/0678/,NeroIntruder / Emmuffin
+679,Honedge,Moon Grove,Air,Idle,sprite/0679/,Emmuffin
+680,Doublade,Moon Grove,Air,Idle,sprite/0680/,Emmuffin
+681,Aegislash,Moon Grove,Air,Idle,sprite/0681/,Top_Kec
+682,Spritzee,Deepgreen,Air,Hover,sprite/0682/,baronessfaron
+683,Aromatisse,Deepgreen,Ground,Idle / Walk,sprite/0683/,baronessfaron / stressparticles
+684,Swirlix,Deepgreen,Ground,Idle / Walk,sprite/0684/,mixy:3
+685,Slurpuff,Deepgreen,Ground,Idle / Walk,sprite/0685/,mixy:3
+686,Inkay,Moon Grove,Ground,Idle / Walk,sprite/0686/,baronessfaron
+687,Malamar,Moon Grove,Ground,Idle / Walk,sprite/0687/,Soulja / pi3.14 / JFain
+688,Binacle,Reed Bank,Ground,Idle / Walk,sprite/0688/,Soulja
+689,Barbaracle,Reed Bank,Ground,Idle / Walk,sprite/0689/,Soulja
+690,Skrelp,Coral Reef,Swim,Walk,sprite/0690/,Top_Kec
+691,Dragalge,Coral Reef,Swim,Walk,sprite/0691/,baronessfaron
+692,Clauncher,Coral Reef,Swim,Walk,sprite/0692/,Jhony-Rex / baronessfaron
+693,Clawitzer,Coral Reef,Swim,Walk,sprite/0693/,Pink_no_tori / baronessfaron
+694,Helioptile,Deepgreen,Ground,Idle / Walk,sprite/0694/,Emmuffin / Leif
+695,Heliolisk,Deepgreen,Ground,Idle / Walk,sprite/0695/,Emmuffin
+696,Tyrunt,Sun Canyon,Ground,Idle / Walk,sprite/0696/,NeroIntruder / baronessfaron / Tainted#3886
+697,Tyrantrum,Sun Canyon,Ground,Idle / Walk,sprite/0697/,Soulja / Jhony-Rex
+698,Amaura,Snowcap,Ground,Idle / Walk,sprite/0698/,Emmuffin
+699,Aurorus,Snowcap,Ground,Idle / Walk,sprite/0699/,Emmuffin
+700,Sylveon,Deepgreen,Ground,Idle / Walk,sprite/0700/,baronessfaron
+701,Hawlucha,Sky Isle,Ground,Idle / Walk,sprite/0701/,Emmuffin
+702,Dedenne,Deepgreen,Ground,Idle / Walk,sprite/0702/,Inv3rse / baronessfaron
+703,Carbink,Sun Canyon,Ground,Idle / Walk,sprite/0703/,Caitemis
+704,Goomy,Reed Bank,Ground,Idle / Walk,sprite/0704/,Emmuffin
+705,Sliggoo,Reed Bank,Ground,Idle / Walk,sprite/0705/,NeroIntruder / Emmuffin
+706,Goodra,Reed Bank,Ground,Idle / Walk,sprite/0706/,Emmuffin
+707,Klefki,Sun Canyon,Air,Idle,sprite/0707/,◥θ┴θ◤ / Emmuffin
+708,Phantump,Moon Grove,Ground,Idle / Walk,sprite/0708/,Emmuffin / ShyStarryRain
+709,Trevenant,Moon Grove,Ground,Idle / Walk,sprite/0709/,baronessfaron
+710,Pumpkaboo,Moon Grove,Ground,Idle / Walk,sprite/0710/,baronessfaron
+711,Gourgeist,Moon Grove,Air,Hover / Charge,sprite/0711/,JFain / baronessfaron
+712,Bergmite,Snowcap,Ground,Idle / Walk,sprite/0712/,baronessfaron
+713,Avalugg,Snowcap,Ground,Idle / Walk,sprite/0713/,baronessfaron
+714,Noibat,Sky Isle,Air,Hover / Shoot,sprite/0714/,JFain / Emboarger / G〜 / baronessfaron
+715,Noivern,Sky Isle,Air,Hover,sprite/0715/,Soulja / Top_Kec
+716,Xerneas,Deepgreen,Ground,Idle / Walk,sprite/0716/,baronessfaron
+717,Yveltal,Moon Grove,Ground,Idle / Walk,sprite/0717/,Deleca7755 / Top_Kec
+718,Zygarde,Sun Canyon,Ground,Idle / Walk,sprite/0718/,Soulja / Jhony-Rex / Emmuffin / Deeshura / DeltaL
+719,Diancie,Sun Canyon,Ground,Idle / Walk,sprite/0719/,Emmuffin
+720,Hoopa,Moon Grove,Air,Idle,sprite/0720/,programmedsleepstate
+721,Volcanion,Reed Bank,Ground,Idle / Walk,sprite/0721/,Dejais
+722,Rowlet,Sky Isle,Ground,Idle / Walk,sprite/0722/,Reimu\_needs\_$$$ / Emmuffin
+723,Dartrix,Sky Isle,Ground,Idle / Walk,sprite/0723/,Reimu\_needs\_$$$
+724,Decidueye,Moon Grove,Ground,Idle / Walk,sprite/0724/,Reimu\_needs\_$$$ / Audino
+725,Litten,Ember Ridge,Ground,Idle / Walk,sprite/0725/,Top_Kec
+726,Torracat,Ember Ridge,Ground,Idle / Walk,sprite/0726/,baronessfaron / ◥θ┴θ◤ / Kawaiitron
+727,Incineroar,Ember Ridge,Ground,Idle / Walk,sprite/0727/,avalancheman / G〜 / mixy:3 / JFain
+728,Popplio,Reed Bank,Surface,Float,sprite/0728/,◥θ┴θ◤ / JFain
+729,Brionne,Reed Bank,Ground,Idle / Walk,sprite/0729/,◥θ┴θ◤ / baronessfaron
+730,Primarina,Reed Bank,Ground,Idle / Walk,sprite/0730/,baronessfaron / ◥θ┴θ◤ / JFain
+731,Pikipek,Sky Isle,Air,Hover,sprite/0731/,FlowerSnek
+733,Toucannon,Sky Isle,Ground,Idle / Walk,sprite/0733/,G〜
+734,Yungoos,Deepgreen,Ground,Idle / Walk,sprite/0734/,baronessfaron
+736,Grubbin,Deepgreen,Ground,Idle / Walk,sprite/0736/,Soulja
+737,Charjabug,Deepgreen,Ground,Idle / Walk,sprite/0737/,Soulja
+738,Vikavolt,Deepgreen,Ground,Idle / Walk,sprite/0738/,Soulja
+739,Crabrawler,Sun Canyon,Ground,Idle / Walk,sprite/0739/,Soulja
+740,Crabominable,Snowcap,Ground,Idle / Walk,sprite/0740/,Soulja
+741,Oricorio,Ember Ridge,Ground,Idle / Walk,sprite/0741/,baronessfaron
+742,Cutiefly,Deepgreen,Air,Hover,sprite/0742/,baronessfaron / Mitsubachi / Emmuffin
+743,Ribombee,Deepgreen,Air,Hover,sprite/0743/,baronessfaron
+744,Rockruff,Sun Canyon,Ground,Idle / Walk,sprite/0744/,baronessfaron
+745,Lycanroc,Sun Canyon,Ground,Idle / Walk,sprite/0745/,baronessfaron / Emmuffin / JFain
+746,Wishiwashi,Coral Reef,Swim,Walk,sprite/0746/,baronessfaron
+747,Mareanie,Coral Reef,Seabed,Walk,sprite/0747/,baronessfaron
+748,Toxapex,Coral Reef,Seabed,Walk,sprite/0748/,baronessfaron
+749,Mudbray,Sun Canyon,Ground,Idle / Walk,sprite/0749/,Ichor / bwappi
+750,Mudsdale,Sun Canyon,Ground,Idle / Walk,sprite/0750/,bwappi
+751,Dewpider,Reed Bank,Ground,Idle / Walk,sprite/0751/,Soulja
+752,Araquanid,Reed Bank,Ground,Idle / Walk,sprite/0752/,Soulja
+753,Fomantis,Deepgreen,Ground,Idle / Walk,sprite/0753/,Emmuffin
+754,Lurantis,Deepgreen,Ground,Idle / Walk,sprite/0754/,baronessfaron
+755,Morelull,Deepgreen,Ground,Idle / Walk,sprite/0755/,baronessfaron
+757,Salandit,Ember Ridge,Ground,Idle / Walk,sprite/0757/,baronessfaron / Soulja
+758,Salazzle,Ember Ridge,Ground,Idle / Walk,sprite/0758/,Soulja
+759,Stufful,Sun Canyon,Ground,Idle / Walk,sprite/0759/,JFain
+760,Bewear,Sun Canyon,Ground,Idle / Walk,sprite/0760/,baronessfaron
+761,Bounsweet,Deepgreen,Ground,Idle / Walk,sprite/0761/,baronessfaron
+762,Steenee,Deepgreen,Ground,Idle / Walk,sprite/0762/,JFain
+763,Tsareena,Deepgreen,Ground,Idle / Walk,sprite/0763/,baronessfaron
+764,Comfey,Deepgreen,Air,Idle,sprite/0764/,baronessfaron
+766,Passimian,Sun Canyon,Ground,Idle / Walk,sprite/0766/,baronessfaron
+767,Wimpod,Reed Bank,Ground,Idle / Walk,sprite/0767/,Soulja
+768,Golisopod,Reed Bank,Ground,Idle / Walk,sprite/0768/,Soulja / Michael12
+769,Sandygast,Moon Grove,Ground,Idle / Walk,sprite/0769/,Emmuffin
+770,Palossand,Moon Grove,Ground,Idle / Walk,sprite/0770/,baronessfaron
+771,Pyukumuku,Reed Bank,Ground,Idle / Walk,sprite/0771/,G〜 / Soulja
+772,Type: Null,Deepgreen,Ground,Idle / Walk,sprite/0772/,Top_Kec
+773,Silvally,Deepgreen,Ground,Idle / Walk,sprite/0773/,Top_Kec
+774,Minior,Sky Isle,Air,Idle,sprite/0774/,baronessfaron
+775,Komala,Deepgreen,Ground,Idle / Walk,sprite/0775/,Emmuffin
+776,Turtonator,Ember Ridge,Ground,Idle / Walk,sprite/0776/,Emmuffin
+777,Togedemaru,Deepgreen,Ground,Idle / Walk,sprite/0777/,Emmuffin
+778,Mimikyu,Moon Grove,Ground,Idle / Walk,sprite/0778/,baronessfaron
+779,Bruxish,Coral Reef,Swim,Walk,sprite/0779/,baronessfaron
+780,Drampa,Sun Canyon,Ground,Idle / Walk,sprite/0780/,Emmuffin
+781,Dhelmise,Coral Reef,Seabed,Walk,sprite/0781/,baronessfaron
+782,Jangmo-o,Sun Canyon,Ground,Idle / Walk,sprite/0782/,Top_Kec / Soulja
+783,Hakamo-o,Sun Canyon,Ground,Idle / Walk,sprite/0783/,Top_Kec
+784,Kommo-o,Sun Canyon,Ground,Idle / Walk,sprite/0784/,Top_Kec
+785,Tapu Koko,Deepgreen,Ground,Idle / Walk,sprite/0785/,baronessfaron
+786,Tapu Lele,Moon Grove,Ground,Idle / Walk,sprite/0786/,baronessfaron
+787,Tapu Bulu,Deepgreen,Ground,Idle / Walk,sprite/0787/,JFain
+788,Tapu Fini,Reed Bank,Ground,Idle / Walk,sprite/0788/,JFain / baronessfaron
+789,Cosmog,Moon Grove,Ground,Idle / Walk,sprite/0789/,Emboarger / Yari
+790,Cosmoem,Moon Grove,Air,Idle,sprite/0790/,baronessfaron
+791,Solgaleo,Moon Grove,Ground,Idle / Walk,sprite/0791/,nataniel-sama
+792,Lunala,Moon Grove,Air,Idle,sprite/0792/,baronessfaron
+793,Nihilego,Sun Canyon,Air,Idle,sprite/0793/,Emmuffin
+794,Buzzwole,Deepgreen,Ground,Idle / Walk,sprite/0794/,Top_Kec / Soulja
+795,Pheromosa,Deepgreen,Ground,Idle / Walk,sprite/0795/,baronessfaron / Emmuffin
+796,Xurkitree,Deepgreen,Ground,Idle / Walk,sprite/0796/,Top_Kec
+797,Celesteela,Sky Isle,Air,Idle,sprite/0797/,Top_Kec
+798,Kartana,Deepgreen,Ground,Idle / Walk,sprite/0798/,Top_Kec / Soulja
+799,Guzzlord,Moon Grove,Ground,Idle / Walk,sprite/0799/,Top_Kec
+800,Necrozma,Moon Grove,Ground,Idle / Walk,sprite/0800/,Jhony-Rex / Top_Kec / Deeshura
+801,Magearna,Sun Canyon,Ground,Idle / Walk,sprite/0801/,baronessfaron
+802,Marshadow,Moon Grove,Ground,Idle / Walk,sprite/0802/,Dejais
+803,Poipole,Deepgreen,Ground,Idle / Walk,sprite/0803/,Emboarger
+804,Naganadel,Sun Canyon,Air,Idle,sprite/0804/,Top_Kec
+805,Stakataka,Sun Canyon,Ground,Idle / Walk,sprite/0805/,Top_Kec
+806,Blacephalon,Ember Ridge,Ground,Idle / Walk,sprite/0806/,Top_Kec
+807,Zeraora,Deepgreen,Ground,Idle / Walk,sprite/0807/,Emmuffin / Caitemis
+808,Meltan,Sun Canyon,Ground,Idle / Walk,sprite/0808/,FlowerSnek
+809,Melmetal,Sun Canyon,Ground,Idle / Walk,sprite/0809/,Jhony-Rex / DeltaL / Soulja
+810,Grookey,Deepgreen,Ground,Idle / Walk,sprite/0810/,bwappi / JFain
+811,Thwackey,Deepgreen,Ground,Idle / Walk,sprite/0811/,baronessfaron
+812,Rillaboom,Deepgreen,Ground,Idle / Walk,sprite/0812/,baronessfaron
+813,Scorbunny,Ember Ridge,Ground,Idle / Walk,sprite/0813/,NeroIntruder / Emmuffin
+814,Raboot,Ember Ridge,Ground,Idle / Walk,sprite/0814/,Emmuffin
+815,Cinderace,Ember Ridge,Ground,Idle / Walk,sprite/0815/,NeroIntruder
+816,Sobble,Reed Bank,Surface,Float,sprite/0816/,JFain / G〜 / baronessfaron
+817,Drizzile,Reed Bank,Ground,Idle / Walk,sprite/0817/,JFain
+818,Inteleon,Reed Bank,Ground,Idle / Walk,sprite/0818/,TawnySoup
+819,Skwovet,Deepgreen,Ground,Idle / Walk,sprite/0819/,Jhony-Rex / Soulja
+820,Greedent,Deepgreen,Ground,Idle / Walk,sprite/0820/,Jhony-Rex / Soulja
+821,Rookidee,Sky Isle,Air,FlapAround,sprite/0821/,Michael12 / Soulja / Caitemis
+822,Corvisquire,Sky Isle,Air,Hover,sprite/0822/,Emmuffin
+823,Corviknight,Sky Isle,Air,Hover,sprite/0823/,nataniel-sama / ◥θ┴θ◤ / G〜 / Soulja
+824,Blipbug,Deepgreen,Ground,Idle / Walk,sprite/0824/,Soulja
+825,Dottler,Moon Grove,Ground,Idle / Walk,sprite/0825/,Soulja
+826,Orbeetle,Moon Grove,Air,Idle,sprite/0826/,Jhony-Rex / Soulja
+827,Nickit,Moon Grove,Ground,Idle / Walk,sprite/0827/,Top_Kec
+828,Thievul,Moon Grove,Ground,Idle / Walk,sprite/0828/,Smalusion
+829,Gossifleur,Deepgreen,Air,FlapAround / Twirl,sprite/0829/,baronessfaron
+830,Eldegoss,Deepgreen,Ground,Idle / Walk,sprite/0830/,Top_Kec / Emmuffin
+831,Wooloo,Deepgreen,Ground,Idle / Walk,sprite/0831/,Emmuffin / JFain
+832,Dubwool,Deepgreen,Ground,Idle / Walk,sprite/0832/,Top_Kec
+833,Chewtle,Reed Bank,Ground,Idle / Walk,sprite/0833/,nataniel-sama / Emmuffin / Soulja
+834,Drednaw,Reed Bank,Ground,Idle / Walk,sprite/0834/,nataniel-sama / Soulja
+835,Yamper,Deepgreen,Ground,Idle / Walk,sprite/0835/,RelicCipher / baronessfaron / Emmuffin
+836,Boltund,Deepgreen,Ground,Idle / Walk,sprite/0836/,Top_Kec
+837,Rolycoly,Sun Canyon,Ground,Idle / Walk,sprite/0837/,baronessfaron
+838,Carkol,Ember Ridge,Ground,Idle / Walk,sprite/0838/,baronessfaron
+840,Applin,Deepgreen,Ground,Idle / Walk,sprite/0840/,Emmuffin
+841,Flapple,Deepgreen,Air,Hover / Charge,sprite/0841/,JFain / Emmuffin
+842,Appletun,Deepgreen,Ground,Idle / Walk,sprite/0842/,Emmuffin
+843,Silicobra,Sun Canyon,Ground,Idle / Walk,sprite/0843/,Soulja
+844,Sandaconda,Sun Canyon,Ground,Idle / Walk,sprite/0844/,Soulja
+845,Cramorant,Reed Bank,Air,Idle,sprite/0845/,G〜 / Emmuffin / Top_Kec
+846,Arrokuda,Coral Reef,Swim,Walk,sprite/0846/,Jhony-Rex / Noo / Caitemis
+847,Barraskewda,Coral Reef,Swim,Walk,sprite/0847/,Soulja
+848,Toxel,Deepgreen,Ground,Idle / Walk,sprite/0848/,baronessfaron
+849,Toxtricity,Deepgreen,Ground,Idle / Walk,sprite/0849/,baronessfaron
+850,Sizzlipede,Ember Ridge,Ground,Idle / Walk,sprite/0850/,Soulja
+851,Centiskorch,Ember Ridge,Ground,Idle / Walk,sprite/0851/,Soulja
+852,Clobbopus,Sun Canyon,Ground,Idle / Walk,sprite/0852/,Emmuffin / Uni
+853,Grapploct,Sun Canyon,Ground,Idle / Walk,sprite/0853/,Soulja
+854,Sinistea,Moon Grove,Air,Idle,sprite/0854/,baronessfaron
+855,Polteageist,Moon Grove,Air,Idle,sprite/0855/,JFain
+856,Hatenna,Moon Grove,Ground,Idle / Walk,sprite/0856/,baronessfaron
+857,Hattrem,Moon Grove,Ground,Idle / Walk,sprite/0857/,baronessfaron
+858,Hatterene,Moon Grove,Ground,Idle / Walk,sprite/0858/,baronessfaron
+859,Impidimp,Moon Grove,Ground,Idle / Walk,sprite/0859/,baronessfaron
+860,Morgrem,Moon Grove,Ground,Idle / Walk,sprite/0860/,JFain / Soulja
+861,Grimmsnarl,Moon Grove,Ground,Idle / Walk,sprite/0861/,baronessfaron
+862,Obstagoon,Moon Grove,Ground,Idle / Walk,sprite/0862/,baronessfaron
+863,Perrserker,Sun Canyon,Ground,Idle / Walk,sprite/0863/,Johanne2
+864,Cursola,Coral Reef,Seabed,Walk,sprite/0864/,JFain
+865,Sirfetch’d,Sun Canyon,Ground,Idle / Walk,sprite/0865/,baronessfaron
+867,Runerigus,Moon Grove,Ground,Idle / Walk,sprite/0867/,Top_Kec
+868,Milcery,Deepgreen,Ground,Idle / Walk,sprite/0868/,Riodise
+869,Alcremie,Deepgreen,Ground,Idle / Walk,sprite/0869/,Emmuffin
+870,Falinks,Sun Canyon,Ground,Idle / Walk,sprite/0870/0002/,◥θ┴θ◤
+871,Pincurchin,Deepgreen,Ground,Idle / Walk,sprite/0871/,Michael12 / Shadowcrafts
+872,Snom,Snowcap,Ground,Idle / Walk,sprite/0872/,JFain / ◥θ┴θ◤
+873,Frosmoth,Snowcap,Ground,Idle / Walk,sprite/0873/,Jhony-Rex / Caitemis / Emmuffin
+874,Stonjourner,Sun Canyon,Ground,Idle / Walk,sprite/0874/,baronessfaron / Emmuffin
+875,Eiscue,Snowcap,Ground,Idle / Walk,sprite/0875/,baronessfaron
+876,Indeedee,Moon Grove,Ground,Idle / Walk,sprite/0876/,JFain
+877,Morpeko,Moon Grove,Ground,Idle / Walk,sprite/0877/,Emmuffin / Uni
+878,Cufant,Sun Canyon,Ground,Idle / Walk,sprite/0878/,Emmuffin
+879,Copperajah,Sun Canyon,Ground,Idle / Walk,sprite/0879/,nataniel-sama / Emmuffin
+880,Dracozolt,Sun Canyon,Ground,Idle / Walk,sprite/0880/,Soulja
+881,Arctozolt,Snowcap,Ground,Idle / Walk,sprite/0881/,Soulja
+882,Dracovish,Reed Bank,Ground,Idle / Walk,sprite/0882/,baronessfaron / JFain
+883,Arctovish,Coral Reef,Swim,Walk,sprite/0883/,Soulja
+884,Duraludon,Sun Canyon,Ground,Idle / Walk,sprite/0884/,Soulja
+885,Dreepy,Moon Grove,Ground,Idle / Walk,sprite/0885/,Jhony-Rex / Caitemis
+886,Drakloak,Moon Grove,Air,Idle,sprite/0886/,Jhony-Rex / Caitemis
+887,Dragapult,Moon Grove,Air,Idle,sprite/0887/,Emmuffin
+888,Zacian,Deepgreen,Ground,Idle / Walk,sprite/0888/,baronessfaron
+889,Zamazenta,Sun Canyon,Ground,Idle / Walk,sprite/0889/,FerMrack / DeltaL
+890,Eternatus,Sun Canyon,Ground,Idle / Walk,sprite/0890/,Soulja
+891,Kubfu,Sun Canyon,Ground,Idle / Walk,sprite/0891/,Top_Kec
+892,Urshifu,Moon Grove,Ground,Idle / Walk,sprite/0892/,baronessfaron
+894,Regieleki,Deepgreen,Air,Idle,sprite/0894/,baronessfaron
+895,Regidrago,Sun Canyon,Air,Idle,sprite/0895/,baronessfaron
+896,Glastrier,Snowcap,Ground,Idle / Walk,sprite/0896/,JFain
+897,Spectrier,Moon Grove,Ground,Idle / Walk,sprite/0897/,baronessfaron
+898,Calyrex,Moon Grove,Air,Idle,sprite/0898/,FerMrack / DeltaL
+899,Wyrdeer,Moon Grove,Ground,Idle / Walk,sprite/0899/,VOID
+900,Kleavor,Deepgreen,Ground,Idle / Walk,sprite/0900/,Soulja
+901,Ursaluna,Sun Canyon,Ground,Idle / Walk,sprite/0901/,Emmuffin / baronessfaron
+902,Basculegion,Coral Reef,Swim,Walk,sprite/0902/,Soulja
+903,Sneasler,Sun Canyon,Ground,Idle / Walk,sprite/0903/,Soulja
+904,Overqwil,Coral Reef,Swim,Walk,sprite/0904/,JFain
+905,Enamorus,Sky Isle,Air,Idle,sprite/0905/,baronessfaron
+906,Sprigatito,Deepgreen,Ground,Idle / Walk,sprite/0906/,Emmuffin / baronessfaron
+907,Floragato,Deepgreen,Ground,Idle / Walk,sprite/0907/,◥θ┴θ◤ / Soulja
+908,Meowscarada,Moon Grove,Ground,Idle / Walk,sprite/0908/,LazerBlitz / JFain
+909,Fuecoco,Ember Ridge,Ground,Idle / Walk,sprite/0909/,JFain / G〜 / Caitemis
+910,Crocalor,Ember Ridge,Ground,Idle / Walk,sprite/0910/,Soulja / pi3.14
+911,Skeledirge,Ember Ridge,Ground,Idle / Walk,sprite/0911/,Soulja / pi3.14
+912,Quaxly,Reed Bank,Surface,Float,sprite/0912/,JFain / NickOnimura
+913,Quaxwell,Reed Bank,Ground,Idle / Walk,sprite/0913/,Emmuffin
+914,Quaquaval,Reed Bank,Ground,Idle / Walk,sprite/0914/,Top_Kec
+915,Lechonk,Deepgreen,Ground,Idle / Walk,sprite/0915/,Emboarger
+916,Oinkologne,Deepgreen,Ground,Idle / Walk,sprite/0916/,DavKriz
+917,Tarountula,Deepgreen,Ground,Idle / Walk,sprite/0917/,G〜
+918,Spidops,Deepgreen,Ground,Idle / Walk,sprite/0918/,baronessfaron
+919,Nymble,Deepgreen,Ground,Idle / Walk,sprite/0919/,JFain
+920,Lokix,Moon Grove,Ground,Idle / Walk,sprite/0920/,Soulja
+921,Pawmi,Deepgreen,Ground,Idle / Walk,sprite/0921/,ShyStarryRain / JFain
+922,Pawmo,Deepgreen,Ground,Idle / Walk,sprite/0922/,ShyStarryRain
+923,Pawmot,Deepgreen,Ground,Idle / Walk,sprite/0923/,baronessfaron
+924,Tandemaus,Deepgreen,Ground,Idle / Walk,sprite/0924/,baronessfaron
+925,Maushold,Deepgreen,Ground,Idle / Walk,sprite/0925/,baronessfaron
+926,Fidough,Deepgreen,Ground,Idle / Walk,sprite/0926/,Emmuffin
+927,Dachsbun,Deepgreen,Ground,Idle / Walk,sprite/0927/,baronessfaron
+928,Smoliv,Deepgreen,Ground,Idle / Walk,sprite/0928/,Emmuffin
+929,Dolliv,Deepgreen,Ground,Idle / Walk,sprite/0929/,G〜
+930,Arboliva,Deepgreen,Ground,Idle / Walk,sprite/0930/,JFain / pi3.14
+932,Nacli,Sun Canyon,Ground,Idle / Walk,sprite/0932/,DavKriz / baronessfaron
+933,Naclstack,Sun Canyon,Ground,Idle / Walk,sprite/0933/,Soulja / baronessfaron
+934,Garganacl,Sun Canyon,Ground,Idle / Walk,sprite/0934/,baronessfaron
+935,Charcadet,Ember Ridge,Ground,Idle / Walk,sprite/0935/,Emmuffin
+936,Armarouge,Ember Ridge,Ground,Idle / Walk,sprite/0936/,Soulja
+937,Ceruledge,Ember Ridge,Ground,Idle / Walk,sprite/0937/,baronessfaron
+938,Tadbulb,Deepgreen,Air,Hover,sprite/0938/,Inv3rse / Soulja
+939,Bellibolt,Deepgreen,Ground,Idle / Walk,sprite/0939/,G〜
+940,Wattrel,Sky Isle,Air,FlapAround,sprite/0940/,Soulja / DavKriz
+941,Kilowattrel,Sky Isle,Air,FlapAround,sprite/0941/,Soulja / DavKriz
+945,Grafaiai,Deepgreen,Ground,Idle / Walk,sprite/0945/,G〜
+946,Bramblin,Moon Grove,Ground,Idle / Walk,sprite/0946/,Johanne2
+948,Toedscool,Deepgreen,Ground,Idle / Walk,sprite/0948/,pi3.14 / Gelius
+951,Capsakid,Deepgreen,Ground,Idle / Walk,sprite/0951/,pi3.14 / Soulja
+952,Scovillain,Ember Ridge,Ground,Idle / Walk,sprite/0952/,pi3.14 / Soulja / baronessfaron
+953,Rellor,Deepgreen,Ground,Idle / Walk,sprite/0953/,Johanne2
+955,Flittle,Moon Grove,Ground,Idle / Walk,sprite/0955/,Emmuffin
+957,Tinkatink,Sun Canyon,Ground,Idle / Walk,sprite/0957/,JFain
+958,Tinkatuff,Sun Canyon,Ground,Idle / Walk,sprite/0958/,JFain
+959,Tinkaton,Sun Canyon,Ground,Idle / Walk,sprite/0959/,Emmuffin
+960,Wiglett,Coral Reef,Seabed,Walk,sprite/0960/,Limomon
+961,Wugtrio,Coral Reef,Seabed,Walk,sprite/0961/,baronessfaron
+962,Bombirdier,Moon Grove,Air,Hover,sprite/0962/,JFain
+963,Finizen,Coral Reef,Swim,Walk,sprite/0963/,baronessfaron
+964,Palafin,Coral Reef,Swim,Walk,sprite/0964/,baronessfaron
+965,Varoom,Sun Canyon,Ground,Idle / Walk,sprite/0965/,Soulja
+966,Revavroom,Sun Canyon,Ground,Idle / Walk,sprite/0966/,Soulja
+967,Cyclizar,Sun Canyon,Ground,Idle / Walk,sprite/0967/,baronessfaron
+968,Orthworm,Sun Canyon,Ground,Idle / Walk,sprite/0968/,Soulja / DavKriz / baronessfaron
+969,Glimmet,Sun Canyon,Ground,Idle / Walk,sprite/0969/,G〜
+970,Glimmora,Sun Canyon,Ground,Idle / Walk,sprite/0970/,G〜
+971,Greavard,Moon Grove,Ground,Idle / Walk,sprite/0971/,pi3.14 / baronessfaron
+972,Houndstone,Moon Grove,Ground,Idle / Walk,sprite/0972/,baronessfaron
+974,Cetoddle,Snowcap,Ground,Idle / Walk,sprite/0974/,pi3.14 / DeltaL
+975,Cetitan,Snowcap,Ground,Idle / Walk,sprite/0975/,pi3.14 / DeltaL / Soulja
+976,Veluza,Coral Reef,Swim,Float,sprite/0976/,FlowerSnek
+977,Dondozo,Coral Reef,Swim,Walk,sprite/0977/,Soulja
+978,Tatsugiri,Coral Reef,Swim,Walk,sprite/0978/,Emmuffin
+979,Annihilape,Moon Grove,Ground,Idle / Walk,sprite/0979/,Top_Kec
+980,Clodsire,Reed Bank,Ground,Idle / Walk,sprite/0980/,Katach314
+981,Farigiraf,Moon Grove,Ground,Idle / Walk,sprite/0981/,Top_Kec
+982,Dudunsparce,Deepgreen,Ground,Idle / Walk,sprite/0982/,pi3.14 / baronessfaron
+983,Kingambit,Moon Grove,Ground,Idle / Walk,sprite/0983/,Top_Kec
+984,Great Tusk,Sun Canyon,Ground,Idle / Walk,sprite/0984/,G〜 / Soulja
+985,Scream Tail,Moon Grove,Ground,Idle / Walk,sprite/0985/,baronessfaron
+987,Flutter Mane,Moon Grove,Ground,Idle / Walk,sprite/0987/,baronessfaron
+988,Slither Wing,Deepgreen,Ground,Idle / Walk,sprite/0988/,Soulja / baronessfaron
+989,Sandy Shocks,Sun Canyon,Ground,Idle / Walk,sprite/0989/,Soulja / G〜
+990,Iron Treads,Sun Canyon,Ground,Idle / Walk,sprite/0990/,G〜
+991,Iron Bundle,Snowcap,Ground,Idle / Walk,sprite/0991/,JFain
+992,Iron Hands,Sun Canyon,Ground,Idle / Walk,sprite/0992/,pi3.14 / Soulja
+994,Iron Moth,Ember Ridge,Ground,Idle / Walk,sprite/0994/,pi3.14 / Soulja
+995,Iron Thorns,Sun Canyon,Ground,Idle / Walk,sprite/0995/,Soulja
+996,Frigibax,Snowcap,Ground,Idle / Walk,sprite/0996/,Soulja / pi3.14 / Inv3rse
+997,Arctibax,Snowcap,Ground,Idle / Walk,sprite/0997/,Soulja / pi3.14
+998,Baxcalibur,Snowcap,Ground,Idle / Walk,sprite/0998/,Soulja / pi3.14
+999,Gimmighoul,Moon Grove,Ground,Idle / Walk,sprite/0999/0001/,G〜
+1000,Gholdengo,Moon Grove,Ground,Idle / Walk,sprite/1000/,baronessfaron / G〜
+1003,Ting-Lu,Moon Grove,Ground,Idle / Walk,sprite/1003/0001/,pi3.14 / DeltaL
+1004,Chi-Yu,Ember Ridge,Ground,Idle / Walk,sprite/1004/,pi3.14 / DeltaL
+1005,Roaring Moon,Moon Grove,Air,Hover,sprite/1005/,FerMrack / Soulja / pi3.14
+1006,Iron Valiant,Sun Canyon,Ground,Idle / Walk,sprite/1006/,Emmuffin
+1007,Koraidon,Sun Canyon,Ground,Idle / Walk,sprite/1007/,baronessfaron
+1008,Miraidon,Sun Canyon,Ground,Idle / Walk,sprite/1008/0001/,Top_Kec
+1009,Walking Wake,Reed Bank,Ground,Idle / Walk,sprite/1009/,baronessfaron / G〜 / Soulja
+1010,Iron Leaves,Moon Grove,Ground,Idle / Walk,sprite/1010/,pi3.14 / Emmuffin
+1011,Dipplin,Deepgreen,Ground,Idle / Walk,sprite/1011/,Soulja
+1012,Poltchageist,Moon Grove,Ground,Idle / Walk,sprite/1012/,Shadowcrafts / Emmuffin
+1013,Sinistcha,Moon Grove,Ground,Idle / Walk,sprite/1013/,Shadowcrafts / Emmuffin
+1015,Munkidori,Moon Grove,Ground,Idle / Walk,sprite/1015/,JFain
+1016,Fezandipiti,Deepgreen,Air,Hover,sprite/1016/,Emmuffin
+1017,Ogerpon,Deepgreen,Ground,Idle / Walk,sprite/1017/,baronessfaron
+1018,Archaludon,Sun Canyon,Ground,Idle / Walk,sprite/1018/,Soulja
+1019,Hydrapple,Deepgreen,Ground,Idle / Walk,sprite/1019/,Soulja / Emmuffin
+1020,Gouging Fire,Ember Ridge,Ground,Idle / Walk,sprite/1020/,G〜
+1021,Raging Bolt,Sun Canyon,Ground,Idle / Walk,sprite/1021/,Michael12 / pi3.14 / Caitemis
+1024,Terapagos,Deepgreen,Ground,Idle / Walk,sprite/1024/,G〜
+1025,Pecharunt,Moon Grove,Ground,Idle / Walk,sprite/1025/,G〜

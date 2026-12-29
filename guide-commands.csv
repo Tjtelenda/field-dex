@@ -1,0 +1,374 @@
+action,phrase
+6000,where to catch
+6001,game guide
+6002,choose game
+6003,next step
+6004,previous step
+6101,pokemon red
+7010,pokemon red i beat pewter city gym
+7011,pokemon red i beat cerulean city gym
+7012,pokemon red i beat vermilion city gym
+7013,pokemon red i beat celadon city gym
+7014,pokemon red i beat fuchsia city gym
+7015,pokemon red i beat saffron city gym
+7016,pokemon red i beat cinnabar city gym
+7017,pokemon red i beat viridian city gym
+6102,pokemon blue
+7020,pokemon blue i beat pewter city gym
+7021,pokemon blue i beat cerulean city gym
+7022,pokemon blue i beat vermilion city gym
+7023,pokemon blue i beat celadon city gym
+7024,pokemon blue i beat fuchsia city gym
+7025,pokemon blue i beat saffron city gym
+7026,pokemon blue i beat cinnabar city gym
+7027,pokemon blue i beat viridian city gym
+6103,pokemon yellow
+7030,pokemon yellow i beat pewter city gym
+7031,pokemon yellow i beat cerulean city gym
+7032,pokemon yellow i beat vermilion city gym
+7033,pokemon yellow i beat celadon city gym
+7034,pokemon yellow i beat fuchsia city gym
+7035,pokemon yellow i beat saffron city gym
+7036,pokemon yellow i beat cinnabar city gym
+7037,pokemon yellow i beat viridian city gym
+6104,pokemon gold
+7040,pokemon gold i beat violet city gym
+7041,pokemon gold i beat azalea city gym
+7042,pokemon gold i beat goldenrod city gym
+7043,pokemon gold i beat ecruteak city gym
+7044,pokemon gold i beat cianwood city gym
+7045,pokemon gold i beat olivine city gym
+7046,pokemon gold i beat mahogany city gym
+7047,pokemon gold i beat blackthorn city gym
+6105,pokemon silver
+7050,pokemon silver i beat violet city gym
+7051,pokemon silver i beat azalea city gym
+7052,pokemon silver i beat goldenrod city gym
+7053,pokemon silver i beat ecruteak city gym
+7054,pokemon silver i beat cianwood city gym
+7055,pokemon silver i beat olivine city gym
+7056,pokemon silver i beat mahogany city gym
+7057,pokemon silver i beat blackthorn city gym
+6106,pokemon crystal
+7060,pokemon crystal i beat violet city gym
+7061,pokemon crystal i beat azalea city gym
+7062,pokemon crystal i beat goldenrod city gym
+7063,pokemon crystal i beat ecruteak city gym
+7064,pokemon crystal i beat cianwood city gym
+7065,pokemon crystal i beat olivine city gym
+7066,pokemon crystal i beat mahogany city gym
+7067,pokemon crystal i beat blackthorn city gym
+6107,pokemon ruby
+7070,pokemon ruby i beat rustboro city gym
+7071,pokemon ruby i beat dewford city gym
+7072,pokemon ruby i beat mauville city gym
+7073,pokemon ruby i beat fallarbor city gym
+7074,pokemon ruby i beat lavaridge city gym
+7075,pokemon ruby i beat petalburg city gym
+7076,pokemon ruby i beat fortree city gym
+7077,pokemon ruby i beat mossdeep city gym
+7078,pokemon ruby i beat sootopolis city gym
+6108,pokemon sapphire
+7080,pokemon sapphire i beat rustboro city gym
+7081,pokemon sapphire i beat dewford city gym
+7082,pokemon sapphire i beat mauville city gym
+7083,pokemon sapphire i beat fallarbor city gym
+7084,pokemon sapphire i beat lavaridge city gym
+7085,pokemon sapphire i beat petalburg city gym
+7086,pokemon sapphire i beat fortree city gym
+7087,pokemon sapphire i beat mossdeep city gym
+7088,pokemon sapphire i beat sootopolis city gym
+6109,pokemon emerald
+7090,pokemon emerald i beat rustboro city gym
+7091,pokemon emerald i beat dewford city gym
+7092,pokemon emerald i beat mauville city gym
+7093,pokemon emerald i beat fallarbor city gym
+7094,pokemon emerald i beat lavaridge city gym
+7095,pokemon emerald i beat petalburg city gym
+7096,pokemon emerald i beat fortree city gym
+7097,pokemon emerald i beat mossdeep city gym
+7098,pokemon emerald i beat sootopolis city gym
+6110,pokemon fire red
+7100,pokemon fire red i beat pewter city gym
+7101,pokemon fire red i beat cerulean city gym
+7102,pokemon fire red i beat vermilion city gym
+7103,pokemon fire red i beat celadon city gym
+7104,pokemon fire red i beat fuchsia city gym
+7105,pokemon fire red i beat saffron city gym
+7106,pokemon fire red i beat cinnabar city gym
+7107,pokemon fire red i beat viridian city gym
+6111,pokemon leaf green
+7110,pokemon leaf green i beat pewter city gym
+7111,pokemon leaf green i beat cerulean city gym
+7112,pokemon leaf green i beat vermilion city gym
+7113,pokemon leaf green i beat celadon city gym
+7114,pokemon leaf green i beat fuchsia city gym
+7115,pokemon leaf green i beat saffron city gym
+7116,pokemon leaf green i beat cinnabar city gym
+7117,pokemon leaf green i beat viridian city gym
+6112,pokemon diamond
+7120,pokemon diamond i beat oreburgh city gym
+7121,pokemon diamond i beat eterna city gym
+7122,pokemon diamond i beat veilstone city gym
+7123,pokemon diamond i beat pastoria city gym
+7124,pokemon diamond i beat hearthome city gym
+7125,pokemon diamond i beat canalave city gym
+7126,pokemon diamond i beat snowpoint city gym
+7127,pokemon diamond i beat sunyshore city gym
+6113,pokemon pearl
+7130,pokemon pearl i beat oreburgh city gym
+7131,pokemon pearl i beat eterna city gym
+7132,pokemon pearl i beat veilstone city gym
+7133,pokemon pearl i beat pastoria city gym
+7134,pokemon pearl i beat hearthome city gym
+7135,pokemon pearl i beat canalave city gym
+7136,pokemon pearl i beat snowpoint city gym
+7137,pokemon pearl i beat sunyshore city gym
+6114,pokemon platinum
+7140,pokemon platinum i beat oreburgh city gym
+7141,pokemon platinum i beat eterna city gym
+7142,pokemon platinum i beat hearthome city gym
+7143,pokemon platinum i beat veilstone city gym
+7144,pokemon platinum i beat pastoria city gym
+7145,pokemon platinum i beat canalave city gym
+7146,pokemon platinum i beat snowpoint city gym
+7147,pokemon platinum i beat sunyshore city gym
+6115,pokemon heart gold
+7150,pokemon heart gold i beat violet city gym
+7151,pokemon heart gold i beat azalea city gym
+7152,pokemon heart gold i beat goldenrod city gym
+7153,pokemon heart gold i beat ecruteak city gym
+7154,pokemon heart gold i beat cianwood city gym
+7155,pokemon heart gold i beat olivine city gym
+7156,pokemon heart gold i beat mahogany city gym
+7157,pokemon heart gold i beat blackthorn city gym
+6116,pokemon soul silver
+7160,pokemon soul silver i beat violet city gym
+7161,pokemon soul silver i beat azalea city gym
+7162,pokemon soul silver i beat goldenrod city gym
+7163,pokemon soul silver i beat ecruteak city gym
+7164,pokemon soul silver i beat cianwood city gym
+7165,pokemon soul silver i beat olivine city gym
+7166,pokemon soul silver i beat mahogany city gym
+7167,pokemon soul silver i beat blackthorn city gym
+6117,pokemon black
+7170,pokemon black i beat striaton city gym
+7171,pokemon black i beat nacrene city gym
+7172,pokemon black i beat castelia city gym
+7173,pokemon black i beat nimbasa city gym
+7174,pokemon black i beat driftveil city gym
+7175,pokemon black i beat mistralton city gym
+7176,pokemon black i beat icirrus city gym
+7177,pokemon black i beat opelucid city gym
+6118,pokemon white
+7180,pokemon white i beat striaton city gym
+7181,pokemon white i beat nacrene city gym
+7182,pokemon white i beat castelia city gym
+7183,pokemon white i beat nimbasa city gym
+7184,pokemon white i beat driftveil city gym
+7185,pokemon white i beat mistralton city gym
+7186,pokemon white i beat icirrus city gym
+7187,pokemon white i beat opelucid city gym
+6119,pokemon colosseum
+6120,pokemon xd
+6121,pokemon black two
+7210,pokemon black two i beat aspertia city gym
+7211,pokemon black two i beat virbank city gym
+7212,pokemon black two i beat castelia city gym
+7213,pokemon black two i beat nimbasa city gym
+7214,pokemon black two i beat driftveil city gym
+7215,pokemon black two i beat mistralton city gym
+7216,pokemon black two i beat opelucid city gym
+7217,pokemon black two i beat humilau city gym
+6122,pokemon white two
+7220,pokemon white two i beat aspertia city gym
+7221,pokemon white two i beat virbank city gym
+7222,pokemon white two i beat castelia city gym
+7223,pokemon white two i beat nimbasa city gym
+7224,pokemon white two i beat driftveil city gym
+7225,pokemon white two i beat mistralton city gym
+7226,pokemon white two i beat opelucid city gym
+7227,pokemon white two i beat humilau city gym
+6123,pokemon x
+7230,pokemon x i beat santalune city gym
+7231,pokemon x i beat cyllage city gym
+7232,pokemon x i beat shalour city gym
+7233,pokemon x i beat coumarine city gym
+7234,pokemon x i beat lumiose city gym
+7235,pokemon x i beat laverre city gym
+7236,pokemon x i beat anistar city gym
+7237,pokemon x i beat snowbelle city gym
+6124,pokemon y
+7240,pokemon y i beat santalune city gym
+7241,pokemon y i beat cyllage city gym
+7242,pokemon y i beat shalour city gym
+7243,pokemon y i beat coumarine city gym
+7244,pokemon y i beat lumiose city gym
+7245,pokemon y i beat laverre city gym
+7246,pokemon y i beat anistar city gym
+7247,pokemon y i beat snowbelle city gym
+6125,pokemon omega ruby
+7250,pokemon omega ruby i beat rustboro city gym
+7251,pokemon omega ruby i beat dewford city gym
+7252,pokemon omega ruby i beat mauville city gym
+7253,pokemon omega ruby i beat fallarbor city gym
+7254,pokemon omega ruby i beat lavaridge city gym
+7255,pokemon omega ruby i beat petalburg city gym
+7256,pokemon omega ruby i beat fortree city gym
+7257,pokemon omega ruby i beat mossdeep city gym
+7258,pokemon omega ruby i beat sootopolis city gym
+6126,pokemon alpha sapphire
+7260,pokemon alpha sapphire i beat rustboro city gym
+7261,pokemon alpha sapphire i beat dewford city gym
+7262,pokemon alpha sapphire i beat mauville city gym
+7263,pokemon alpha sapphire i beat fallarbor city gym
+7264,pokemon alpha sapphire i beat lavaridge city gym
+7265,pokemon alpha sapphire i beat petalburg city gym
+7266,pokemon alpha sapphire i beat fortree city gym
+7267,pokemon alpha sapphire i beat mossdeep city gym
+7268,pokemon alpha sapphire i beat sootopolis city gym
+6127,pokemon sun
+7270,pokemon sun i beat melemele
+7271,pokemon sun i beat akala
+7272,pokemon sun i beat ulaula
+7273,pokemon sun i beat poni
+6128,pokemon moon
+7280,pokemon moon i beat melemele
+7281,pokemon moon i beat akala
+7282,pokemon moon i beat ulaula
+7283,pokemon moon i beat poni
+6129,pokemon ultra sun
+7290,pokemon ultra sun i beat melemele
+7291,pokemon ultra sun i beat akala
+7292,pokemon ultra sun i beat ulaula
+7293,pokemon ultra sun i beat poni
+6130,pokemon ultra moon
+7300,pokemon ultra moon i beat melemele
+7301,pokemon ultra moon i beat akala
+7302,pokemon ultra moon i beat ulaula
+7303,pokemon ultra moon i beat poni
+6131,pokemon lets go pikachu
+7310,pokemon lets go pikachu i beat pewter city gym
+7311,pokemon lets go pikachu i beat cerulean city gym
+7312,pokemon lets go pikachu i beat vermilion city gym
+7313,pokemon lets go pikachu i beat celadon city gym
+7314,pokemon lets go pikachu i beat fuchsia city gym
+7315,pokemon lets go pikachu i beat saffron city gym
+7316,pokemon lets go pikachu i beat cinnabar city gym
+7317,pokemon lets go pikachu i beat viridian city gym
+6132,pokemon lets go eevee
+7320,pokemon lets go eevee i beat pewter city gym
+7321,pokemon lets go eevee i beat cerulean city gym
+7322,pokemon lets go eevee i beat vermilion city gym
+7323,pokemon lets go eevee i beat celadon city gym
+7324,pokemon lets go eevee i beat fuchsia city gym
+7325,pokemon lets go eevee i beat saffron city gym
+7326,pokemon lets go eevee i beat cinnabar city gym
+7327,pokemon lets go eevee i beat viridian city gym
+6133,pokemon sword
+7330,pokemon sword i beat turffield city gym
+7331,pokemon sword i beat hulbury city gym
+7332,pokemon sword i beat motostoke city gym
+7333,pokemon sword i beat stow on side city gym
+7334,pokemon sword i beat ballonlea city gym
+7335,pokemon sword i beat circhester city gym
+7336,pokemon sword i beat spikemuth city gym
+7337,pokemon sword i beat hammerlocke city gym
+6134,pokemon shield
+7340,pokemon shield i beat turffield city gym
+7341,pokemon shield i beat hulbury city gym
+7342,pokemon shield i beat motostoke city gym
+7343,pokemon shield i beat stow on side city gym
+7344,pokemon shield i beat ballonlea city gym
+7345,pokemon shield i beat circhester city gym
+7346,pokemon shield i beat spikemuth city gym
+7347,pokemon shield i beat hammerlocke city gym
+6135,pokemon armor sword
+6136,pokemon tundra sword
+6137,pokemon brilliant diamond
+7370,pokemon brilliant diamond i beat oreburgh city gym
+7371,pokemon brilliant diamond i beat eterna city gym
+7372,pokemon brilliant diamond i beat veilstone city gym
+7373,pokemon brilliant diamond i beat pastoria city gym
+7374,pokemon brilliant diamond i beat hearthome city gym
+7375,pokemon brilliant diamond i beat canalave city gym
+7376,pokemon brilliant diamond i beat snowpoint city gym
+7377,pokemon brilliant diamond i beat sunyshore city gym
+6138,pokemon shining pearl
+7380,pokemon shining pearl i beat oreburgh city gym
+7381,pokemon shining pearl i beat eterna city gym
+7382,pokemon shining pearl i beat veilstone city gym
+7383,pokemon shining pearl i beat pastoria city gym
+7384,pokemon shining pearl i beat hearthome city gym
+7385,pokemon shining pearl i beat canalave city gym
+7386,pokemon shining pearl i beat snowpoint city gym
+7387,pokemon shining pearl i beat sunyshore city gym
+6139,pokemon legends arceus
+7390,pokemon legends arceus i beat kleavor
+7391,pokemon legends arceus i beat lilligant
+7392,pokemon legends arceus i beat arcanine
+7393,pokemon legends arceus i beat electrode
+7394,pokemon legends arceus i beat avalugg
+6140,pokemon scarlet
+7400,pokemon scarlet i beat cortondo city gym
+7401,pokemon scarlet i beat artazon city gym
+7402,pokemon scarlet i beat levincia city gym
+7403,pokemon scarlet i beat cascarrafa city gym
+7404,pokemon scarlet i beat medali city gym
+7405,pokemon scarlet i beat montenevera city gym
+7406,pokemon scarlet i beat glaseado city gym
+7407,pokemon scarlet i beat alfornada city gym
+6141,pokemon violet
+7410,pokemon violet i beat cortondo city gym
+7411,pokemon violet i beat artazon city gym
+7412,pokemon violet i beat levincia city gym
+7413,pokemon violet i beat cascarrafa city gym
+7414,pokemon violet i beat medali city gym
+7415,pokemon violet i beat montenevera city gym
+7416,pokemon violet i beat glaseado city gym
+7417,pokemon violet i beat alfornada city gym
+6142,pokemon teal scarlet
+6143,pokemon indigo scarlet
+6144,pokemon red japan
+7440,pokemon red japan i beat pewter city gym
+7441,pokemon red japan i beat cerulean city gym
+7442,pokemon red japan i beat vermilion city gym
+7443,pokemon red japan i beat celadon city gym
+7444,pokemon red japan i beat fuchsia city gym
+7445,pokemon red japan i beat saffron city gym
+7446,pokemon red japan i beat cinnabar city gym
+7447,pokemon red japan i beat viridian city gym
+6145,pokemon green japan
+7450,pokemon green japan i beat pewter city gym
+7451,pokemon green japan i beat cerulean city gym
+7452,pokemon green japan i beat vermilion city gym
+7453,pokemon green japan i beat celadon city gym
+7454,pokemon green japan i beat fuchsia city gym
+7455,pokemon green japan i beat saffron city gym
+7456,pokemon green japan i beat cinnabar city gym
+7457,pokemon green japan i beat viridian city gym
+6146,pokemon blue japan
+7460,pokemon blue japan i beat pewter city gym
+7461,pokemon blue japan i beat cerulean city gym
+7462,pokemon blue japan i beat vermilion city gym
+7463,pokemon blue japan i beat celadon city gym
+7464,pokemon blue japan i beat fuchsia city gym
+7465,pokemon blue japan i beat saffron city gym
+7466,pokemon blue japan i beat cinnabar city gym
+7467,pokemon blue japan i beat viridian city gym
+6147,pokemon legends za
+6148,pokemon mega dimension
+6149,pokemon champions
+6150,pokemon armor shield
+6151,pokemon tundra shield
+6152,pokemon teal violet
+6153,pokemon indigo violet
+8000,pokemon emerald i beat roxanne
+8001,pokemon emerald i beat brawly
+8002,pokemon emerald i beat wattson
+8004,pokemon emerald i beat flannery
+8005,pokemon emerald i beat norman
+8006,pokemon emerald i beat winona
+8007,pokemon emerald i beat tate and liza
+8008,pokemon emerald i beat juan
+8010,pokemon emerald i beat falbor city gym

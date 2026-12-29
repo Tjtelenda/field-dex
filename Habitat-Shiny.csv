@@ -1,0 +1,989 @@
+﻿No,Species,Sheet,Contributors,Palette changes
+1,Bulbasaur,sprite/0001/0000/0001/,ShyStarryRain,5
+2,Ivysaur,sprite/0002/0000/0001/,SilverDeoxys563,12
+3,Venusaur,sprite/0003/0000/0001/,SilverDeoxys563,12
+4,Charmander,sprite/0004/0000/0001/,ShyStarryRain,5
+5,Charmeleon,sprite/0005/0000/0001/,ShyStarryRain / Emmuffin,5
+6,Charizard,sprite/0006/0000/0001/,SilverDeoxys563 / Emboarger / Emmuffin,8
+7,Squirtle,sprite/0007/0000/0001/,SilverDeoxys563 / ShyStarryRain,8
+8,Wartortle,sprite/0008/0000/0001/,Emmuffin,9
+9,Blastoise,sprite/0009/0000/0001/,SilverDeoxys563,8
+10,Caterpie,sprite/0010/0000/0001/,SilverDeoxys563,9
+11,Metapod,sprite/0011/0000/0001/,SilverDeoxys563,4
+12,Butterfree,sprite/0012/0000/0001/,Emmuffin,8
+13,Weedle,sprite/0013/0000/0001/,ShyStarryRain,7
+14,Kakuna,sprite/0014/0000/0001/,SilverDeoxys563,4
+15,Beedrill,sprite/0015/0000/0001/,SilverDeoxys563,9
+16,Pidgey,sprite/0016/0000/0001/,SilverDeoxys563 / Some_Shinx,9
+17,Pidgeotto,sprite/0017/0000/0001/,Moo / bwappi,10
+18,Pidgeot,sprite/0018/0000/0001/,SilverDeoxys563,7
+19,Rattata,sprite/0019/0000/0001/,ShyStarryRain,10
+20,Raticate,sprite/0020/0000/0001/,SilverDeoxys563 / 3Monika4,10
+21,Spearow,sprite/0021/0000/0001/,SilverDeoxys563,10
+22,Fearow,sprite/0022/0000/0001/,SilverDeoxys563,10
+23,Ekans,sprite/0023/0000/0001/,Emmuffin,6
+24,Arbok,sprite/0024/0000/0001/,Morei / Moo,8
+25,Pikachu,sprite/0025/0000/0001/,SilverDeoxys563,7
+26,Raichu,sprite/0026/0000/0001/,G〜,6
+27,Sandshrew,sprite/0027/0000/0001/,ShyStarryRain,5
+28,Sandslash,sprite/0028/0000/0001/,SilverDeoxys563 / XModxGodX / Emmuffin,7
+29,Nidoran♀,sprite/0029/0000/0001/,lokatts,8
+30,Nidorina,sprite/0030/0000/0001/,Audino / baronessfaron,6
+31,Nidoqueen,sprite/0031/0000/0001/,Emmuffin,7
+32,Nidoran♂,sprite/0032/0000/0001/,Tacocoa,5
+33,Nidorino,sprite/0033/0000/0001/,Anonymous,6
+34,Nidoking,sprite/0034/0000/0001/,Tacocoa,6
+35,Clefairy,sprite/0035/0000/0001/,Tacocoa,5
+36,Clefable,sprite/0036/0000/0001/,Tacocoa,8
+37,Vulpix,sprite/0037/0000/0001/,Lovi,8
+38,Ninetales,sprite/0038/0000/0001/,Emmuffin,4
+39,Jigglypuff,sprite/0039/0000/0001/,Emmuffin,7
+40,Wigglytuff,sprite/0040/0000/0001/,Morei / Lovi,10
+41,Zubat,sprite/0041/0000/0001/,Tacocoa,6
+42,Golbat,sprite/0042/0000/0001/,Tacocoa,6
+43,Oddish,sprite/0043/0000/0001/,Tacocoa,5
+44,Gloom,sprite/0044/0000/0001/,Tacocoa,8
+45,Vileplume,sprite/0045/0000/0001/,Emmuffin,6
+46,Paras,sprite/0046/0000/0001/,Tacocoa,3
+47,Parasect,sprite/0047/0000/0001/,ShyStarryRain,6
+48,Venonat,sprite/0048/0000/0001/,Tacocoa / Emmuffin,5
+49,Venomoth,sprite/0049/0000/0001/,Anonymous,5
+50,Diglett,sprite/0050/0000/0001/,El_Pangoro_Parse,4
+51,Dugtrio,sprite/0051/0000/0001/,El_Pangoro_Parse,4
+52,Meowth,sprite/0052/0000/0001/,El_Pangoro_Parse,8
+53,Persian,sprite/0053/0000/0001/,El_Pangoro_Parse,7
+54,Psyduck,sprite/0054/0000/0001/,<@!195280695009083392> / ShyStarryRain,7
+55,Golduck,sprite/0055/0000/0001/,El_Pangoro_Parse,6
+56,Mankey,sprite/0056/0000/0001/,El_Pangoro_Parse,7
+57,Primeape,sprite/0057/0000/0001/,G〜,6
+58,Growlithe,sprite/0058/0000/0001/,Audino / Emmuffin,6
+59,Arcanine,sprite/0059/0000/0001/,Tacocoa / baronessfaron,7
+60,Poliwag,sprite/0060/0000/0001/,El_Pangoro_Parse,3
+61,Poliwhirl,sprite/0061/0000/0001/,El_Pangoro_Parse / 3Monika4,3
+62,Poliwrath,sprite/0062/0000/0001/,El_Pangoro_Parse,3
+63,Abra,sprite/0063/0000/0001/,Tacocoa / 3Monika4 / Emmuffin,5
+64,Kadabra,sprite/0064/0000/0001/,El_Pangoro_Parse,4
+65,Alakazam,sprite/0065/0000/0001/,Morei / Emmuffin,5
+66,Machop,sprite/0066/0000/0001/,Morei,7
+67,Machoke,sprite/0067/0000/0001/,Tacocoa,6
+68,Machamp,sprite/0068/0000/0001/,Tacocoa,4
+69,Bellsprout,sprite/0069/0000/0001/,Audino,9
+70,Weepinbell,sprite/0070/0000/0001/,Anonymous,9
+71,Victreebel,sprite/0071/0000/0001/,Emmuffin,11
+72,Tentacool,sprite/0072/0000/0001/,Tacocoa,6
+73,Tentacruel,sprite/0073/0000/0001/,Tacocoa,9
+74,Geodude,sprite/0074/0000/0001/,El_Pangoro_Parse,3
+75,Graveler,sprite/0075/0000/0001/,Emmuffin,4
+76,Golem,sprite/0076/0000/0001/,El_Pangoro_Parse / Emmuffin,8
+77,Ponyta,sprite/0077/0000/0001/,Tacocoa / Emmuffin,6
+78,Rapidash,sprite/0078/0000/0001/,El_Pangoro_Parse / Noo,9
+79,Slowpoke,sprite/0079/0000/0001/,ShyStarryRain,6
+80,Slowbro,sprite/0080/0000/0001/,Tacocoa,7
+81,Magnemite,sprite/0081/0000/0001/,El_Pangoro_Parse,5
+82,Magneton,sprite/0082/0000/0001/,El_Pangoro_Parse,8
+83,Farfetch’d,sprite/0083/0000/0001/,Lovi,9
+84,Doduo,sprite/0084/0000/0001/,Anonymous,6
+85,Dodrio,sprite/0085/0000/0001/,Anonymous,7
+86,Seel,sprite/0086/0000/0001/,Tacocoa,5
+87,Dewgong,sprite/0087/0000/0001/,Tacocoa,4
+88,Grimer,sprite/0088/0000/0001/,Emmuffin,3
+89,Muk,sprite/0089/0000/0001/,G〜,3
+90,Shellder,sprite/0090/0000/0001/,El_Pangoro_Parse,3
+91,Cloyster,sprite/0091/0000/0001/,El_Pangoro_Parse / Emmuffin,3
+92,Gastly,sprite/0092/0000/0001/,El_Pangoro_Parse / ShyStarryRain,4
+93,Haunter,sprite/0093/0000/0001/,Tacocoa,3
+94,Gengar,sprite/0094/0000/0001/,Tacocoa / Emboarger,3
+95,Onix,sprite/0095/0000/0001/,El_Pangoro_Parse,4
+96,Drowzee,sprite/0096/0000/0001/,El_Pangoro_Parse,6
+97,Hypno,sprite/0097/0000/0001/,Lovi,6
+98,Krabby,sprite/0098/0000/0001/,Tacocoa / G〜,3
+99,Kingler,sprite/0099/0000/0001/,Tacocoa,7
+100,Voltorb,sprite/0100/0000/0001/,Emmuffin,3
+101,Electrode,sprite/0101/0000/0001/,Tacocoa / Noo,6
+102,Exeggcute,sprite/0102/0000/0001/,Prismatic / Noo,4
+103,Exeggutor,sprite/0103/0000/0001/,Audino / Noo,11
+104,Cubone,sprite/0104/0000/0001/,Emmuffin / Some_Shinx,3
+105,Marowak,sprite/0105/0000/0001/,El_Pangoro_Parse,3
+106,Hitmonlee,sprite/0106/0000/0001/,Tacocoa,4
+107,Hitmonchan,sprite/0107/0000/0001/,Tacocoa,8
+108,Lickitung,sprite/0108/0000/0001/,Audino,8
+109,Koffing,sprite/0109/0000/0001/,Tacocoa,5
+110,Weezing,sprite/0110/0000/0001/,El_Pangoro_Parse,5
+111,Rhyhorn,sprite/0111/0000/0001/,Tacocoa,3
+112,Rhydon,sprite/0112/0000/0001/,Tacocoa,6
+113,Chansey,sprite/0113/0000/0001/,Tacocoa,3
+114,Tangela,sprite/0114/0000/0001/,Anonymous,6
+115,Kangaskhan,sprite/0115/0000/0001/,Emmuffin,6
+116,Horsea,sprite/0116/0000/0001/,Reppamon,8
+117,Seadra,sprite/0117/0000/0001/,Tacocoa,6
+118,Goldeen,sprite/0118/0000/0001/,Tacocoa,4
+119,Seaking,sprite/0119/0000/0001/,Tacocoa,5
+120,Staryu,sprite/0120/0000/0001/,Adrian,7
+121,Starmie,sprite/0121/0000/0001/,Anonymous / Noo,9
+122,Mr. Mime,sprite/0122/0000/0001/,Lovi,9
+123,Scyther,sprite/0123/0000/0001/,Tacocoa,5
+124,Jynx,sprite/0124/0000/0001/,Audino / ShyStarryRain,10
+125,Electabuzz,sprite/0125/0000/0001/,Scizivire,4
+126,Magmar,sprite/0126/0000/0001/,Lovi,6
+127,Pinsir,sprite/0127/0000/0001/,El_Pangoro_Parse,9
+128,Tauros,sprite/0128/0000/0001/,El_Pangoro_Parse,6
+129,Magikarp,sprite/0129/0000/0001/,Scizivire / Noo,8
+130,Gyarados,sprite/0130/0000/0001/,Noo / Emmuffin,11
+131,Lapras,sprite/0131/0000/0001/,RaoKurai,5
+132,Ditto,sprite/0132/0000/0001/,ShyStarryRain,4
+133,Eevee,sprite/0133/0000/0001/,baronessfaron,7
+134,Vaporeon,sprite/0134/0000/0001/,Emmuffin,4
+135,Jolteon,sprite/0135/0000/0001/,Lovi / Morei,3
+136,Flareon,sprite/0136/0000/0001/,Tacocoa / ShyStarryRain / FlowerSnek,6
+137,Porygon,sprite/0137/0000/0001/,Tacocoa,8
+138,Omanyte,sprite/0138/0000/0001/,Tacocoa,7
+139,Omastar,sprite/0139/0000/0001/,Tacocoa,6
+140,Kabuto,sprite/0140/0000/0001/,Emmuffin,5
+141,Kabutops,sprite/0141/0000/0001/,Tacocoa,4
+142,Aerodactyl,sprite/0142/0000/0001/,El_Pangoro_Parse,6
+143,Snorlax,sprite/0143/0000/0001/,El_Pangoro_Parse,6
+144,Articuno,sprite/0144/0000/0001/,El_Pangoro_Parse / Emmuffin,6
+145,Zapdos,sprite/0145/0000/0001/,Emmuffin,7
+146,Moltres,sprite/0146/0000/0001/,Emmuffin,8
+147,Dratini,sprite/0147/0000/0001/,Pencil,3
+148,Dragonair,sprite/0148/0000/0001/,Lovi,5
+149,Dragonite,sprite/0149/0000/0001/,Deeshura,7
+150,Mewtwo,sprite/0150/0000/0001/,El_Pangoro_Parse / JFain,3
+151,Mew,sprite/0151/0000/0001/,Anonymous / Emboarger,4
+152,Chikorita,sprite/0152/0000/0001/,lokatts,8
+153,Bayleef,sprite/0153/0000/0001/,Emmuffin,7
+154,Meganium,sprite/0154/0000/0001/,Deeshura,10
+155,Cyndaquil,sprite/0155/0000/0001/,lokatts,7
+156,Quilava,sprite/0156/0000/0001/,lokatts / JFain,7
+157,Typhlosion,sprite/0157/0000/0001/,◥θ┴θ◤ / Emmuffin,8
+158,Totodile,sprite/0158/0000/0001/,Moo,11
+159,Croconaw,sprite/0159/0000/0001/,Audino,9
+160,Feraligatr,sprite/0160/0000/0001/,Audino,9
+161,Sentret,sprite/0161/0000/0001/,Lovi / Emmuffin,6
+162,Furret,sprite/0162/0000/0001/,Anonymous,5
+163,Hoothoot,sprite/0163/0000/0001/,Lovi / Noo,7
+164,Noctowl,sprite/0164/0000/0001/,Pencil / Noo / Emmuffin,7
+165,Ledyba,sprite/0165/0000/0001/,Pokejavi.,8
+166,Ledian,sprite/0166/0000/0001/,Tacocoa,6
+167,Spinarak,sprite/0167/0000/0001/,Emmuffin,12
+168,Ariados,sprite/0168/0000/0001/,Prismatic,9
+169,Crobat,sprite/0169/0000/0001/,Chi,8
+170,Chinchou,sprite/0170/0000/0001/,Prismatic,6
+171,Lanturn,sprite/0171/0000/0001/,Prismatic,6
+172,Pichu,sprite/0172/0000/0001/,Lovi / Spikey-Valentine,6
+173,Cleffa,sprite/0173/0000/0001/,Anonymous,5
+174,Igglybuff,sprite/0174/0000/0001/,Anonymous,4
+175,Togepi,sprite/0175/0000/0001/,RaoKurai,8
+176,Togetic,sprite/0176/0000/0001/,Emmuffin,11
+177,Natu,sprite/0177/0000/0001/,El_Pangoro_Parse / Hanbei,6
+178,Xatu,sprite/0178/0000/0001/,Morei,6
+179,Mareep,sprite/0179/0000/0001/,Anonymous / Emmuffin,3
+180,Flaaffy,sprite/0180/0000/0001/,Anonymous / Emmuffin,12
+181,Ampharos,sprite/0181/0000/0001/,Anonymous / Noo,6
+182,Bellossom,sprite/0182/0000/0001/,Morei,10
+183,Marill,sprite/0183/0000/0001/,Tacocoa / JFain,6
+184,Azumarill,sprite/0184/0000/0001/,Lovi / Noo,9
+185,Sudowoodo,sprite/0185/0000/0001/,Prismatic / Noo,8
+186,Politoed,sprite/0186/0000/0001/,Tacocoa,10
+187,Hoppip,sprite/0187/0000/0001/,Reppamon / bwappi,6
+188,Skiploom,sprite/0188/0000/0001/,Anonymous / Morei,7
+189,Jumpluff,sprite/0189/0000/0001/,Anonymous,5
+190,Aipom,sprite/0190/0000/0001/,Prismatic / Noo / JFain,9
+191,Sunkern,sprite/0191/0000/0001/,Tacocoa,6
+192,Sunflora,sprite/0192/0000/0001/,Tacocoa,7
+193,Yanma,sprite/0193/0000/0001/,Moo,9
+194,Wooper,sprite/0194/0000/0001/,Prismatic / Caitemis / Uni,6
+195,Quagsire,sprite/0195/0000/0001/,Anonymous,7
+196,Espeon,sprite/0196/0000/0001/,Lovi / Noo / baronessfaron,8
+197,Umbreon,sprite/0197/0000/0001/,Emmuffin,8
+198,Murkrow,sprite/0198/0000/0001/,Scizivire / Smalusion / Caitemis,8
+199,Slowking,sprite/0199/0000/0001/,Lovi,10
+200,Misdreavus,sprite/0200/0000/0001/,Emmuffin,8
+201,Unown,sprite/0201/0000/0001/,Tacocoa,2
+202,Wobbuffet,sprite/0202/0000/0001/,Tacocoa / Noo,4
+203,Girafarig,sprite/0203/0000/0001/,Emmuffin,11
+204,Pineco,sprite/0204/0000/0001/,Tacocoa,3
+205,Forretress,sprite/0205/0000/0001/,Tacocoa / G〜,6
+206,Dunsparce,sprite/0206/0000/0001/,G〜,3
+207,Gligar,sprite/0207/0000/0001/,Prismatic / JFain,5
+208,Steelix,sprite/0208/0000/0001/,Lovi,4
+209,Snubbull,sprite/0209/0000/0001/,Emmuffin,11
+210,Granbull,sprite/0210/0000/0001/,Chi,3
+211,Qwilfish,sprite/0211/0000/0001/,Prismatic,10
+212,Scizor,sprite/0212/0000/0001/,Anonymous,8
+213,Shuckle,sprite/0213/0000/0001/,Anonymous / Noo,9
+214,Heracross,sprite/0214/0000/0001/,Prismatic,4
+215,Sneasel,sprite/0215/0000/0001/,Emboarger,8
+216,Teddiursa,sprite/0216/0000/0001/,El_Pangoro_Parse / Emmuffin,5
+217,Ursaring,sprite/0217/0000/0001/,El_Pangoro_Parse,5
+218,Slugma,sprite/0218/0000/0001/,Chi / ShyStarryRain,5
+219,Magcargo,sprite/0219/0000/0001/,Lovi,7
+220,Swinub,sprite/0220/0000/0001/,Tacocoa / Caitemis,6
+221,Piloswine,sprite/0221/0000/0001/,Scizivire,6
+222,Corsola,sprite/0222/0000/0001/,<@!195280695009083392> / Noo,8
+223,Remoraid,sprite/0223/0000/0001/,Avery,6
+224,Octillery,sprite/0224/0000/0001/,Morei,7
+225,Delibird,sprite/0225/0000/0001/,G〜,6
+226,Mantine,sprite/0226/0000/0001/,Prismatic / Emmuffin,7
+227,Skarmory,sprite/0227/0000/0001/,Morei,10
+228,Houndour,sprite/0228/0000/0001/,Anonymous / Morei,8
+229,Houndoom,sprite/0229/0000/0001/,Morei,5
+230,Kingdra,sprite/0230/0000/0001/,Chi,9
+231,Phanpy,sprite/0231/0000/0001/,Prismatic / ShyStarryRain,5
+232,Donphan,sprite/0232/0000/0001/,Lovi / Emmuffin,4
+233,Porygon2,sprite/0233/0000/0001/,bwappi,8
+234,Stantler,sprite/0234/0000/0001/,Emmuffin,13
+235,Smeargle,sprite/0235/0000/0001/,Tacocoa / Emmuffin,7
+236,Tyrogue,sprite/0236/0000/0001/,Prismatic / Caitemis / Emmuffin,6
+237,Hitmontop,sprite/0237/0000/0001/,Prismatic,9
+238,Smoochum,sprite/0238/0000/0001/,Lovi / baronessfaron,11
+239,Elekid,sprite/0239/0000/0001/,G〜,5
+240,Magby,sprite/0240/0000/0001/,Lovi / Emboarger,6
+241,Miltank,sprite/0241/0000/0001/,Lovi,9
+242,Blissey,sprite/0242/0000/0001/,Lovi,6
+243,Raikou,sprite/0243/0000/0001/,Emmuffin,10
+244,Entei,sprite/0244/0000/0001/,Emmuffin,10
+245,Suicune,sprite/0245/0000/0001/,Lovi,6
+246,Larvitar,sprite/0246/0000/0001/,Lovi / JFain,6
+247,Pupitar,sprite/0247/0000/0001/,Tacocoa,3
+248,Tyranitar,sprite/0248/0000/0001/,Prismatic,7
+249,Lugia,sprite/0249/0000/0001/,Audino,4
+250,Ho-Oh,sprite/0250/0000/0001/,El_Pangoro_Parse / Deeshura,13
+251,Celebi,sprite/0251/0000/0001/,Emmuffin / CHUNSOFT,7
+252,Treecko,sprite/0252/0000/0001/,YoukaiMinori / Morei,11
+253,Grovyle,sprite/0253/0000/0001/,Morei / Deeshura / YoukaiMinori,7
+254,Sceptile,sprite/0254/0000/0001/,Lovi / Emmuffin,10
+255,Torchic,sprite/0255/0000/0001/,Moo,9
+256,Combusken,sprite/0256/0000/0001/,Moo / Morei,9
+257,Blaziken,sprite/0257/0000/0001/,baronessfaron,12
+258,Mudkip,sprite/0258/0000/0001/,Anonymous,9
+259,Marshtomp,sprite/0259/0000/0001/,Anonymous,11
+260,Swampert,sprite/0260/0000/0001/,Anonymous / Emmuffin,6
+261,Poochyena,sprite/0261/0000/0001/,Anonymous / Morei,5
+262,Mightyena,sprite/0262/0000/0001/,Anonymous / Emboarger,8
+263,Zigzagoon,sprite/0263/0000/0001/,Reppamon / Caitemis / Emmuffin,5
+264,Linoone,sprite/0264/0000/0001/,Emmuffin,8
+265,Wurmple,sprite/0265/0000/0001/,Avery,3
+266,Silcoon,sprite/0266/0000/0001/,Tacocoa,7
+267,Beautifly,sprite/0267/0000/0001/,Anonymous,11
+268,Cascoon,sprite/0268/0000/0001/,Tacocoa,4
+269,Dustox,sprite/0269/0000/0001/,Caitemis,9
+270,Lotad,sprite/0270/0000/0001/,G〜,6
+271,Lombre,sprite/0271/0000/0001/,Morei,7
+272,Ludicolo,sprite/0272/0000/0001/,Morei,12
+273,Seedot,sprite/0273/0000/0001/,Moo / Caitemis,8
+274,Nuzleaf,sprite/0274/0000/0001/,Emmuffin,6
+275,Shiftry,sprite/0275/0000/0001/,Morei,7
+276,Taillow,sprite/0276/0000/0001/,Morei,9
+277,Swellow,sprite/0277/0000/0001/,Morei / Emmuffin,9
+278,Wingull,sprite/0278/0000/0001/,Tacocoa,3
+279,Pelipper,sprite/0279/0000/0001/,Morei,3
+280,Ralts,sprite/0280/0000/0001/,Moo / Morei,10
+281,Kirlia,sprite/0281/0000/0001/,JFain / Morei,9
+282,Gardevoir,sprite/0282/0000/0001/,Morei,8
+283,Surskit,sprite/0283/0000/0001/,Moo,4
+284,Masquerain,sprite/0284/0000/0001/,Moo,9
+285,Shroomish,sprite/0285/0000/0001/,Tacocoa,7
+286,Breloom,sprite/0286/0000/0001/,Emmuffin,10
+287,Slakoth,sprite/0287/0000/0001/,Moo,8
+288,Vigoroth,sprite/0288/0000/0001/,Moo,8
+289,Slaking,sprite/0289/0000/0001/,Moo,9
+290,Nincada,sprite/0290/0000/0001/,El_Pangoro_Parse / Emmuffin,4
+291,Ninjask,sprite/0291/0000/0001/,El_Pangoro_Parse,8
+292,Shedinja,sprite/0292/0000/0001/,El_Pangoro_Parse,8
+293,Whismur,sprite/0293/0000/0001/,Moo,6
+294,Loudred,sprite/0294/0000/0001/,Moo,8
+295,Exploud,sprite/0295/0000/0001/,Moo,9
+296,Makuhita,sprite/0296/0000/0001/,Emmuffin,9
+297,Hariyama,sprite/0297/0000/0001/,Moo,9
+298,Azurill,sprite/0298/0000/0001/,ShyStarryRain,6
+299,Nosepass,sprite/0299/0000/0001/,Moo,3
+300,Skitty,sprite/0300/0000/0001/,lokatts,8
+301,Delcatty,sprite/0301/0000/0001/,Ginnie,6
+302,Sableye,sprite/0302/0000/0001/,Morei,9
+303,Mawile,sprite/0303/0000/0001/,Emmuffin,6
+304,Aron,sprite/0304/0000/0001/,Emboarger / Morei,3
+305,Lairon,sprite/0305/0000/0001/,Emmuffin,6
+306,Aggron,sprite/0306/0000/0001/,Morei,5
+307,Meditite,sprite/0307/0000/0001/,Anonymous,7
+308,Medicham,sprite/0308/0000/0001/,Morei,9
+309,Electrike,sprite/0309/0000/0001/,Tacocoa / JFain,5
+310,Manectric,sprite/0310/0000/0001/,Hemlock,7
+311,Plusle,sprite/0311/0000/0001/,Emmuffin,6
+312,Minun,sprite/0312/0000/0001/,El_Pangoro_Parse / baronessfaron,6
+313,Volbeat,sprite/0313/0000/0001/,Reppamon / G〜,10
+314,Illumise,sprite/0314/0000/0001/,Emmuffin,5
+315,Roselia,sprite/0315/0000/0001/,RaoKurai / G〜,13
+316,Gulpin,sprite/0316/0000/0001/,Emmuffin,5
+317,Swalot,sprite/0317/0000/0001/,Emmuffin,6
+318,Carvanha,sprite/0318/0000/0001/,Lovi,9
+319,Sharpedo,sprite/0319/0000/0001/,Lovi,7
+320,Wailmer,sprite/0320/0000/0001/,Prismatic,4
+321,Wailord,sprite/0321/0000/0001/,G〜,3
+322,Numel,sprite/0322/0000/0001/,Emmuffin,10
+323,Camerupt,sprite/0323/0000/0001/,Prismatic / Emmuffin,11
+324,Torkoal,sprite/0324/0000/0001/,Reppamon,6
+325,Spoink,sprite/0325/0000/0001/,Prismatic,6
+326,Grumpig,sprite/0326/0000/0001/,Prismatic,2
+327,Spinda,sprite/0327/0000/0001/,El_Pangoro_Parse,3
+328,Trapinch,sprite/0328/0000/0001/,El_Pangoro_Parse / Caitemis / Emmuffin,8
+329,Vibrava,sprite/0329/0000/0001/,El_Pangoro_Parse,6
+330,Flygon,sprite/0330/0000/0001/,Deeshura,6
+331,Cacnea,sprite/0331/0000/0001/,NOLASMOR,4
+332,Cacturne,sprite/0332/0000/0001/,Emmuffin,4
+333,Swablu,sprite/0333/0000/0001/,Emmuffin,6
+334,Altaria,sprite/0334/0000/0001/,Emmuffin,7
+335,Zangoose,sprite/0335/0000/0001/,El_Pangoro_Parse / KCN015 / Noo,6
+336,Seviper,sprite/0336/0000/0001/,Emmuffin,10
+337,Lunatone,sprite/0337/0000/0001/,Chesyon,7
+338,Solrock,sprite/0338/0000/0001/,El_Pangoro_Parse,9
+339,Barboach,sprite/0339/0000/0001/,Tacocoa,3
+340,Whiscash,sprite/0340/0000/0001/,bwappi,6
+341,Corphish,sprite/0341/0000/0001/,Morei,6
+342,Crawdaunt,sprite/0342/0000/0001/,Moo,9
+343,Baltoy,sprite/0343/0000/0001/,Caitemis,6
+344,Claydol,sprite/0344/0000/0001/,Lovi,10
+345,Lileep,sprite/0345/0000/0001/,Anonymous,7
+346,Cradily,sprite/0346/0000/0001/,Anonymous,8
+347,Anorith,sprite/0347/0000/0001/,Moo,4
+348,Armaldo,sprite/0348/0000/0001/,Morei,7
+349,Feebas,sprite/0349/0000/0001/,Chi,10
+350,Milotic,sprite/0350/0000/0001/,Emmuffin,6
+351,Castform,sprite/0351/0000/0001/,ShyStarryRain,5
+352,Kecleon,sprite/0352/0000/0001/,El_Pangoro_Parse / G〜 / Top_Kec,4
+353,Shuppet,sprite/0353/0000/0001/,Pokejavi.,3
+354,Banette,sprite/0354/0000/0001/,Anonymous,2
+355,Duskull,sprite/0355/0000/0001/,Emmuffin,5
+356,Dusclops,sprite/0356/0000/0001/,G〜,4
+357,Tropius,sprite/0357/0000/0001/,Emmuffin,9
+358,Chimecho,sprite/0358/0000/0001/,lokatts,10
+359,Absol,sprite/0359/0000/0001/,Top_Kec / Noo / Deeshura,5
+360,Wynaut,sprite/0360/0000/0001/,Tacocoa,3
+361,Snorunt,sprite/0361/0000/0001/,Emmuffin,9
+362,Glalie,sprite/0362/0000/0001/,Tacocoa,6
+363,Spheal,sprite/0363/0000/0001/,Tacocoa / JFain,3
+364,Sealeo,sprite/0364/0000/0001/,Emmuffin,4
+365,Walrein,sprite/0365/0000/0001/,Emmuffin,7
+366,Clamperl,sprite/0366/0000/0001/,Lovi,6
+367,Huntail,sprite/0367/0000/0001/,Prismatic,6
+368,Gorebyss,sprite/0368/0000/0001/,Tacocoa,3
+369,Relicanth,sprite/0369/0000/0001/,Prismatic,2
+370,Luvdisc,sprite/0370/0000/0001/,Chi,3
+371,Bagon,sprite/0371/0000/0001/,Pokejavi.,8
+372,Shelgon,sprite/0372/0000/0001/,Tacocoa,10
+373,Salamence,sprite/0373/0000/0001/,Emmuffin,6
+374,Beldum,sprite/0374/0000/0001/,Audino,5
+375,Metang,sprite/0375/0000/0001/,Audino,6
+376,Metagross,sprite/0376/0000/0001/,Audino / Noo,7
+377,Regirock,sprite/0377/0000/0001/,Chi,6
+378,Regice,sprite/0378/0000/0001/,Tacocoa,5
+379,Registeel,sprite/0379/0000/0001/,Audino,4
+380,Latias,sprite/0380/0000/0001/,Emmuffin,6
+381,Latios,sprite/0381/0000/0001/,Reppamon,8
+382,Kyogre,sprite/0382/0000/0001/,lokatts,8
+383,Groudon,sprite/0383/0000/0001/,lokatts,9
+384,Rayquaza,sprite/0384/0000/0001/,lokatts,4
+385,Jirachi,sprite/0385/0000/0001/,Emmuffin,9
+386,Deoxys,sprite/0386/0000/0001/,Sonikku_A,11
+387,Turtwig,sprite/0387/0000/0001/,Chi,9
+388,Grotle,sprite/0388/0000/0001/,Chi,8
+389,Torterra,sprite/0389/0000/0001/,Anonymous,10
+390,Chimchar,sprite/0390/0000/0001/,Lovi,6
+391,Monferno,sprite/0391/0000/0001/,Lovi,10
+392,Infernape,sprite/0392/0000/0001/,Lovi,7
+393,Piplup,sprite/0393/0000/0001/,Lovi,10
+394,Prinplup,sprite/0394/0000/0001/,Lovi,11
+395,Empoleon,sprite/0395/0000/0001/,Lovi,11
+396,Starly,sprite/0396/0000/0001/,Lovi / Emmuffin,11
+397,Staravia,sprite/0397/0000/0001/,Lovi / Emmuffin,11
+398,Staraptor,sprite/0398/0000/0001/,Morei,12
+399,Bidoof,sprite/0399/0000/0001/,Scizivire,7
+400,Bibarel,sprite/0400/0000/0001/,Scizivire / G〜,9
+401,Kricketot,sprite/0401/0000/0001/,Lovi,10
+402,Kricketune,sprite/0402/0000/0001/,Lovi,8
+403,Shinx,sprite/0403/0000/0001/,Reppamon,10
+404,Luxio,sprite/0404/0000/0001/,Reppamon / Caitemis,11
+405,Luxray,sprite/0405/0000/0001/,Reppamon / G〜,6
+406,Budew,sprite/0406/0000/0001/,RaoKurai / Uni,7
+407,Roserade,sprite/0407/0000/0001/,<@!195280695009083392> / ShyStarryRain / Emmuffin,12
+408,Cranidos,sprite/0408/0000/0001/,Lovi / ShyStarryRain,10
+409,Rampardos,sprite/0409/0000/0001/,Lovi,6
+410,Shieldon,sprite/0410/0000/0001/,Tacocoa,8
+411,Bastiodon,sprite/0411/0000/0001/,Morei,5
+412,Burmy,sprite/0412/0000/0001/,Lovi / Caitemis,2
+413,Wormadam,sprite/0413/0000/0001/,Lovi,2
+414,Mothim,sprite/0414/0000/0001/,Audino,8
+415,Combee,sprite/0415/0000/0001/,Tacocoa,8
+416,Vespiquen,sprite/0416/0000/0001/,Emmuffin,6
+417,Pachirisu,sprite/0417/0000/0001/,Prismatic / JFain,5
+418,Buizel,sprite/0418/0000/0001/,Lovi / Morei,9
+419,Floatzel,sprite/0419/0000/0001/,Lovi,10
+420,Cherubi,sprite/0420/0000/0001/,<@!173876028593274880>,9
+421,Cherrim,sprite/0421/0000/0001/,Lovi,6
+422,Shellos,sprite/0422/0000/0001/,Lovi,10
+423,Gastrodon,sprite/0423/0000/0001/,Lovi,8
+424,Ambipom,sprite/0424/0000/0001/,Scizivire / Noo,9
+425,Drifloon,sprite/0425/0000/0001/,Scizivire,6
+426,Drifblim,sprite/0426/0000/0001/,Scizivire,8
+427,Buneary,sprite/0427/0000/0001/,Lovi / ShyStarryRain,8
+428,Lopunny,sprite/0428/0000/0001/,Lovi,7
+429,Mismagius,sprite/0429/0000/0001/,Lovi,7
+430,Honchkrow,sprite/0430/0000/0001/,Scizivire,2
+431,Glameow,sprite/0431/0000/0001/,Lovi / baronessfaron,4
+432,Purugly,sprite/0432/0000/0001/,Lovi,6
+433,Chingling,sprite/0433/0000/0001/,Emmuffin,7
+434,Stunky,sprite/0434/0000/0001/,Caitemis,8
+435,Skuntank,sprite/0435/0000/0001/,Audino,5
+436,Bronzor,sprite/0436/0000/0001/,Lovi,5
+437,Bronzong,sprite/0437/0000/0001/,Lovi / ShyStarryRain,10
+438,Bonsly,sprite/0438/0000/0001/,Lovi,6
+439,Mime Jr.,sprite/0439/0000/0001/,Emmuffin,7
+440,Happiny,sprite/0440/0000/0001/,Lovi,4
+441,Chatot,sprite/0441/0000/0001/,Tacocoa / Emmuffin,7
+442,Spiritomb,sprite/0442/0000/0001/,Anonymous,8
+443,Gible,sprite/0443/0000/0001/,Lovi,9
+444,Gabite,sprite/0444/0000/0001/,Lovi,7
+445,Garchomp,sprite/0445/0000/0001/,Prismatic / ◥θ┴θ◤,6
+446,Munchlax,sprite/0446/0000/0001/,El_Pangoro_Parse,10
+447,Riolu,sprite/0447/0000/0001/,Anonymous,10
+448,Lucario,sprite/0448/0000/0001/,Emmuffin,10
+449,Hippopotas,sprite/0449/0000/0001/,Lovi,5
+450,Hippowdon,sprite/0450/0000/0001/,Lovi,5
+451,Skorupi,sprite/0451/0000/0001/,Morei,6
+452,Drapion,sprite/0452/0000/0001/,Morei,5
+453,Croagunk,sprite/0453/0000/0001/,Emmuffin,9
+454,Toxicroak,sprite/0454/0000/0001/,Moo,12
+455,Carnivine,sprite/0455/0000/0001/,Lovi,7
+456,Finneon,sprite/0456/0000/0001/,Anonymous / ShyStarryRain,10
+457,Lumineon,sprite/0457/0000/0001/,Prismatic / Emmuffin,9
+458,Mantyke,sprite/0458/0000/0001/,Lovi,7
+459,Snover,sprite/0459/0000/0001/,Scizivire,6
+460,Abomasnow,sprite/0460/0000/0001/,Scizivire,3
+461,Weavile,sprite/0461/0000/0001/,Emmuffin,8
+462,Magnezone,sprite/0462/0000/0001/,Audino,12
+463,Lickilicky,sprite/0463/0000/0001/,Noo / Emmuffin,7
+464,Rhyperior,sprite/0464/0000/0001/,El_Pangoro_Parse,7
+465,Tangrowth,sprite/0465/0000/0001/,Emmuffin,6
+466,Electivire,sprite/0466/0000/0001/,Scizivire,6
+467,Magmortar,sprite/0467/0000/0001/,Lovi,6
+468,Togekiss,sprite/0468/0000/0001/,RaoKurai,7
+469,Yanmega,sprite/0469/0000/0001/,Reppamon,8
+470,Leafeon,sprite/0470/0000/0001/,<@!195280695009083392> / baronessfaron,11
+471,Glaceon,sprite/0471/0000/0001/,<@!195280695009083392> / baronessfaron,9
+472,Gliscor,sprite/0472/0000/0001/,G〜,7
+473,Mamoswine,sprite/0473/0000/0001/,Emmuffin,9
+474,Porygon-Z,sprite/0474/0000/0001/,Prismatic / Caitemis,11
+475,Gallade,sprite/0475/0000/0001/,Anonymous,12
+476,Probopass,sprite/0476/0000/0001/,Anonymous,8
+477,Dusknoir,sprite/0477/0000/0001/,Emmuffin,10
+478,Froslass,sprite/0478/0000/0001/,Anonymous,9
+479,Rotom,sprite/0479/0000/0001/,Audino,9
+480,Uxie,sprite/0480/0000/0001/,Tacocoa,6
+481,Mesprit,sprite/0481/0000/0001/,Anonymous,7
+482,Azelf,sprite/0482/0000/0001/,Anonymous,6
+483,Dialga,sprite/0483/0000/0001/,Anonymous,11
+484,Palkia,sprite/0484/0000/0001/,Morei,10
+485,Heatran,sprite/0485/0000/0001/,Anonymous,8
+486,Regigigas,sprite/0486/0000/0001/,Morei,11
+487,Giratina,sprite/0487/0000/0001/,G〜 / Emmuffin,11
+488,Cresselia,sprite/0488/0000/0001/,El_Pangoro_Parse,7
+489,Phione,sprite/0489/0000/0001/,Anonymous / Emmuffin,8
+490,Manaphy,sprite/0490/0000/0001/,Emmuffin,8
+491,Darkrai,sprite/0491/0000/0001/,Chi,6
+492,Shaymin,sprite/0492/0000/0001/,Audino / Emmuffin,5
+493,Arceus,sprite/0493/0000/0001/,baronessfaron,4
+494,Victini,sprite/0494/0000/0001/,baronessfaron,6
+495,Snivy,sprite/0495/0000/0001/,Emmuffin / G〜,5
+496,Servine,sprite/0496/0000/0001/,Emboarger / ShyStarryRain,9
+497,Serperior,sprite/0497/0000/0001/,Caitemis,9
+498,Tepig,sprite/0498/0000/0001/,Emboarger / NikolaP / 3P1C,5
+499,Pignite,sprite/0499/0000/0001/,Emboarger / Morei,8
+500,Emboar,sprite/0500/0000/0001/,Emboarger / G〜,10
+501,Oshawott,sprite/0501/0000/0001/,Emmuffin,11
+502,Dewott,Sparkle only,,0
+503,Samurott,sprite/0503/0000/0001/,Top_Kec,8
+504,Patrat,sprite/0504/0000/0001/,◥θ┴θ◤,8
+505,Watchog,sprite/0505/0000/0001/,◥θ┴θ◤,9
+506,Lillipup,sprite/0506/0000/0001/,Morei,4
+507,Herdier,sprite/0507/0000/0001/,baronessfaron,7
+508,Stoutland,sprite/0508/0000/0001/,Caitemis,10
+509,Purrloin,sprite/0509/0000/0001/,Morei / ShyStarryRain,9
+510,Liepard,sprite/0510/0000/0001/,ShyStarryRain,10
+511,Pansage,sprite/0511/0000/0001/,baronessfaron,8
+512,Simisage,sprite/0512/0000/0001/,Emmuffin,7
+513,Pansear,sprite/0513/0000/0001/,baronessfaron,6
+515,Panpour,sprite/0515/0000/0001/,baronessfaron,7
+517,Munna,sprite/0517/0000/0001/,Caitemis,11
+518,Musharna,sprite/0518/0000/0001/,Caitemis,9
+519,Pidove,sprite/0519/0000/0001/,Caitemis,10
+521,Unfezant,sprite/0521/0000/0001/,Top_Kec,10
+524,Roggenrola,sprite/0524/0000/0001/,Caitemis,7
+525,Boldore,sprite/0525/0000/0001/,Emmuffin,8
+526,Gigalith,sprite/0526/0000/0001/,Emmuffin,11
+527,Woobat,sprite/0527/0000/0001/,Caitemis,7
+528,Swoobat,sprite/0528/0000/0001/,Caitemis,9
+529,Drilbur,sprite/0529/0000/0001/,baronessfaron,5
+530,Excadrill,sprite/0530/0000/0001/,Emmuffin,9
+531,Audino,sprite/0531/0000/0001/,Caitemis / Emmuffin,10
+532,Timburr,sprite/0532/0000/0001/,G〜,6
+533,Gurdurr,sprite/0533/0000/0001/,Emmuffin,8
+534,Conkeldurr,sprite/0534/0000/0001/,Emmuffin,9
+535,Tympole,sprite/0535/0000/0001/,Morei / JFain,5
+536,Palpitoad,sprite/0536/0000/0001/,electronvolt,6
+537,Seismitoad,sprite/0537/0000/0001/,G〜,9
+539,Sawk,sprite/0539/0000/0001/,Emmuffin,8
+540,Sewaddle,sprite/0540/0000/0001/,Caitemis,11
+541,Swadloon,sprite/0541/0000/0001/,ShyStarryRain,9
+542,Leavanny,sprite/0542/0000/0001/,Caitemis,10
+543,Venipede,sprite/0543/0000/0001/,baronessfaron,6
+544,Whirlipede,sprite/0544/0000/0001/,G〜,8
+545,Scolipede,sprite/0545/0000/0001/,G〜,9
+546,Cottonee,sprite/0546/0000/0001/,Emmuffin,8
+547,Whimsicott,sprite/0547/0000/0001/,Caitemis,13
+548,Petilil,sprite/0548/0000/0001/,Emmuffin,7
+549,Lilligant,sprite/0549/0000/0001/,G〜,9
+550,Basculin,sprite/0550/0000/0001/,Emmuffin,7
+551,Sandile,sprite/0551/0000/0001/,Morei / Emmuffin,3
+552,Krokorok,sprite/0552/0000/0001/,Emmuffin,10
+553,Krookodile,sprite/0553/0000/0001/,G〜,8
+554,Darumaka,sprite/0554/0000/0001/,ShyStarryRain,7
+555,Darmanitan,sprite/0555/0000/0001/,G〜,10
+556,Maractus,sprite/0556/0000/0001/,Caitemis,11
+557,Dwebble,sprite/0557/0000/0001/,Leif,7
+559,Scraggy,sprite/0559/0000/0001/,ShyStarryRain / G〜,9
+560,Scrafty,sprite/0560/0000/0001/,Morei,10
+561,Sigilyph,sprite/0561/0000/0001/,baronessfaron,7
+562,Yamask,sprite/0562/0000/0001/,ShyStarryRain,11
+563,Cofagrigus,sprite/0563/0000/0001/,baronessfaron,8
+566,Archen,sprite/0566/0000/0001/,◥θ┴θ◤ / Caitemis,8
+567,Archeops,sprite/0567/0000/0001/,ShyStarryRain,9
+568,Trubbish,sprite/0568/0000/0001/,Caitemis,8
+569,Garbodor,sprite/0569/0000/0001/,G〜,11
+570,Zorua,sprite/0570/0000/0001/,Emmuffin,8
+571,Zoroark,sprite/0571/0000/0001/,G〜,8
+572,Minccino,sprite/0572/0000/0001/,Noo / NeonCityRain,6
+573,Cinccino,sprite/0573/0000/0001/,Emmuffin,8
+574,Gothita,sprite/0574/0000/0001/,ShyStarryRain,10
+575,Gothorita,sprite/0575/0000/0001/,Morei / ShyStarryRain,10
+576,Gothitelle,sprite/0576/0000/0001/,ShyStarryRain,11
+577,Solosis,sprite/0577/0000/0001/,◥θ┴θ◤ / Emmuffin / Uni,11
+578,Duosion,sprite/0578/0000/0001/,Caitemis / Emmuffin,9
+579,Reuniclus,sprite/0579/0000/0001/,Emmuffin,13
+580,Ducklett,sprite/0580/0000/0001/,Emmuffin,6
+581,Swanna,sprite/0581/0000/0001/,baronessfaron,4
+582,Vanillite,sprite/0582/0000/0001/,Emmuffin,7
+583,Vanillish,sprite/0583/0000/0001/,ShyStarryRain,11
+584,Vanilluxe,sprite/0584/0000/0001/,Keldaan,5
+585,Deerling,sprite/0585/0000/0001/,baronessfaron,2
+586,Sawsbuck,sprite/0586/0000/0001/,Morei / baronessfaron,7
+587,Emolga,sprite/0587/0000/0001/,Noo,3
+588,Karrablast,Sparkle only,,0
+589,Escavalier,sprite/0589/0000/0001/,JFain,13
+590,Foongus,sprite/0590/0000/0001/,ShyStarryRain,6
+593,Jellicent,sprite/0593/0000/0001/,G〜,6
+594,Alomomola,sprite/0594/0000/0001/,Emmuffin,9
+595,Joltik,sprite/0595/0000/0001/,JFain / ◥θ┴θ◤,6
+596,Galvantula,sprite/0596/0000/0001/,Caitemis,9
+597,Ferroseed,sprite/0597/0000/0001/,G〜 / Emmuffin,7
+598,Ferrothorn,sprite/0598/0000/0001/,Shitpost_Sunkern,9
+599,Klink,sprite/0599/0000/0001/,Emmuffin,7
+600,Klang,sprite/0600/0000/0001/,Emmuffin,7
+601,Klinklang,sprite/0601/0000/0001/,Emmuffin,10
+602,Tynamo,sprite/0602/0000/0001/,baronessfaron,5
+603,Eelektrik,sprite/0603/0000/0001/,Emmuffin,7
+604,Eelektross,sprite/0604/0000/0001/,Emmuffin,8
+605,Elgyem,sprite/0605/0000/0001/,Limomon / baronessfaron,5
+606,Beheeyem,sprite/0606/0000/0001/,Shitpost_Sunkern,13
+607,Litwick,sprite/0607/0000/0001/,Emmuffin,7
+608,Lampent,sprite/0608/0000/0001/,ShyStarryRain,10
+609,Chandelure,sprite/0609/0000/0001/,Caitemis,9
+610,Axew,sprite/0610/0000/0001/,G〜,8
+611,Fraxure,sprite/0611/0000/0001/,Top_Kec,9
+612,Haxorus,sprite/0612/0000/0001/,baronessfaron / Deeshura,3
+613,Cubchoo,sprite/0613/0000/0001/,Morei / ShyStarryRain,7
+614,Beartic,sprite/0614/0000/0001/,Emmuffin,7
+615,Cryogonal,sprite/0615/0000/0001/,baronessfaron,7
+617,Accelgor,sprite/0617/0000/0001/,Emmuffin,10
+618,Stunfisk,sprite/0618/0000/0001/,Emmuffin,8
+619,Mienfoo,sprite/0619/0000/0001/,Noo,8
+620,Mienshao,sprite/0620/0000/0001/,Caitemis,10
+621,Druddigon,sprite/0621/0000/0001/,Deeshura,8
+622,Golett,sprite/0622/0000/0001/,G〜,8
+623,Golurk,sprite/0623/0000/0001/,JuanmaSG / baronessfaron,6
+624,Pawniard,sprite/0624/0000/0001/,Caitemis,7
+625,Bisharp,sprite/0625/0000/0001/,Emmuffin,6
+627,Rufflet,sprite/0627/0000/0001/,baronessfaron / Emmuffin,5
+628,Braviary,sprite/0628/0000/0001/,Caitemis,10
+629,Vullaby,sprite/0629/0000/0001/,Emmuffin,8
+630,Mandibuzz,sprite/0630/0000/0001/,Caitemis,11
+631,Heatmor,sprite/0631/0000/0001/,G〜,9
+632,Durant,sprite/0632/0000/0001/,Estelarists,7
+633,Deino,sprite/0633/0000/0001/,Caitemis / Uni,6
+634,Zweilous,sprite/0634/0000/0001/,Hemlock,5
+635,Hydreigon,sprite/0635/0000/0001/,Top_Kec / Deeshura,8
+636,Larvesta,sprite/0636/0000/0001/,baronessfaron,8
+637,Volcarona,sprite/0637/0000/0001/,G〜,11
+638,Cobalion,sprite/0638/0000/0001/,Caitemis,9
+639,Terrakion,sprite/0639/0000/0001/,Emmuffin,12
+640,Virizion,sprite/0640/0000/0001/,Deeshura,9
+641,Tornadus,sprite/0641/0000/0001/,Top_Kec,7
+642,Thundurus,sprite/0642/0000/0001/,Top_Kec,7
+643,Reshiram,sprite/0643/0000/0001/,Top_Kec,10
+644,Zekrom,sprite/0644/0000/0001/,Top_Kec,12
+645,Landorus,sprite/0645/0000/0001/,Top_Kec,9
+646,Kyurem,sprite/0646/0000/0001/,Emmuffin,10
+647,Keldeo,sprite/0647/0000/0001/,Morei,9
+648,Meloetta,sprite/0648/0000/0001/,Morei / baronessfaron / Ariakyu,6
+649,Genesect,sprite/0649/0000/0001/,Emboarger,11
+650,Chespin,sprite/0650/0000/0001/,Emmuffin / ◥θ┴θ◤,9
+651,Quilladin,sprite/0651/0000/0001/,Emmuffin,6
+652,Chesnaught,sprite/0652/0000/0001/,Emmuffin,13
+653,Fennekin,sprite/0653/0000/0001/,Emmuffin,5
+654,Braixen,sprite/0654/0000/0001/,Emmuffin,7
+655,Delphox,sprite/0655/0000/0001/,Emmuffin,12
+656,Froakie,sprite/0656/0000/0001/,Emmuffin,7
+657,Frogadier,sprite/0657/0000/0001/,Caitemis,8
+658,Greninja,sprite/0658/0000/0001/,Emmuffin,12
+659,Bunnelby,sprite/0659/0000/0001/,baronessfaron,9
+660,Diggersby,sprite/0660/0000/0001/,Emmuffin,13
+661,Fletchling,sprite/0661/0000/0001/,◥θ┴θ◤,13
+662,Fletchinder,sprite/0662/0000/0001/,Emmuffin,13
+663,Talonflame,sprite/0663/0000/0001/,Emmuffin,11
+664,Scatterbug,sprite/0664/0000/0001/,Emmuffin,7
+665,Spewpa,sprite/0665/0000/0001/,Emmuffin,13
+666,Vivillon,sprite/0666/0000/0001/,Emmuffin,4
+667,Litleo,sprite/0667/0000/0001/,Caitemis,5
+668,Pyroar,sprite/0668/0000/0001/0002/,baronessfaron,8
+669,Flabébé,sprite/0669/0000/0001/,Morei,3
+670,Floette,sprite/0670/0000/0001/,Morei / baronessfaron,2
+671,Florges,sprite/0671/0000/0001/,Morei,4
+672,Skiddo,sprite/0672/0000/0001/,baronessfaron,10
+673,Gogoat,sprite/0673/0000/0001/,Emmuffin,12
+674,Pancham,sprite/0674/0000/0001/,G〜,5
+675,Pangoro,sprite/0675/0000/0001/,Emmuffin,6
+676,Furfrou,sprite/0676/0000/0001/,ShyStarryRain / ◥θ┴θ◤,6
+677,Espurr,sprite/0677/0000/0001/,Noo,3
+678,Meowstic,sprite/0678/0000/0001/,Emmuffin,6
+679,Honedge,sprite/0679/0000/0001/,Emmuffin,7
+680,Doublade,sprite/0680/0000/0001/,Emmuffin,6
+681,Aegislash,sprite/0681/0000/0001/,Top_Kec,12
+682,Spritzee,sprite/0682/0000/0001/,Caitemis,10
+683,Aromatisse,sprite/0683/0000/0001/,baronessfaron,12
+684,Swirlix,sprite/0684/0000/0001/,◥θ┴θ◤ / mixy:3,9
+685,Slurpuff,sprite/0685/0000/0001/,baronessfaron,9
+686,Inkay,sprite/0686/0000/0001/,Emmuffin,8
+687,Malamar,sprite/0687/0000/0001/,Emmuffin,11
+688,Binacle,sprite/0688/0000/0001/,baronessfaron,9
+689,Barbaracle,sprite/0689/0000/0001/,baronessfaron / Soulja,8
+690,Skrelp,sprite/0690/0000/0001/,Top_Kec,8
+691,Dragalge,sprite/0691/0000/0001/,ShyStarryRain,11
+692,Clauncher,sprite/0692/0000/0001/,G〜 / baronessfaron,10
+693,Clawitzer,sprite/0693/0000/0001/,baronessfaron,10
+694,Helioptile,sprite/0694/0000/0001/,Emmuffin / Leif,3
+695,Heliolisk,sprite/0695/0000/0001/,Emmuffin,5
+696,Tyrunt,sprite/0696/0000/0001/,Emmuffin,6
+697,Tyrantrum,sprite/0697/0000/0001/,baronessfaron,7
+698,Amaura,sprite/0698/0000/0001/,Emmuffin,7
+699,Aurorus,sprite/0699/0000/0001/,Emmuffin,6
+700,Sylveon,sprite/0700/0000/0001/,Mond,5
+701,Hawlucha,sprite/0701/0000/0001/,Emmuffin,12
+702,Dedenne,sprite/0702/0000/0001/,rhys,8
+703,Carbink,sprite/0703/0000/0001/,ShyStarryRain,9
+704,Goomy,sprite/0704/0000/0001/,Emmuffin,9
+705,Sliggoo,sprite/0705/0000/0001/,Caitemis,9
+706,Goodra,sprite/0706/0000/0001/,Emmuffin,10
+707,Klefki,sprite/0707/0000/0001/,◥θ┴θ◤ / Emmuffin,7
+708,Phantump,sprite/0708/0000/0001/,Emmuffin,5
+709,Trevenant,sprite/0709/0000/0001/,Chesyon,9
+710,Pumpkaboo,sprite/0710/0000/0001/,Emboarger,9
+711,Gourgeist,sprite/0711/0000/0001/,baronessfaron,12
+712,Bergmite,sprite/0712/0000/0001/,baronessfaron,6
+713,Avalugg,sprite/0713/0000/0001/,Emmuffin,8
+714,Noibat,sprite/0714/0000/0001/,Noo / G〜 / Caitemis / baronessfaron,6
+715,Noivern,sprite/0715/0000/0001/,Top_Kec,8
+716,Xerneas,sprite/0716/0000/0001/,ShyStarryRain,6
+717,Yveltal,sprite/0717/0000/0001/,Top_Kec,2
+718,Zygarde,sprite/0718/0000/0001/,Emmuffin / DeltaL,10
+719,Diancie,sprite/0719/0000/0001/,Emmuffin,6
+720,Hoopa,sprite/0720/0000/0001/,Morei,10
+721,Volcanion,sprite/0721/0000/0001/,ShyStarryRain,6
+722,Rowlet,sprite/0722/0000/0001/,XModxGodX / Emmuffin,10
+723,Dartrix,sprite/0723/0000/0001/,XModxGodX / baronessfaron,9
+724,Decidueye,sprite/0724/0000/0001/,◥θ┴θ◤,8
+725,Litten,sprite/0725/0000/0001/,Emboarger,3
+726,Torracat,sprite/0726/0000/0001/,G〜 / Kawaiitron,4
+727,Incineroar,sprite/0727/0000/0001/,ShyStarryRain,10
+728,Popplio,sprite/0728/0000/0001/,◥θ┴θ◤ / JFain,4
+729,Brionne,sprite/0729/0000/0001/,◥θ┴θ◤ / ShyStarryRain,3
+730,Primarina,sprite/0730/0000/0001/,◥θ┴θ◤,7
+731,Pikipek,sprite/0731/0000/0001/,Emmuffin,11
+733,Toucannon,sprite/0733/0000/0001/,G〜,8
+734,Yungoos,sprite/0734/0000/0001/,Emmuffin,2
+736,Grubbin,sprite/0736/0000/0001/,Emmuffin,7
+737,Charjabug,sprite/0737/0000/0001/,Emmuffin,4
+738,Vikavolt,sprite/0738/0000/0001/,G〜,9
+739,Crabrawler,sprite/0739/0000/0001/,G〜,6
+740,Crabominable,sprite/0740/0000/0001/,Chesyon / baronessfaron,6
+741,Oricorio,sprite/0741/0000/0001/,baronessfaron,4
+742,Cutiefly,sprite/0742/0000/0001/,Caitemis / Emmuffin,8
+743,Ribombee,sprite/0743/0000/0001/,Emboarger,5
+744,Rockruff,sprite/0744/0000/0001/,baronessfaron,9
+745,Lycanroc,sprite/0745/0000/0001/,Emmuffin,5
+746,Wishiwashi,sprite/0746/0000/0001/,baronessfaron,5
+747,Mareanie,sprite/0747/0000/0001/,ShyStarryRain,8
+748,Toxapex,sprite/0748/0000/0001/,Emmuffin,9
+749,Mudbray,sprite/0749/0000/0001/,ShyStarryRain / bwappi,8
+750,Mudsdale,sprite/0750/0000/0001/,<SKREE>,5
+751,Dewpider,sprite/0751/0000/0001/,Keldaan,10
+752,Araquanid,sprite/0752/0000/0001/,Keldaan / Soulja,10
+753,Fomantis,sprite/0753/0000/0001/,Emmuffin,10
+754,Lurantis,sprite/0754/0000/0001/,ShyStarryRain,7
+755,Morelull,sprite/0755/0000/0001/,Caitemis,6
+757,Salandit,sprite/0757/0000/0001/,Emmuffin,6
+758,Salazzle,sprite/0758/0000/0001/,Emmuffin,5
+759,Stufful,sprite/0759/0000/0001/,ShyStarryRain,6
+760,Bewear,sprite/0760/0000/0001/,Emmuffin,5
+761,Bounsweet,sprite/0761/0000/0001/,◥θ┴θ◤,7
+762,Steenee,sprite/0762/0000/0001/,Caitemis / ShyStarryRain,8
+763,Tsareena,sprite/0763/0000/0001/,◥θ┴θ◤,8
+764,Comfey,sprite/0764/0000/0001/,baronessfaron,7
+766,Passimian,sprite/0766/0000/0001/,Emmuffin,8
+767,Wimpod,sprite/0767/0000/0001/,Emmuffin,5
+768,Golisopod,sprite/0768/0000/0001/,G〜,9
+769,Sandygast,sprite/0769/0000/0001/,Emmuffin,8
+770,Palossand,sprite/0770/0000/0001/,baronessfaron,8
+771,Pyukumuku,sprite/0771/0000/0001/,G〜 / Soulja,6
+772,Type: Null,sprite/0772/0000/0001/,Top_Kec,4
+773,Silvally,sprite/0773/0000/0001/,Top_Kec,5
+774,Minior,Sparkle only,,0
+775,Komala,sprite/0775/0000/0001/,Emmuffin,6
+776,Turtonator,sprite/0776/0000/0001/,Emmuffin,6
+777,Togedemaru,sprite/0777/0000/0001/,Emmuffin,6
+778,Mimikyu,sprite/0778/0000/0001/,ShyStarryRain,6
+779,Bruxish,sprite/0779/0000/0001/,baronessfaron,9
+780,Drampa,sprite/0780/0000/0001/,Emmuffin,7
+781,Dhelmise,sprite/0781/0000/0001/,JuanmaSG,7
+782,Jangmo-o,sprite/0782/0000/0001/,Emmuffin,7
+783,Hakamo-o,sprite/0783/0000/0001/,Top_Kec,8
+784,Kommo-o,sprite/0784/0000/0001/,Top_Kec,10
+785,Tapu Koko,sprite/0785/0000/0001/,ShyStarryRain,7
+786,Tapu Lele,sprite/0786/0000/0001/,Caitemis,6
+787,Tapu Bulu,sprite/0787/0000/0001/,ShyStarryRain,7
+788,Tapu Fini,sprite/0788/0000/0001/,ShyStarryRain / baronessfaron,5
+789,Cosmog,sprite/0789/0000/0001/,Emboarger,1
+790,Cosmoem,sprite/0790/0000/0001/,◥θ┴θ◤,2
+791,Solgaleo,sprite/0791/0000/0001/,Caitemis,5
+792,Lunala,sprite/0792/0000/0001/,baronessfaron,11
+793,Nihilego,sprite/0793/0000/0001/,Emmuffin,7
+794,Buzzwole,sprite/0794/0000/0001/,Top_Kec,2
+795,Pheromosa,sprite/0795/0000/0001/,Morei,4
+796,Xurkitree,sprite/0796/0000/0001/,Top_Kec,6
+797,Celesteela,sprite/0797/0000/0001/,Top_Kec,6
+798,Kartana,sprite/0798/0000/0001/,Top_Kec,5
+799,Guzzlord,sprite/0799/0000/0001/,Top_Kec,8
+800,Necrozma,sprite/0800/0000/0001/,Top_Kec / Deeshura,14
+801,Magearna,sprite/0801/0000/0001/,Caitemis,7
+802,Marshadow,sprite/0802/0000/0001/,Caitemis,7
+803,Poipole,sprite/0803/0000/0001/,Emboarger / G〜,9
+804,Naganadel,sprite/0804/0000/0001/,Top_Kec,7
+805,Stakataka,sprite/0805/0000/0001/,Top_Kec,9
+806,Blacephalon,sprite/0806/0000/0001/,Top_Kec,2
+807,Zeraora,sprite/0807/0000/0001/,Emmuffin / Caitemis,11
+808,Meltan,sprite/0808/0000/0001/,FlowerSnek,5
+809,Melmetal,sprite/0809/0000/0001/,Emmuffin,6
+810,Grookey,sprite/0810/0000/0001/,bwappi,6
+811,Thwackey,sprite/0811/0000/0001/,Emmuffin,7
+812,Rillaboom,sprite/0812/0000/0001/,Emmuffin,7
+813,Scorbunny,sprite/0813/0000/0001/,Caitemis / Emmuffin,7
+814,Raboot,sprite/0814/0000/0001/,Emmuffin,9
+815,Cinderace,sprite/0815/0000/0001/,ShyStarryRain,7
+816,Sobble,sprite/0816/0000/0001/,G〜 / baronessfaron,8
+817,Drizzile,sprite/0817/0000/0001/,baronessfaron,12
+818,Inteleon,sprite/0818/0000/0001/,TawnySoup,13
+819,Skwovet,sprite/0819/0000/0001/,Emmuffin,5
+820,Greedent,Sparkle only,,0
+821,Rookidee,sprite/0821/0000/0001/,G〜 / Caitemis,9
+822,Corvisquire,sprite/0822/0000/0001/,Emmuffin,7
+823,Corviknight,sprite/0823/0000/0001/,G〜 / Emmuffin,4
+824,Blipbug,sprite/0824/0000/0001/,Emmuffin,2
+825,Dottler,sprite/0825/0000/0001/,Emmuffin,5
+826,Orbeetle,sprite/0826/0000/0001/,Emmuffin,9
+827,Nickit,sprite/0827/0000/0001/,Top_Kec,10
+828,Thievul,sprite/0828/0000/0001/,Caitemis,9
+829,Gossifleur,sprite/0829/0000/0001/,Emmuffin / baronessfaron,8
+830,Eldegoss,sprite/0830/0000/0001/,Emmuffin,7
+831,Wooloo,sprite/0831/0000/0001/,Emmuffin / Emboarger,5
+832,Dubwool,sprite/0832/0000/0001/,Top_Kec,6
+833,Chewtle,sprite/0833/0000/0001/,Emmuffin,11
+834,Drednaw,sprite/0834/0000/0001/,Emmuffin,13
+835,Yamper,sprite/0835/0000/0001/,Emmuffin,4
+836,Boltund,sprite/0836/0000/0001/,Top_Kec,7
+837,Rolycoly,Sparkle only,,0
+838,Carkol,Sparkle only,,0
+840,Applin,sprite/0840/0000/0001/,Emmuffin,5
+841,Flapple,sprite/0841/0000/0001/,Shitpost_Sunkern,4
+842,Appletun,sprite/0842/0000/0001/,Emmuffin,3
+843,Silicobra,sprite/0843/0000/0001/,Emmuffin,7
+844,Sandaconda,sprite/0844/0000/0001/,Emmuffin,9
+845,Cramorant,sprite/0845/0000/0001/,G〜,7
+846,Arrokuda,sprite/0846/0000/0001/,Caitemis,10
+847,Barraskewda,sprite/0847/0000/0001/,Emmuffin,6
+848,Toxel,sprite/0848/0000/0001/,Keldaan,5
+849,Toxtricity,sprite/0849/0000/0001/,Chesyon,6
+850,Sizzlipede,sprite/0850/0000/0001/,Emmuffin,2
+851,Centiskorch,sprite/0851/0000/0001/,Emmuffin,4
+852,Clobbopus,sprite/0852/0000/0001/,Emmuffin,9
+853,Grapploct,sprite/0853/0000/0001/,baronessfaron,7
+854,Sinistea,sprite/0854/0000/0001/,ShyStarryRain,4
+855,Polteageist,sprite/0855/0000/0001/,Emmuffin,4
+856,Hatenna,sprite/0856/0000/0001/,Emboarger,5
+857,Hattrem,sprite/0857/0000/0001/,Caitemis,7
+858,Hatterene,sprite/0858/0000/0001/,ShyStarryRain,11
+859,Impidimp,sprite/0859/0000/0001/,lokatts,5
+860,Morgrem,sprite/0860/0000/0001/,Emmuffin,6
+861,Grimmsnarl,sprite/0861/0000/0001/,baronessfaron,7
+862,Obstagoon,sprite/0862/0000/0001/,Emmuffin,7
+863,Perrserker,sprite/0863/0000/0001/,Emmuffin,8
+864,Cursola,sprite/0864/0000/0001/,ShyStarryRain,4
+865,Sirfetch’d,sprite/0865/0000/0001/,baronessfaron,6
+867,Runerigus,sprite/0867/0000/0001/,Top_Kec,8
+868,Milcery,Sparkle only,,0
+869,Alcremie,sprite/0869/0000/0001/,Emmuffin,8
+870,Falinks,sprite/0870/0002/0001/,◥θ┴θ◤,6
+871,Pincurchin,sprite/0871/0000/0001/,Emmuffin,8
+872,Snom,sprite/0872/0000/0001/,G〜,3
+873,Frosmoth,sprite/0873/0000/0001/,Emmuffin,11
+874,Stonjourner,sprite/0874/0000/0001/,Emmuffin,7
+875,Eiscue,sprite/0875/0000/0001/,Emmuffin,7
+876,Indeedee,sprite/0876/0000/0001/,ShyStarryRain,11
+877,Morpeko,sprite/0877/0000/0001/,Emmuffin / Morei,4
+878,Cufant,sprite/0878/0000/0001/,Emmuffin,8
+879,Copperajah,sprite/0879/0000/0001/,Emmuffin,10
+880,Dracozolt,sprite/0880/0000/0001/,Emmuffin,12
+881,Arctozolt,sprite/0881/0000/0001/,Emmuffin,11
+882,Dracovish,sprite/0882/0000/0001/,Emmuffin,13
+883,Arctovish,sprite/0883/0000/0001/,Emmuffin,11
+884,Duraludon,sprite/0884/0000/0001/,G〜,12
+885,Dreepy,sprite/0885/0000/0001/,Caitemis,7
+886,Drakloak,sprite/0886/0000/0001/,Caitemis,10
+887,Dragapult,sprite/0887/0000/0001/,Emmuffin,4
+888,Zacian,sprite/0888/0000/0001/,G〜,10
+889,Zamazenta,sprite/0889/0000/0001/,DeltaL,8
+890,Eternatus,sprite/0890/0000/0001/,Emmuffin,4
+891,Kubfu,sprite/0891/0000/0001/,Top_Kec,2
+892,Urshifu,sprite/0892/0000/0001/,Deeshura,3
+894,Regieleki,sprite/0894/0000/0001/,Ichor / Caitemis,2
+895,Regidrago,sprite/0895/0000/0001/,Ichor / ShyStarryRain,4
+896,Glastrier,Sparkle only,,0
+897,Spectrier,sprite/0897/0000/0001/,ShyStarryRain,4
+898,Calyrex,sprite/0898/0000/0001/,Emmuffin,4
+899,Wyrdeer,sprite/0899/0000/0001/,Emmuffin,5
+900,Kleavor,sprite/0900/0000/0001/,G〜,5
+901,Ursaluna,sprite/0901/0000/0001/,Emmuffin,5
+902,Basculegion,sprite/0902/0000/0001/,Emmuffin,4
+903,Sneasler,sprite/0903/0000/0001/,Emmuffin,14
+904,Overqwil,sprite/0904/0000/0001/,ShyStarryRain,9
+905,Enamorus,sprite/0905/0000/0001/,G〜,7
+906,Sprigatito,sprite/0906/0000/0001/,Emmuffin / baronessfaron,6
+907,Floragato,sprite/0907/0000/0001/,Emmuffin,8
+908,Meowscarada,sprite/0908/0000/0001/,LazerBlitz,9
+909,Fuecoco,sprite/0909/0000/0001/,G〜,4
+910,Crocalor,sprite/0910/0000/0001/,Emmuffin,6
+911,Skeledirge,sprite/0911/0000/0001/,Emmuffin,7
+912,Quaxly,sprite/0912/0000/0001/,ShyStarryRain,7
+913,Quaxwell,sprite/0913/0000/0001/,Emmuffin,6
+914,Quaquaval,sprite/0914/0000/0001/,Top_Kec,7
+915,Lechonk,sprite/0915/0000/0001/,ShyStarryRain,3
+916,Oinkologne,Sparkle only,,0
+917,Tarountula,sprite/0917/0000/0001/,G〜,10
+918,Spidops,sprite/0918/0000/0001/,Emmuffin,8
+919,Nymble,sprite/0919/0000/0001/,ShyStarryRain,3
+920,Lokix,sprite/0920/0000/0001/,lokatts,7
+921,Pawmi,sprite/0921/0000/0001/,ShyStarryRain / JFain,8
+922,Pawmo,sprite/0922/0000/0001/,ShyStarryRain,5
+923,Pawmot,sprite/0923/0000/0001/,ShyStarryRain,4
+924,Tandemaus,sprite/0924/0000/0001/,G〜,2
+925,Maushold,sprite/0925/0000/0001/,ShyStarryRain / Emmuffin,2
+926,Fidough,sprite/0926/0000/0001/,Emmuffin,3
+927,Dachsbun,sprite/0927/0000/0001/,baronessfaron,9
+928,Smoliv,sprite/0928/0000/0001/,Emmuffin,6
+929,Dolliv,sprite/0929/0000/0001/,G〜,7
+930,Arboliva,sprite/0930/0000/0001/,Emmuffin,11
+932,Nacli,sprite/0932/0000/0001/,Emmuffin,4
+933,Naclstack,sprite/0933/0000/0001/,baronessfaron,9
+934,Garganacl,sprite/0934/0000/0001/,Emmuffin,5
+935,Charcadet,sprite/0935/0000/0001/,Emmuffin,1
+936,Armarouge,Sparkle only,,0
+937,Ceruledge,sprite/0937/0000/0001/,baronessfaron,1
+938,Tadbulb,sprite/0938/0000/0001/,Emmuffin,2
+939,Bellibolt,sprite/0939/0000/0001/,G〜,7
+940,Wattrel,sprite/0940/0000/0001/,G〜,8
+941,Kilowattrel,sprite/0941/0000/0001/,G〜,8
+945,Grafaiai,sprite/0945/0000/0001/,G〜,10
+946,Bramblin,sprite/0946/0000/0001/,Emmuffin,6
+948,Toedscool,sprite/0948/0000/0001/,<SKREE>,7
+951,Capsakid,sprite/0951/0000/0001/,Emmuffin,8
+952,Scovillain,sprite/0952/0000/0001/,baronessfaron,5
+953,Rellor,sprite/0953/0000/0001/,Emmuffin,9
+955,Flittle,sprite/0955/0000/0001/,Emmuffin,2
+957,Tinkatink,sprite/0957/0000/0001/,ShyStarryRain,5
+958,Tinkatuff,sprite/0958/0000/0001/,ShyStarryRain,5
+959,Tinkaton,sprite/0959/0000/0001/,Emmuffin,5
+960,Wiglett,sprite/0960/0000/0001/,Emmuffin,6
+961,Wugtrio,sprite/0961/0000/0001/,baronessfaron,7
+962,Bombirdier,Sparkle only,,0
+963,Finizen,sprite/0963/0000/0001/,ShyStarryRain,6
+964,Palafin,sprite/0964/0000/0001/,ShyStarryRain,6
+965,Varoom,sprite/0965/0000/0001/,Emmuffin,8
+966,Revavroom,sprite/0966/0000/0001/,Emmuffin,8
+967,Cyclizar,sprite/0967/0000/0001/,lokatts,6
+968,Orthworm,sprite/0968/0000/0001/,Emmuffin,10
+969,Glimmet,sprite/0969/0000/0001/,G〜,6
+970,Glimmora,sprite/0970/0000/0001/,G〜,7
+971,Greavard,sprite/0971/0000/0001/,baronessfaron,7
+972,Houndstone,sprite/0972/0000/0001/,Emmuffin,4
+974,Cetoddle,sprite/0974/0000/0001/,DeltaL,6
+975,Cetitan,sprite/0975/0000/0001/,Pokejavi.,8
+976,Veluza,sprite/0976/0000/0001/,FlowerSnek,3
+977,Dondozo,sprite/0977/0000/0001/,Emmuffin,6
+978,Tatsugiri,sprite/0978/0000/0001/,Emmuffin,7
+979,Annihilape,sprite/0979/0000/0001/,Top_Kec,6
+980,Clodsire,sprite/0980/0000/0001/,Shitpost_Sunkern / Katach314,8
+981,Farigiraf,sprite/0981/0000/0001/,Top_Kec,9
+982,Dudunsparce,sprite/0982/0000/0001/,Emmuffin,3
+983,Kingambit,sprite/0983/0000/0001/,Top_Kec,4
+984,Great Tusk,sprite/0984/0000/0001/,G〜,7
+985,Scream Tail,sprite/0985/0000/0001/,Emmuffin,8
+987,Flutter Mane,sprite/0987/0000/0001/,JuanmaSG,9
+988,Slither Wing,sprite/0988/0000/0001/,Emmuffin / baronessfaron,8
+989,Sandy Shocks,sprite/0989/0000/0001/,Emmuffin,6
+990,Iron Treads,sprite/0990/0000/0001/,G〜,2
+991,Iron Bundle,sprite/0991/0000/0001/,ShyStarryRain / ◥θ┴θ◤,6
+992,Iron Hands,sprite/0992/0000/0001/,G〜,4
+994,Iron Moth,sprite/0994/0000/0001/,Emmuffin,5
+995,Iron Thorns,sprite/0995/0000/0001/,G〜,4
+996,Frigibax,sprite/0996/0000/0001/,Emmuffin,7
+997,Arctibax,sprite/0997/0000/0001/,Emmuffin,7
+998,Baxcalibur,sprite/0998/0000/0001/,G〜,5
+999,Gimmighoul,sprite/0999/0001/0001/,G〜,4
+1000,Gholdengo,sprite/1000/0000/0001/,Deeshura,2
+1003,Ting-Lu,Sparkle only,,0
+1004,Chi-Yu,sprite/1004/0000/0001/,baronessfaron,9
+1005,Roaring Moon,sprite/1005/0000/0001/,Emmuffin,9
+1006,Iron Valiant,sprite/1006/0000/0001/,Emmuffin,6
+1007,Koraidon,Sparkle only,,0
+1008,Miraidon,sprite/1008/0001/0001/,Top_Kec,7
+1009,Walking Wake,sprite/1009/0000/0001/,G〜,8
+1010,Iron Leaves,sprite/1010/0000/0001/,Emmuffin,5
+1011,Dipplin,sprite/1011/0000/0001/,Estelarists,6
+1012,Poltchageist,sprite/1012/0000/0001/,Emmuffin,3
+1013,Sinistcha,sprite/1013/0000/0001/,Emmuffin,3
+1015,Munkidori,sprite/1015/0000/0001/,Pokejavi.,3
+1016,Fezandipiti,sprite/1016/0000/0001/,Emmuffin,2
+1017,Ogerpon,sprite/1017/0000/0001/,ShyStarryRain,2
+1018,Archaludon,sprite/1018/0000/0001/,Emmuffin,11
+1019,Hydrapple,sprite/1019/0000/0001/,Emmuffin,5
+1020,Gouging Fire,sprite/1020/0000/0001/,G〜,11
+1021,Raging Bolt,sprite/1021/0000/0001/,Emmuffin,12
+1024,Terapagos,sprite/1024/0000/0001/,G〜,4
+1025,Pecharunt,Sparkle only,,0

@@ -1,0 +1,1026 @@
+﻿No,Name,Portrait,Portrait contributors,Sheet,Validated actions,Sheet contributors,Habitat,Entry
+0001,Bulbasaur,portrait/0001/Normal.png,CHUNSOFT,sprite/0001/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0002,Ivysaur,portrait/0002/Normal.png,CHUNSOFT / Emmuffin,sprite/0002/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0003,Venusaur,portrait/0003/Normal.png,CHUNSOFT / <@!276175146304405514> / G〜,sprite/0003/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0004,Charmander,portrait/0004/Normal.png,CHUNSOFT / baronessfaron,sprite/0004/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0005,Charmeleon,portrait/0005/Normal.png,CHUNSOFT / 0palite,sprite/0005/,Walk Sleep Idle Hop Eat,CHUNSOFT / <@!199989579682414592> / bwappi / Grimlin,Include,Idle
+0006,Charizard,portrait/0006/Normal.png,CHUNSOFT / 0palite,sprite/0006/,Walk Sleep Idle Hop,CHUNSOFT / Emboarger,Include,Idle
+0007,Squirtle,portrait/0007/Normal.png,CHUNSOFT,sprite/0007/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0008,Wartortle,portrait/0008/Normal.png,CHUNSOFT / Emmuffin,sprite/0008/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0009,Blastoise,portrait/0009/Normal.png,CHUNSOFT / Emmuffin / Top_Kec,sprite/0009/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0010,Caterpie,portrait/0010/Normal.png,CHUNSOFT / Frostdrop1 / baronessfaron,sprite/0010/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0011,Metapod,portrait/0011/Normal.png,CHUNSOFT / Emboarger / baronessfaron / Blanky,sprite/0011/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0012,Butterfree,portrait/0012/Normal.png,CHUNSOFT / Emmuffin,sprite/0012/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0013,Weedle,portrait/0013/Normal.png,CHUNSOFT / Novie,sprite/0013/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0014,Kakuna,portrait/0014/Normal.png,CHUNSOFT / Caitemis,sprite/0014/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0015,Beedrill,portrait/0015/Normal.png,CHUNSOFT / Fable,sprite/0015/,Walk Sleep Hop,CHUNSOFT,Include,Walk
+0016,Pidgey,portrait/0016/Normal.png,CHUNSOFT / JFain,sprite/0016/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0017,Pidgeotto,portrait/0017/Normal.png,CHUNSOFT / Tainted#3886,sprite/0017/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0018,Pidgeot,portrait/0018/Normal.png,CHUNSOFT / FalafelPorpoise,sprite/0018/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0019,Rattata,portrait/0019/Normal.png,CHUNSOFT / Frostdrop1,sprite/0019/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0020,Raticate,portrait/0020/Normal.png,CHUNSOFT / G〜 / baronessfaron,sprite/0020/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0021,Spearow,portrait/0021/Normal.png,CHUNSOFT / Blanky / Cloudy,sprite/0021/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0022,Fearow,portrait/0022/Normal.png,CHUNSOFT / Caitemis,sprite/0022/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0023,Ekans,portrait/0023/Normal.png,CHUNSOFT / drawsstuff / Fearless-Quit / TawnySoup,sprite/0023/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0024,Arbok,portrait/0024/Normal.png,CHUNSOFT / Emmuffin,sprite/0024/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0025,Pikachu,portrait/0025/Normal.png,CHUNSOFT,sprite/0025/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0026,Raichu,portrait/0026/Normal.png,CHUNSOFT / G〜,sprite/0026/,Walk Sleep Idle Hop Eat,CHUNSOFT / Grimlin / Top_Kec,Include,Idle
+0027,Sandshrew,portrait/0027/Normal.png,CHUNSOFT / Vex / ShyStarryRain,sprite/0027/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emboarger / 3P1C,Include,Idle
+0028,Sandslash,portrait/0028/Normal.png,CHUNSOFT / XModxGodX / Okami,sprite/0028/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0029,Nidoran♀,portrait/0029/Normal.png,CHUNSOFT / JFain / Fearless-Quit,sprite/0029/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0030,Nidorina,portrait/0030/Normal.png,CHUNSOFT / TawnySoup,sprite/0030/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0031,Nidoqueen,portrait/0031/Normal.png,CHUNSOFT / Emboarger / TawnySoup,sprite/0031/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0032,Nidoran♂,portrait/0032/Normal.png,CHUNSOFT / JFain,sprite/0032/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0033,Nidorino,portrait/0033/Normal.png,CHUNSOFT / JustAGunk,sprite/0033/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0034,Nidoking,portrait/0034/Normal.png,CHUNSOFT / JFain / Emboarger,sprite/0034/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0035,Clefairy,portrait/0035/Normal.png,CHUNSOFT / estelstarlight,sprite/0035/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0036,Clefable,portrait/0036/Normal.png,CHUNSOFT / jackolanternjackalope / Estelarists,sprite/0036/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0037,Vulpix,portrait/0037/Normal.png,CHUNSOFT,sprite/0037/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0038,Ninetales,portrait/0038/Normal.png,CHUNSOFT / baronessfaron,sprite/0038/,Walk Sleep Idle Hop Eat,CHUNSOFT / baronessfaron,Include,Idle
+0039,Jigglypuff,portrait/0039/Normal.png,CHUNSOFT / Mojo / Emboarger,sprite/0039/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0040,Wigglytuff,portrait/0040/Normal.png,CHUNSOFT / gromchurch / Emboarger / Estelarists / Gayschlatt,sprite/0040/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0041,Zubat,portrait/0041/Normal.png,CHUNSOFT / fledermaus,sprite/0041/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0042,Golbat,portrait/0042/Normal.png,CHUNSOFT / JFain,sprite/0042/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0043,Oddish,portrait/0043/Normal.png,CHUNSOFT / Felis-Licht / ShyStarryRain,sprite/0043/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0044,Gloom,portrait/0044/Normal.png,CHUNSOFT / chikorene,sprite/0044/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0045,Vileplume,portrait/0045/Normal.png,CHUNSOFT,sprite/0045/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0046,Paras,portrait/0046/Normal.png,CHUNSOFT / G〜 / bwappi,sprite/0046/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0047,Parasect,portrait/0047/Normal.png,CHUNSOFT,sprite/0047/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0048,Venonat,portrait/0048/Normal.png,CHUNSOFT / Blanky,sprite/0048/,Walk Sleep Idle Hop Eat,CHUNSOFT / anomalocaris,Include,Idle
+0049,Venomoth,portrait/0049/Normal.png,CHUNSOFT / skygummi / Mooncaller,sprite/0049/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0050,Diglett,portrait/0050/Normal.png,CHUNSOFT / Estelarists / FlowerSnek,sprite/0050/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0051,Dugtrio,portrait/0051/Normal.png,CHUNSOFT / Estelarists,sprite/0051/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0052,Meowth,portrait/0052/Normal.png,CHUNSOFT / PhillipsYoung,sprite/0052/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0053,Persian,portrait/0053/Normal.png,CHUNSOFT / baronessfaron / Emmuffin,sprite/0053/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0054,Psyduck,portrait/0054/Normal.png,CHUNSOFT / Felis-Licht / Morei,sprite/0054/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0055,Golduck,portrait/0055/Normal.png,CHUNSOFT / JFain / Caitemis,sprite/0055/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0056,Mankey,portrait/0056/Normal.png,CHUNSOFT / baronessfaron,sprite/0056/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0057,Primeape,portrait/0057/Normal.png,CHUNSOFT,sprite/0057/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0058,Growlithe,portrait/0058/Normal.png,CHUNSOFT / Deltex12 / LT,sprite/0058/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin / JustAGunk,Include,Idle
+0059,Arcanine,portrait/0059/Normal.png,CHUNSOFT / baronessfaron,sprite/0059/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0060,Poliwag,portrait/0060/Normal.png,CHUNSOFT / Axcel,sprite/0060/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0061,Poliwhirl,portrait/0061/Normal.png,CHUNSOFT / JFain,sprite/0061/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0062,Poliwrath,portrait/0062/Normal.png,CHUNSOFT / Magu / JustAGunk,sprite/0062/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0063,Abra,portrait/0063/Normal.png,CHUNSOFT / JFain / cosmosully,sprite/0063/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0064,Kadabra,portrait/0064/Normal.png,CHUNSOFT / 0palite / baronessfaron,sprite/0064/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0065,Alakazam,portrait/0065/Normal.png,CHUNSOFT / Estelarists,sprite/0065/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0066,Machop,portrait/0066/Normal.png,CHUNSOFT / Felis-Licht / Morei,sprite/0066/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emboarger,Include,Idle
+0067,Machoke,portrait/0067/Normal.png,CHUNSOFT / JFain,sprite/0067/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0068,Machamp,portrait/0068/Normal.png,CHUNSOFT,sprite/0068/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0069,Bellsprout,portrait/0069/Normal.png,CHUNSOFT / <@!436940337865293834> / baronessfaron,sprite/0069/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0070,Weepinbell,portrait/0070/Normal.png,CHUNSOFT / G〜,sprite/0070/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0071,Victreebel,portrait/0071/Normal.png,CHUNSOFT,sprite/0071/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0072,Tentacool,portrait/0072/Normal.png,CHUNSOFT / Caitemis / brookriver,sprite/0072/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0073,Tentacruel,portrait/0073/Normal.png,CHUNSOFT,sprite/0073/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0074,Geodude,portrait/0074/Normal.png,CHUNSOFT / JustAGunk,sprite/0074/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0075,Graveler,portrait/0075/Normal.png,CHUNSOFT / Tainted#3886,sprite/0075/,Walk Sleep Idle Hop,CHUNSOFT / Emmuffin,Include,Idle
+0076,Golem,portrait/0076/Normal.png,CHUNSOFT / baronessfaron,sprite/0076/,Walk Sleep Idle Hop,CHUNSOFT / Emmuffin,Include,Idle
+0077,Ponyta,portrait/0077/Normal.png,CHUNSOFT / baronessfaron,sprite/0077/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0078,Rapidash,portrait/0078/Normal.png,CHUNSOFT / deltaflare / baronessfaron,sprite/0078/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0079,Slowpoke,portrait/0079/Normal.png,CHUNSOFT / <@!136619914512433152> / Morei,sprite/0079/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0080,Slowbro,portrait/0080/Normal.png,CHUNSOFT / Caitemis,sprite/0080/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0081,Magnemite,portrait/0081/Normal.png,CHUNSOFT / Fearless-Quit / Emboarger,sprite/0081/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0082,Magneton,portrait/0082/Normal.png,CHUNSOFT / SirViolet,sprite/0082/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0083,Farfetch’d,portrait/0083/Normal.png,CHUNSOFT / Noo,sprite/0083/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0084,Doduo,portrait/0084/Normal.png,CHUNSOFT / Ray2064,sprite/0084/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0085,Dodrio,portrait/0085/Normal.png,CHUNSOFT / Top_Kec,sprite/0085/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0086,Seel,portrait/0086/Normal.png,CHUNSOFT / baronessfaron,sprite/0086/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0087,Dewgong,portrait/0087/Normal.png,CHUNSOFT / Blanca,sprite/0087/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0088,Grimer,portrait/0088/Normal.png,CHUNSOFT,sprite/0088/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0089,Muk,portrait/0089/Normal.png,CHUNSOFT,sprite/0089/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0090,Shellder,portrait/0090/Normal.png,CHUNSOFT / Emmuffin,sprite/0090/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0091,Cloyster,portrait/0091/Normal.png,CHUNSOFT,sprite/0091/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0092,Gastly,portrait/0092/Normal.png,CHUNSOFT / JFain,sprite/0092/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0093,Haunter,portrait/0093/Normal.png,CHUNSOFT / PhillipsYoung,sprite/0093/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0094,Gengar,portrait/0094/Normal.png,CHUNSOFT / Some_Shinx / PhillipsYoung / baronessfaron,sprite/0094/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emboarger,Include,Idle
+0095,Onix,portrait/0095/Normal.png,CHUNSOFT / baronessfaron / radpeepo,sprite/0095/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0096,Drowzee,portrait/0096/Normal.png,CHUNSOFT / Caitemis / drawsstuff / G〜,sprite/0096/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0097,Hypno,portrait/0097/Normal.png,CHUNSOFT / Caitemis,sprite/0097/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0098,Krabby,portrait/0098/Normal.png,CHUNSOFT / <@!967585139485999154>,sprite/0098/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0099,Kingler,portrait/0099/Normal.png,CHUNSOFT / baronessfaron,sprite/0099/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0100,Voltorb,portrait/0100/Normal.png,CHUNSOFT / JFain,sprite/0100/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emboarger,Include,Idle
+0101,Electrode,portrait/0101/Normal.png,CHUNSOFT / PhillipsYoung / G〜,sprite/0101/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0102,Exeggcute,portrait/0102/Normal.png,CHUNSOFT,sprite/0102/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0103,Exeggutor,portrait/0103/Normal.png,CHUNSOFT / bwappi,sprite/0103/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0104,Cubone,portrait/0104/Normal.png,CHUNSOFT / Felis-Licht / Emmuffin,sprite/0104/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin / Sceptile / Some_Shinx,Include,Idle
+0105,Marowak,portrait/0105/Normal.png,CHUNSOFT / Emmuffin,sprite/0105/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0106,Hitmonlee,portrait/0106/Normal.png,CHUNSOFT / Tainted#3886 / G〜,sprite/0106/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0107,Hitmonchan,portrait/0107/Normal.png,CHUNSOFT,sprite/0107/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0108,Lickitung,portrait/0108/Normal.png,CHUNSOFT / Shitpost_Sunkern,sprite/0108/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0109,Koffing,portrait/0109/Normal.png,CHUNSOFT / Caitemis,sprite/0109/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0110,Weezing,portrait/0110/Normal.png,CHUNSOFT,sprite/0110/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0111,Rhyhorn,portrait/0111/Normal.png,CHUNSOFT / chikorene,sprite/0111/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0112,Rhydon,portrait/0112/Normal.png,CHUNSOFT / PhillipsYoung,sprite/0112/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0113,Chansey,portrait/0113/Normal.png,CHUNSOFT / Mojo,sprite/0113/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0114,Tangela,portrait/0114/Normal.png,CHUNSOFT / JFain / Morei,sprite/0114/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0115,Kangaskhan,portrait/0115/Normal.png,CHUNSOFT / Top_Kec,sprite/0115/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0116,Horsea,portrait/0116/Normal.png,CHUNSOFT / frostibirb / Blanky,sprite/0116/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0117,Seadra,portrait/0117/Normal.png,CHUNSOFT,sprite/0117/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0118,Goldeen,portrait/0118/Normal.png,CHUNSOFT / baronessfaron,sprite/0118/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0119,Seaking,portrait/0119/Normal.png,CHUNSOFT,sprite/0119/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0120,Staryu,portrait/0120/Normal.png,CHUNSOFT / JustAGunk,sprite/0120/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0121,Starmie,portrait/0121/Normal.png,CHUNSOFT,sprite/0121/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0122,Mr. Mime,portrait/0122/Normal.png,CHUNSOFT,sprite/0122/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0123,Scyther,portrait/0123/Normal.png,CHUNSOFT / Noo / G〜,sprite/0123/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0124,Jynx,portrait/0124/Normal.png,CHUNSOFT,sprite/0124/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0125,Electabuzz,portrait/0125/Normal.png,CHUNSOFT / Coksi,sprite/0125/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0126,Magmar,portrait/0126/Normal.png,CHUNSOFT / Caitemis,sprite/0126/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0127,Pinsir,portrait/0127/Normal.png,CHUNSOFT,sprite/0127/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0128,Tauros,portrait/0128/Normal.png,CHUNSOFT / Emmuffin,sprite/0128/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0129,Magikarp,portrait/0129/Normal.png,CHUNSOFT / JemDragons,sprite/0129/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0130,Gyarados,portrait/0130/Normal.png,CHUNSOFT / baronessfaron,sprite/0130/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0131,Lapras,portrait/0131/Normal.png,CHUNSOFT / C_Pariah / silverfox88,sprite/0131/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0132,Ditto,portrait/0132/Normal.png,CHUNSOFT / <@!787048769883602956>,sprite/0132/,Walk Sleep Idle Hop Eat,CHUNSOFT / Caitemis,Include,Idle
+0133,Eevee,portrait/0133/Normal.png,CHUNSOFT,sprite/0133/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0134,Vaporeon,portrait/0134/Normal.png,CHUNSOFT / baronessfaron,sprite/0134/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0135,Jolteon,portrait/0135/Normal.png,CHUNSOFT / Vynnyal / baronessfaron / ShyStarryRain,sprite/0135/,Walk Sleep Idle Hop Eat,CHUNSOFT / dmDash,Include,Idle
+0136,Flareon,portrait/0136/Normal.png,CHUNSOFT / baronessfaron / Vynnyal / ShyStarryRain,sprite/0136/,Walk Sleep Idle Hop Eat,CHUNSOFT / Ginnie / JFain,Include,Idle
+0137,Porygon,portrait/0137/Normal.png,CHUNSOFT / Mojo / Emmuffin,sprite/0137/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0138,Omanyte,portrait/0138/Normal.png,CHUNSOFT / Frostdrop1,sprite/0138/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0139,Omastar,portrait/0139/Normal.png,CHUNSOFT,sprite/0139/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0140,Kabuto,portrait/0140/Normal.png,CHUNSOFT / Frostdrop1 / G〜,sprite/0140/,Walk Sleep Idle Hop Eat,CHUNSOFT / anomalocaris,Include,Idle
+0141,Kabutops,portrait/0141/Normal.png,CHUNSOFT / G〜,sprite/0141/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0142,Aerodactyl,portrait/0142/Normal.png,CHUNSOFT / Caitemis,sprite/0142/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0143,Snorlax,portrait/0143/Normal.png,CHUNSOFT / NOLASMOR / Emboarger,sprite/0143/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0144,Articuno,portrait/0144/Normal.png,CHUNSOFT,sprite/0144/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0145,Zapdos,portrait/0145/Normal.png,CHUNSOFT,sprite/0145/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0146,Moltres,portrait/0146/Normal.png,CHUNSOFT,sprite/0146/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0147,Dratini,portrait/0147/Normal.png,CHUNSOFT / Estelarists,sprite/0147/,Walk Sleep Idle Hop,CHUNSOFT / JFain,Include,Idle
+0148,Dragonair,portrait/0148/Normal.png,CHUNSOFT / Emmuffin,sprite/0148/,Walk Sleep Hop,CHUNSOFT,Include,Walk
+0149,Dragonite,portrait/0149/Normal.png,CHUNSOFT / Emboarger / AlexGroeger,sprite/0149/,Walk Sleep Idle Hop,CHUNSOFT / SethY / Deeshura,Include,Idle
+0150,Mewtwo,portrait/0150/Normal.png,CHUNSOFT / baronessfaron,sprite/0150/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0151,Mew,portrait/0151/Normal.png,CHUNSOFT / Mojo / G〜 / baronessfaron,sprite/0151/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0152,Chikorita,portrait/0152/Normal.png,CHUNSOFT / baronessfaron,sprite/0152/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0153,Bayleef,portrait/0153/Normal.png,CHUNSOFT / C_Pariah,sprite/0153/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0154,Meganium,portrait/0154/Normal.png,CHUNSOFT / 0palite,sprite/0154/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0155,Cyndaquil,portrait/0155/Normal.png,CHUNSOFT,sprite/0155/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0156,Quilava,portrait/0156/Normal.png,CHUNSOFT / C_Pariah,sprite/0156/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0157,Typhlosion,portrait/0157/Normal.png,CHUNSOFT / 0palite,sprite/0157/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0158,Totodile,portrait/0158/Normal.png,CHUNSOFT,sprite/0158/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0159,Croconaw,portrait/0159/Normal.png,CHUNSOFT / C_Pariah,sprite/0159/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0160,Feraligatr,portrait/0160/Normal.png,CHUNSOFT / Noo,sprite/0160/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0161,Sentret,portrait/0161/Normal.png,CHUNSOFT / JFain / Deleca7755 / Emmuffin,sprite/0161/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin / Neat_Neato,Include,Idle
+0162,Furret,portrait/0162/Normal.png,CHUNSOFT / RelicCipher,sprite/0162/,Walk Sleep Idle Hop,CHUNSOFT / Neat_Neato,Include,Idle
+0163,Hoothoot,portrait/0163/Normal.png,CHUNSOFT / JFain,sprite/0163/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0164,Noctowl,portrait/0164/Normal.png,CHUNSOFT / G〜 / Magu,sprite/0164/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0165,Ledyba,portrait/0165/Normal.png,CHUNSOFT / JFain,sprite/0165/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0166,Ledian,portrait/0166/Normal.png,CHUNSOFT / JFain,sprite/0166/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0167,Spinarak,portrait/0167/Normal.png,CHUNSOFT / JFain,sprite/0167/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0168,Ariados,portrait/0168/Normal.png,CHUNSOFT / G〜 / radpeepo,sprite/0168/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0169,Crobat,portrait/0169/Normal.png,CHUNSOFT / <ElGian> / Emmuffin,sprite/0169/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0170,Chinchou,portrait/0170/Normal.png,CHUNSOFT / JFain,sprite/0170/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0171,Lanturn,portrait/0171/Normal.png,CHUNSOFT / <@!571847167489343507>,sprite/0171/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0172,Pichu,portrait/0172/Normal.png,CHUNSOFT / C_Pariah,sprite/0172/,Walk Sleep Idle Hop Eat,CHUNSOFT / Spikey-Valentine,Include,Idle
+0173,Cleffa,portrait/0173/Normal.png,CHUNSOFT / JFain / Deleca7755 / baronessfaron,sprite/0173/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0174,Igglybuff,portrait/0174/Normal.png,CHUNSOFT / Estelarists,sprite/0174/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0175,Togepi,portrait/0175/Normal.png,CHUNSOFT / JFain / baronessfaron,sprite/0175/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0176,Togetic,portrait/0176/Normal.png,CHUNSOFT / Emmuffin,sprite/0176/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0177,Natu,portrait/0177/Normal.png,CHUNSOFT / JFain,sprite/0177/,Walk Sleep Idle Hop Eat,CHUNSOFT / Hanbei,Include,Idle
+0178,Xatu,portrait/0178/Normal.png,CHUNSOFT / Top_Kec,sprite/0178/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0179,Mareep,portrait/0179/Normal.png,CHUNSOFT / Felis-Licht,sprite/0179/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0180,Flaaffy,portrait/0180/Normal.png,CHUNSOFT / <@!436940337865293834>,sprite/0180/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0181,Ampharos,portrait/0181/Normal.png,CHUNSOFT / Soulja,sprite/0181/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0182,Bellossom,portrait/0182/Normal.png,CHUNSOFT / gromchurch,sprite/0182/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0183,Marill,portrait/0183/Normal.png,CHUNSOFT / Fearless-Quit / Jarleypeño,sprite/0183/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0184,Azumarill,portrait/0184/Normal.png,CHUNSOFT / Emmuffin / ShyStarryRain,sprite/0184/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0185,Sudowoodo,portrait/0185/Normal.png,CHUNSOFT / <@!589906152708505648>,sprite/0185/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0186,Politoed,portrait/0186/Normal.png,CHUNSOFT / Caitemis,sprite/0186/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0187,Hoppip,portrait/0187/Normal.png,CHUNSOFT / JFain,sprite/0187/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0188,Skiploom,portrait/0188/Normal.png,CHUNSOFT / JFain / Morei / Emmuffin,sprite/0188/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0189,Jumpluff,portrait/0189/Normal.png,CHUNSOFT / Deleca7755,sprite/0189/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0190,Aipom,portrait/0190/Normal.png,CHUNSOFT / JFain / baronessfaron,sprite/0190/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0191,Sunkern,portrait/0191/Normal.png,CHUNSOFT / MeepTheMareep02 / Top_Kec,sprite/0191/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emboarger,Include,Idle
+0192,Sunflora,portrait/0192/Normal.png,CHUNSOFT / Estelarists,sprite/0192/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0193,Yanma,portrait/0193/Normal.png,CHUNSOFT / JFain,sprite/0193/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0194,Wooper,portrait/0194/Normal.png,CHUNSOFT / Felis-Licht / Emmuffin / ShyStarryRain,sprite/0194/,Walk Sleep Idle Hop Eat,CHUNSOFT / Caitemis / Anon / Uni,Include,Idle
+0195,Quagsire,portrait/0195/Normal.png,CHUNSOFT / Emmuffin,sprite/0195/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0196,Espeon,portrait/0196/Normal.png,CHUNSOFT / 0palite / baronessfaron,sprite/0196/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0197,Umbreon,portrait/0197/Normal.png,CHUNSOFT / Emmuffin,sprite/0197/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0198,Murkrow,portrait/0198/Normal.png,CHUNSOFT / baronessfaron / Emmuffin,sprite/0198/,Walk Sleep Idle Hop Eat,CHUNSOFT / Smalusion / Caitemis,Include,Idle
+0199,Slowking,portrait/0199/Normal.png,CHUNSOFT / Emmuffin,sprite/0199/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0200,Misdreavus,portrait/0200/Normal.png,CHUNSOFT / RoyalRust / Morei,sprite/0200/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emboarger,Include,Idle
+0201,Unown,portrait/0201/Normal.png,CHUNSOFT / Magu,sprite/0201/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0202,Wobbuffet,portrait/0202/Normal.png,CHUNSOFT / Tainted#3886 / Estelarists,sprite/0202/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0203,Girafarig,portrait/0203/Normal.png,CHUNSOFT / Bluetails_the_Buizel / Emmuffin / Deeshura,sprite/0203/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0204,Pineco,portrait/0204/Normal.png,CHUNSOFT / JFain,sprite/0204/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0205,Forretress,portrait/0205/Normal.png,CHUNSOFT,sprite/0205/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0206,Dunsparce,portrait/0206/Normal.png,CHUNSOFT / Blanca / G〜 / Caitemis,sprite/0206/,Walk Sleep Idle Hop Eat,CHUNSOFT / G〜 / Hanbei,Include,Idle
+0207,Gligar,portrait/0207/Normal.png,CHUNSOFT / NeroIntruder,sprite/0207/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0208,Steelix,portrait/0208/Normal.png,CHUNSOFT,sprite/0208/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0209,Snubbull,portrait/0209/Normal.png,CHUNSOFT / Estelarists,sprite/0209/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0210,Granbull,portrait/0210/Normal.png,CHUNSOFT / Johanne2,sprite/0210/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0211,Qwilfish,portrait/0211/Normal.png,CHUNSOFT / brookriver,sprite/0211/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0212,Scizor,portrait/0212/Normal.png,CHUNSOFT / Emboarger,sprite/0212/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0213,Shuckle,portrait/0213/Normal.png,CHUNSOFT / Emmuffin,sprite/0213/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0214,Heracross,portrait/0214/Normal.png,CHUNSOFT / JFain,sprite/0214/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0215,Sneasel,portrait/0215/Normal.png,CHUNSOFT / cosmosully,sprite/0215/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain / Grimlin,Include,Idle
+0216,Teddiursa,portrait/0216/Normal.png,CHUNSOFT / Estelarists / PhillipsYoung,sprite/0216/,Walk Sleep Idle Hop,CHUNSOFT / Emmuffin,Include,Idle
+0217,Ursaring,portrait/0217/Normal.png,CHUNSOFT / baronessfaron / Tainted#3886 / PhillipsYoung,sprite/0217/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0218,Slugma,portrait/0218/Normal.png,CHUNSOFT / JFain,sprite/0218/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0219,Magcargo,portrait/0219/Normal.png,CHUNSOFT / JFain,sprite/0219/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0220,Swinub,portrait/0220/Normal.png,CHUNSOFT / JFain,sprite/0220/,Walk Sleep Idle Hop Eat,CHUNSOFT / Caitemis,Include,Idle
+0221,Piloswine,portrait/0221/Normal.png,CHUNSOFT / Emmuffin,sprite/0221/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0222,Corsola,portrait/0222/Normal.png,CHUNSOFT / Emmuffin / Fearless-Quit,sprite/0222/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0223,Remoraid,portrait/0223/Normal.png,CHUNSOFT / JFain / Caitemis,sprite/0223/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0224,Octillery,portrait/0224/Normal.png,CHUNSOFT / Top_Kec,sprite/0224/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0225,Delibird,portrait/0225/Normal.png,CHUNSOFT / C_Pariah,sprite/0225/,Walk Sleep Idle Hop Eat,CHUNSOFT / G〜 / FlowerSnek,Include,Idle
+0226,Mantine,portrait/0226/Normal.png,CHUNSOFT / Emmuffin,sprite/0226/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0227,Skarmory,portrait/0227/Normal.png,CHUNSOFT / Noo,sprite/0227/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0228,Houndour,portrait/0228/Normal.png,CHUNSOFT / Estelarists,sprite/0228/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0229,Houndoom,portrait/0229/Normal.png,CHUNSOFT / PhillipsYoung / <@!967585139485999154> / Morei,sprite/0229/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0230,Kingdra,portrait/0230/Normal.png,CHUNSOFT / Emmuffin,sprite/0230/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0231,Phanpy,portrait/0231/Normal.png,CHUNSOFT,sprite/0231/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0232,Donphan,portrait/0232/Normal.png,CHUNSOFT / Emboarger / G〜,sprite/0232/,Walk Sleep Idle Hop,CHUNSOFT / Emmuffin,Include,Idle
+0233,Porygon2,portrait/0233/Normal.png,CHUNSOFT / Blanca / bwappi,sprite/0233/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0234,Stantler,portrait/0234/Normal.png,CHUNSOFT / G〜,sprite/0234/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0235,Smeargle,portrait/0235/Normal.png,CHUNSOFT / Fearless-Quit,sprite/0235/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0236,Tyrogue,portrait/0236/Normal.png,CHUNSOFT / PhillipsYoung,sprite/0236/,Walk Sleep Idle Hop Eat,CHUNSOFT / Caitemis,Include,Idle
+0237,Hitmontop,portrait/0237/Normal.png,CHUNSOFT / Noo,sprite/0237/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0238,Smoochum,portrait/0238/Normal.png,CHUNSOFT / Estelarists,sprite/0238/,Walk Sleep Idle Hop Eat,CHUNSOFT / baronessfaron,Include,Idle
+0239,Elekid,portrait/0239/Normal.png,CHUNSOFT / Angels-Snack / Morei,sprite/0239/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0240,Magby,portrait/0240/Normal.png,CHUNSOFT / JFain,sprite/0240/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emboarger,Include,Idle
+0241,Miltank,portrait/0241/Normal.png,CHUNSOFT / Vex / Emboarger,sprite/0241/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0242,Blissey,portrait/0242/Normal.png,CHUNSOFT / JFain,sprite/0242/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0243,Raikou,portrait/0243/Normal.png,CHUNSOFT / programmedsleepstate,sprite/0243/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0244,Entei,portrait/0244/Normal.png,CHUNSOFT / Top_Kec,sprite/0244/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0245,Suicune,portrait/0245/Normal.png,CHUNSOFT / Emmuffin,sprite/0245/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0246,Larvitar,portrait/0246/Normal.png,CHUNSOFT / Emmuffin,sprite/0246/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0247,Pupitar,portrait/0247/Normal.png,CHUNSOFT,sprite/0247/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0248,Tyranitar,portrait/0248/Normal.png,CHUNSOFT / Ichor,sprite/0248/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0249,Lugia,portrait/0249/Normal.png,CHUNSOFT / G〜,sprite/0249/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0250,Ho-Oh,portrait/0250/Normal.png,CHUNSOFT / CamusZekeSirius,sprite/0250/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0251,Celebi,portrait/0251/Normal.png,CHUNSOFT / leafia_barrett,sprite/0251/,Walk Sleep Idle Hop Eat,CHUNSOFT / Smalusion / Emmuffin,Include,Idle
+0252,Treecko,portrait/0252/Normal.png,CHUNSOFT,sprite/0252/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0253,Grovyle,portrait/0253/Normal.png,CHUNSOFT / baronessfaron,sprite/0253/,Walk Sleep Idle Hop Eat,CHUNSOFT / Deeshura / JFain,Include,Idle
+0254,Sceptile,portrait/0254/Normal.png,CHUNSOFT / 0palite / baronessfaron,sprite/0254/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0255,Torchic,portrait/0255/Normal.png,CHUNSOFT,sprite/0255/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0256,Combusken,portrait/0256/Normal.png,CHUNSOFT / JFain / Blanky,sprite/0256/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0257,Blaziken,portrait/0257/Normal.png,CHUNSOFT / Noo,sprite/0257/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0258,Mudkip,portrait/0258/Normal.png,CHUNSOFT,sprite/0258/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0259,Marshtomp,portrait/0259/Normal.png,CHUNSOFT / C_Pariah,sprite/0259/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0260,Swampert,portrait/0260/Normal.png,CHUNSOFT / Emmuffin,sprite/0260/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0261,Poochyena,portrait/0261/Normal.png,CHUNSOFT / Emmuffin,sprite/0261/,Walk Sleep Idle Hop Eat,CHUNSOFT / Smalusion,Include,Idle
+0262,Mightyena,portrait/0262/Normal.png,CHUNSOFT / deltaflare / Estelarists,sprite/0262/,Walk Sleep Idle Hop Eat,CHUNSOFT / KCN015,Include,Idle
+0263,Zigzagoon,portrait/0263/Normal.png,CHUNSOFT / DasK / G〜,sprite/0263/,Walk Sleep Idle Hop Eat,CHUNSOFT / Caitemis / Emmuffin,Include,Idle
+0264,Linoone,portrait/0264/Normal.png,CHUNSOFT,sprite/0264/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0265,Wurmple,portrait/0265/Normal.png,CHUNSOFT / Novie,sprite/0265/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0266,Silcoon,portrait/0266/Normal.png,CHUNSOFT / FlowerSnek,sprite/0266/,Walk Sleep Hop,CHUNSOFT,Include,Walk
+0267,Beautifly,portrait/0267/Normal.png,CHUNSOFT / Caitemis,sprite/0267/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0268,Cascoon,portrait/0268/Normal.png,CHUNSOFT,sprite/0268/,Walk Sleep Hop,CHUNSOFT,Include,Walk
+0269,Dustox,portrait/0269/Normal.png,CHUNSOFT / Caitemis,sprite/0269/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0270,Lotad,portrait/0270/Normal.png,CHUNSOFT / smartini / Morei,sprite/0270/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0271,Lombre,portrait/0271/Normal.png,CHUNSOFT / baronessfaron / Estelarists,sprite/0271/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0272,Ludicolo,portrait/0272/Normal.png,CHUNSOFT,sprite/0272/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0273,Seedot,portrait/0273/Normal.png,CHUNSOFT / <@!589906152708505648>,sprite/0273/,Walk Sleep Idle Hop,CHUNSOFT / Caitemis,Include,Idle
+0274,Nuzleaf,portrait/0274/Normal.png,CHUNSOFT / Emmuffin,sprite/0274/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0275,Shiftry,portrait/0275/Normal.png,CHUNSOFT / Emboarger / Tainted#3886 / Estelarists,sprite/0275/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0276,Taillow,portrait/0276/Normal.png,CHUNSOFT / Top_Kec,sprite/0276/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0277,Swellow,portrait/0277/Normal.png,CHUNSOFT / Caitemis,sprite/0277/,Walk Sleep Idle Hop,CHUNSOFT / Emmuffin,Include,Idle
+0278,Wingull,portrait/0278/Normal.png,CHUNSOFT / snarbs,sprite/0278/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0279,Pelipper,portrait/0279/Normal.png,CHUNSOFT / baronessfaron / Caitemis,sprite/0279/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0280,Ralts,portrait/0280/Normal.png,CHUNSOFT / baronessfaron,sprite/0280/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain / NeroIntruder,Include,Idle
+0281,Kirlia,portrait/0281/Normal.png,CHUNSOFT / PhillipsYoung,sprite/0281/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0282,Gardevoir,portrait/0282/Normal.png,CHUNSOFT / Emmuffin,sprite/0282/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0283,Surskit,portrait/0283/Normal.png,CHUNSOFT / JFain / Fearless-Quit,sprite/0283/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0284,Masquerain,portrait/0284/Normal.png,CHUNSOFT / baronessfaron,sprite/0284/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0285,Shroomish,portrait/0285/Normal.png,CHUNSOFT / drawsstuff,sprite/0285/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0286,Breloom,portrait/0286/Normal.png,CHUNSOFT / JFain / Noo / G〜,sprite/0286/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0287,Slakoth,portrait/0287/Normal.png,CHUNSOFT / Caitemis / radpeepo,sprite/0287/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0288,Vigoroth,portrait/0288/Normal.png,CHUNSOFT,sprite/0288/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0289,Slaking,portrait/0289/Normal.png,CHUNSOFT / Caitemis,sprite/0289/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0290,Nincada,portrait/0290/Normal.png,CHUNSOFT / Caitemis,sprite/0290/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0291,Ninjask,portrait/0291/Normal.png,CHUNSOFT / baronessfaron,sprite/0291/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0292,Shedinja,portrait/0292/Normal.png,CHUNSOFT / Novie,sprite/0292/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0293,Whismur,portrait/0293/Normal.png,CHUNSOFT / Blanky,sprite/0293/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0294,Loudred,portrait/0294/Normal.png,CHUNSOFT / Estelarists,sprite/0294/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0295,Exploud,portrait/0295/Normal.png,CHUNSOFT,sprite/0295/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0296,Makuhita,portrait/0296/Normal.png,CHUNSOFT / baronessfaron,sprite/0296/,Walk Sleep Idle Hop Eat,CHUNSOFT / anomalocaris,Include,Idle
+0297,Hariyama,portrait/0297/Normal.png,CHUNSOFT,sprite/0297/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0298,Azurill,portrait/0298/Normal.png,CHUNSOFT / Fable,sprite/0298/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0299,Nosepass,portrait/0299/Normal.png,CHUNSOFT / JFain,sprite/0299/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0300,Skitty,portrait/0300/Normal.png,CHUNSOFT,sprite/0300/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0301,Delcatty,portrait/0301/Normal.png,CHUNSOFT / baronessfaron,sprite/0301/,Walk Sleep Idle Hop Eat,CHUNSOFT / Ginnie,Include,Idle
+0302,Sableye,portrait/0302/Normal.png,CHUNSOFT / PhillipsYoung,sprite/0302/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0303,Mawile,portrait/0303/Normal.png,CHUNSOFT / baronessfaron / Emmuffin,sprite/0303/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0304,Aron,portrait/0304/Normal.png,CHUNSOFT / <@!589906152708505648> / Morei,sprite/0304/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emboarger,Include,Idle
+0305,Lairon,portrait/0305/Normal.png,CHUNSOFT / baronessfaron / Magu,sprite/0305/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0306,Aggron,portrait/0306/Normal.png,CHUNSOFT / baronessfaron,sprite/0306/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0307,Meditite,portrait/0307/Normal.png,CHUNSOFT,sprite/0307/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0308,Medicham,portrait/0308/Normal.png,CHUNSOFT / Estelarists,sprite/0308/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0309,Electrike,portrait/0309/Normal.png,CHUNSOFT / Caitemis / baronessfaron,sprite/0309/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0310,Manectric,portrait/0310/Normal.png,CHUNSOFT / Estelarists,sprite/0310/,Walk Sleep Idle Hop Eat,CHUNSOFT / Caitemis,Include,Idle
+0311,Plusle,portrait/0311/Normal.png,CHUNSOFT / C_Pariah,sprite/0311/,Walk Sleep Idle Hop Eat,CHUNSOFT / baronessfaron,Include,Idle
+0312,Minun,portrait/0312/Normal.png,CHUNSOFT / C_Pariah,sprite/0312/,Walk Sleep Idle Hop Eat,CHUNSOFT / baronessfaron,Include,Idle
+0313,Volbeat,portrait/0313/Normal.png,CHUNSOFT / JFain / NOLASMOR,sprite/0313/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0314,Illumise,portrait/0314/Normal.png,CHUNSOFT / JFain,sprite/0314/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0315,Roselia,portrait/0315/Normal.png,CHUNSOFT / G〜,sprite/0315/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0316,Gulpin,portrait/0316/Normal.png,CHUNSOFT / Emmuffin,sprite/0316/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0317,Swalot,portrait/0317/Normal.png,CHUNSOFT / Caitemis,sprite/0317/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0318,Carvanha,portrait/0318/Normal.png,CHUNSOFT / baronessfaron,sprite/0318/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0319,Sharpedo,portrait/0319/Normal.png,CHUNSOFT / baronessfaron,sprite/0319/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0320,Wailmer,portrait/0320/Normal.png,CHUNSOFT / Noo / Caitemis,sprite/0320/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0321,Wailord,portrait/0321/Normal.png,CHUNSOFT / FalafelPorpoise,sprite/0321/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0322,Numel,portrait/0322/Normal.png,CHUNSOFT / Emmuffin,sprite/0322/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0323,Camerupt,portrait/0323/Normal.png,CHUNSOFT / JFain,sprite/0323/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0324,Torkoal,portrait/0324/Normal.png,CHUNSOFT / Estelarists,sprite/0324/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0325,Spoink,portrait/0325/Normal.png,CHUNSOFT / Emmuffin,sprite/0325/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0326,Grumpig,portrait/0326/Normal.png,CHUNSOFT / JFain,sprite/0326/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0327,Spinda,portrait/0327/Normal.png,CHUNSOFT / Estelarists,sprite/0327/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0328,Trapinch,portrait/0328/Normal.png,CHUNSOFT / JFain / Caitemis,sprite/0328/,Walk Sleep Idle Hop Eat,CHUNSOFT / Caitemis / Emmuffin,Include,Idle
+0329,Vibrava,portrait/0329/Normal.png,CHUNSOFT / Frostdrop1,sprite/0329/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0330,Flygon,portrait/0330/Normal.png,CHUNSOFT / Top_Kec,sprite/0330/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0331,Cacnea,portrait/0331/Normal.png,CHUNSOFT / Emboarger,sprite/0331/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0332,Cacturne,portrait/0332/Normal.png,CHUNSOFT / baronessfaron / Noo,sprite/0332/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0333,Swablu,portrait/0333/Normal.png,CHUNSOFT / Emmuffin,sprite/0333/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0334,Altaria,portrait/0334/Normal.png,CHUNSOFT / gromchurch / TawnySoup,sprite/0334/,Walk Sleep Idle Hop Eat,CHUNSOFT / TawnySoup,Include,Idle
+0335,Zangoose,portrait/0335/Normal.png,CHUNSOFT / Emmuffin,sprite/0335/,Walk Sleep Idle Hop Eat,CHUNSOFT / KCN015,Include,Idle
+0336,Seviper,portrait/0336/Normal.png,CHUNSOFT / DasK / Tainted#3886 / Emmuffin,sprite/0336/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0337,Lunatone,portrait/0337/Normal.png,CHUNSOFT / Okami,sprite/0337/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0338,Solrock,portrait/0338/Normal.png,CHUNSOFT,sprite/0338/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0339,Barboach,portrait/0339/Normal.png,CHUNSOFT / chikorene,sprite/0339/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0340,Whiscash,portrait/0340/Normal.png,CHUNSOFT / Noo / Emmuffin / baronessfaron,sprite/0340/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0341,Corphish,portrait/0341/Normal.png,CHUNSOFT / Estelarists,sprite/0341/,Walk Sleep Idle Hop Eat,CHUNSOFT / Caitemis,Include,Idle
+0342,Crawdaunt,portrait/0342/Normal.png,CHUNSOFT / 0palite / Top_Kec,sprite/0342/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0343,Baltoy,portrait/0343/Normal.png,CHUNSOFT / Estelarists / Caitemis / lumiscosity / JustAGunk,sprite/0343/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0344,Claydol,portrait/0344/Normal.png,CHUNSOFT / Emmuffin,sprite/0344/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0345,Lileep,portrait/0345/Normal.png,CHUNSOFT / Aviivix / NOLASMOR,sprite/0345/,Walk Sleep Hop,CHUNSOFT,Include,Walk
+0346,Cradily,portrait/0346/Normal.png,CHUNSOFT / baronessfaron,sprite/0346/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0347,Anorith,portrait/0347/Normal.png,CHUNSOFT / Frostdrop1,sprite/0347/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0348,Armaldo,portrait/0348/Normal.png,CHUNSOFT / Morei / Noo,sprite/0348/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0349,Feebas,portrait/0349/Normal.png,CHUNSOFT / <@!828520880299966525>,sprite/0349/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0350,Milotic,portrait/0350/Normal.png,CHUNSOFT / Emmuffin,sprite/0350/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0351,Castform,portrait/0351/Normal.png,CHUNSOFT / JFain / bwappi,sprite/0351/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0352,Kecleon,portrait/0352/Normal.png,CHUNSOFT / G〜,sprite/0352/,Walk Sleep Idle Hop Eat,CHUNSOFT / Top_Kec,Include,Idle
+0353,Shuppet,portrait/0353/Normal.png,CHUNSOFT / baronessfaron,sprite/0353/,Walk Sleep Idle Hop Eat,CHUNSOFT / Caitemis,Include,Idle
+0354,Banette,portrait/0354/Normal.png,CHUNSOFT / baronessfaron,sprite/0354/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0355,Duskull,portrait/0355/Normal.png,CHUNSOFT / baronessfaron / Emmuffin,sprite/0355/,Walk Sleep Idle Hop,CHUNSOFT / JFain,Include,Idle
+0356,Dusclops,portrait/0356/Normal.png,CHUNSOFT / Tainted#3886 / baronessfaron / G〜,sprite/0356/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0357,Tropius,portrait/0357/Normal.png,CHUNSOFT / Emmuffin,sprite/0357/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0358,Chimecho,portrait/0358/Normal.png,CHUNSOFT / chime / baronessfaron,sprite/0358/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0359,Absol,portrait/0359/Normal.png,CHUNSOFT / Emmuffin / baronessfaron,sprite/0359/,Walk Sleep Idle Hop Eat,CHUNSOFT / Deeshura / Top_Kec,Include,Idle
+0360,Wynaut,portrait/0360/Normal.png,CHUNSOFT / Estelarists / baronessfaron / Emmuffin,sprite/0360/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0361,Snorunt,portrait/0361/Normal.png,CHUNSOFT / Caitemis,sprite/0361/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0362,Glalie,portrait/0362/Normal.png,CHUNSOFT / JFain,sprite/0362/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0363,Spheal,portrait/0363/Normal.png,CHUNSOFT / Emmuffin,sprite/0363/,Walk Sleep Idle Hop,CHUNSOFT / JFain,Include,Idle
+0364,Sealeo,portrait/0364/Normal.png,CHUNSOFT / Emmuffin,sprite/0364/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0365,Walrein,portrait/0365/Normal.png,CHUNSOFT,sprite/0365/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0366,Clamperl,portrait/0366/Normal.png,CHUNSOFT / baronessfaron / Magu,sprite/0366/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0367,Huntail,portrait/0367/Normal.png,CHUNSOFT / Emmuffin,sprite/0367/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0368,Gorebyss,portrait/0368/Normal.png,CHUNSOFT / Emmuffin,sprite/0368/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0369,Relicanth,portrait/0369/Normal.png,CHUNSOFT / Emmuffin,sprite/0369/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0370,Luvdisc,portrait/0370/Normal.png,CHUNSOFT / FlowerSnek,sprite/0370/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0371,Bagon,portrait/0371/Normal.png,CHUNSOFT / C_Pariah,sprite/0371/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0372,Shelgon,portrait/0372/Normal.png,CHUNSOFT,sprite/0372/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0373,Salamence,portrait/0373/Normal.png,CHUNSOFT / Emmuffin,sprite/0373/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0374,Beldum,portrait/0374/Normal.png,CHUNSOFT / <@!589906152708505648>,sprite/0374/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0375,Metang,portrait/0375/Normal.png,CHUNSOFT / JFain / <ElGian>,sprite/0375/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0376,Metagross,portrait/0376/Normal.png,CHUNSOFT / Emmuffin,sprite/0376/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0377,Regirock,portrait/0377/Normal.png,CHUNSOFT / CamusZekeSirius,sprite/0377/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0378,Regice,portrait/0378/Normal.png,CHUNSOFT / CamusZekeSirius,sprite/0378/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0379,Registeel,portrait/0379/Normal.png,CHUNSOFT / CamusZekeSirius,sprite/0379/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0380,Latias,portrait/0380/Normal.png,CHUNSOFT / Sharpen / Emmuffin,sprite/0380/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0381,Latios,portrait/0381/Normal.png,CHUNSOFT / Emmuffin,sprite/0381/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0382,Kyogre,portrait/0382/Normal.png,CHUNSOFT / Top_Kec,sprite/0382/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0383,Groudon,portrait/0383/Normal.png,CHUNSOFT / Top_Kec,sprite/0383/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0384,Rayquaza,portrait/0384/Normal.png,CHUNSOFT / Top_Kec,sprite/0384/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0385,Jirachi,portrait/0385/Normal.png,CHUNSOFT / Emmuffin,sprite/0385/,Walk Sleep Idle Hop Eat,CHUNSOFT / Grimlin,Include,Idle
+0386,Deoxys,portrait/0386/Normal.png,CHUNSOFT / <@!523152081805115403> / Noo,sprite/0386/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0387,Turtwig,portrait/0387/Normal.png,CHUNSOFT,sprite/0387/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0388,Grotle,portrait/0388/Normal.png,CHUNSOFT / Emboarger,sprite/0388/,Walk Sleep Idle Hop,CHUNSOFT / Caitemis,Include,Idle
+0389,Torterra,portrait/0389/Normal.png,CHUNSOFT / JFain,sprite/0389/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0390,Chimchar,portrait/0390/Normal.png,CHUNSOFT,sprite/0390/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0391,Monferno,portrait/0391/Normal.png,CHUNSOFT / baronessfaron / Emmuffin,sprite/0391/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0392,Infernape,portrait/0392/Normal.png,CHUNSOFT / Emmuffin,sprite/0392/,Walk Sleep Idle Hop,CHUNSOFT / Caitemis,Include,Idle
+0393,Piplup,portrait/0393/Normal.png,CHUNSOFT,sprite/0393/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0394,Prinplup,portrait/0394/Normal.png,CHUNSOFT / Emmuffin,sprite/0394/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0395,Empoleon,portrait/0395/Normal.png,CHUNSOFT / 0palite,sprite/0395/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0396,Starly,portrait/0396/Normal.png,CHUNSOFT / CamusZekeSirius,sprite/0396/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emboarger / JFain,Include,Idle
+0397,Staravia,portrait/0397/Normal.png,CHUNSOFT / CamusZekeSirius,sprite/0397/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0398,Staraptor,portrait/0398/Normal.png,CHUNSOFT / CamusZekeSirius / ShyStarryRain / G〜,sprite/0398/,Walk Sleep Idle Hop,CHUNSOFT / Audino,Include,Idle
+0399,Bidoof,portrait/0399/Normal.png,CHUNSOFT / Estelarists / Emmuffin,sprite/0399/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0400,Bibarel,portrait/0400/Normal.png,CHUNSOFT,sprite/0400/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0401,Kricketot,portrait/0401/Normal.png,CHUNSOFT,sprite/0401/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0402,Kricketune,portrait/0402/Normal.png,CHUNSOFT / JFain,sprite/0402/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0403,Shinx,portrait/0403/Normal.png,CHUNSOFT,sprite/0403/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0404,Luxio,portrait/0404/Normal.png,CHUNSOFT / C_Pariah,sprite/0404/,Walk Sleep Idle Hop Eat,CHUNSOFT / Caitemis,Include,Idle
+0405,Luxray,portrait/0405/Normal.png,CHUNSOFT / Soulja,sprite/0405/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0406,Budew,portrait/0406/Normal.png,CHUNSOFT / <@!237814999634935808> / Deeshura,sprite/0406/,Walk Sleep Idle Hop Eat,CHUNSOFT / Uni,Include,Idle
+0407,Roserade,portrait/0407/Normal.png,CHUNSOFT / baronessfaron / G〜,sprite/0407/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain / G〜,Include,Idle
+0408,Cranidos,portrait/0408/Normal.png,CHUNSOFT / JFain,sprite/0408/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0409,Rampardos,portrait/0409/Normal.png,CHUNSOFT / Noo / NikolaP,sprite/0409/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0410,Shieldon,portrait/0410/Normal.png,CHUNSOFT / A_Lettuce,sprite/0410/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0411,Bastiodon,portrait/0411/Normal.png,CHUNSOFT / baronessfaron,sprite/0411/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0412,Burmy,portrait/0412/Normal.png,CHUNSOFT / snarbs,sprite/0412/,Walk Sleep Idle Hop Eat,CHUNSOFT / Caitemis,Include,Idle
+0413,Wormadam,portrait/0413/Normal.png,CHUNSOFT / JFain,sprite/0413/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0414,Mothim,portrait/0414/Normal.png,CHUNSOFT / FlowerSnek,sprite/0414/,Walk Sleep Hop,CHUNSOFT,Include,Walk
+0415,Combee,portrait/0415/Normal.png,CHUNSOFT / Morei,sprite/0415/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0416,Vespiquen,portrait/0416/Normal.png,CHUNSOFT / baronessfaron,sprite/0416/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0417,Pachirisu,portrait/0417/Normal.png,CHUNSOFT / baronessfaron,sprite/0417/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain / baronessfaron,Include,Idle
+0418,Buizel,portrait/0418/Normal.png,CHUNSOFT / C_Pariah,sprite/0418/,Walk Sleep Idle Hop Eat,CHUNSOFT / Reimu\_needs\_$$$,Include,Idle
+0419,Floatzel,portrait/0419/Normal.png,CHUNSOFT / Caitemis,sprite/0419/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0420,Cherubi,portrait/0420/Normal.png,CHUNSOFT / baronessfaron,sprite/0420/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0421,Cherrim,portrait/0421/Normal.png,CHUNSOFT / baronessfaron,sprite/0421/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0422,Shellos,portrait/0422/Normal.png,CHUNSOFT / chikorene,sprite/0422/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0423,Gastrodon,portrait/0423/Normal.png,CHUNSOFT / Emmuffin,sprite/0423/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0424,Ambipom,portrait/0424/Normal.png,CHUNSOFT / JFain,sprite/0424/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0425,Drifloon,portrait/0425/Normal.png,CHUNSOFT / JFain / Deleca7755 / Fearless-Quit,sprite/0425/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0426,Drifblim,portrait/0426/Normal.png,CHUNSOFT / NOLASMOR,sprite/0426/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0427,Buneary,portrait/0427/Normal.png,CHUNSOFT / Estelarists,sprite/0427/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0428,Lopunny,portrait/0428/Normal.png,CHUNSOFT / JFain,sprite/0428/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0429,Mismagius,portrait/0429/Normal.png,CHUNSOFT / baronessfaron,sprite/0429/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0430,Honchkrow,portrait/0430/Normal.png,CHUNSOFT / baronessfaron,sprite/0430/,Walk Sleep Idle Hop,CHUNSOFT / Caitemis,Include,Idle
+0431,Glameow,portrait/0431/Normal.png,CHUNSOFT / JFain / ShyStarryRain,sprite/0431/,Walk Sleep Idle Hop Eat,CHUNSOFT / baronessfaron,Include,Idle
+0432,Purugly,portrait/0432/Normal.png,CHUNSOFT / Emmuffin,sprite/0432/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0433,Chingling,portrait/0433/Normal.png,CHUNSOFT / chime,sprite/0433/,Walk Sleep Idle Hop Eat,CHUNSOFT / anomalocaris,Include,Idle
+0434,Stunky,portrait/0434/Normal.png,CHUNSOFT / C_Pariah / Jarleypeño,sprite/0434/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0435,Skuntank,portrait/0435/Normal.png,CHUNSOFT / drawsstuff / Gayschlatt / G〜,sprite/0435/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0436,Bronzor,portrait/0436/Normal.png,CHUNSOFT / chime,sprite/0436/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0437,Bronzong,portrait/0437/Normal.png,CHUNSOFT,sprite/0437/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0438,Bonsly,portrait/0438/Normal.png,CHUNSOFT / Caitemis,sprite/0438/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0439,Mime Jr.,portrait/0439/Normal.png,CHUNSOFT / G〜,sprite/0439/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0440,Happiny,portrait/0440/Normal.png,CHUNSOFT / Mojo,sprite/0440/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0441,Chatot,portrait/0441/Normal.png,CHUNSOFT / Estelarists,sprite/0441/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0442,Spiritomb,portrait/0442/Normal.png,CHUNSOFT / baronessfaron,sprite/0442/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0443,Gible,portrait/0443/Normal.png,CHUNSOFT / JFain / G〜,sprite/0443/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0444,Gabite,portrait/0444/Normal.png,CHUNSOFT / dmDash,sprite/0444/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0445,Garchomp,portrait/0445/Normal.png,CHUNSOFT / Top_Kec / G〜,sprite/0445/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0446,Munchlax,portrait/0446/Normal.png,CHUNSOFT,sprite/0446/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0447,Riolu,portrait/0447/Normal.png,CHUNSOFT / Fearless-Quit,sprite/0447/,Walk Sleep Idle Hop Eat,CHUNSOFT,Include,Idle
+0448,Lucario,portrait/0448/Normal.png,CHUNSOFT / Emmuffin / Deeshura / G〜,sprite/0448/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0449,Hippopotas,portrait/0449/Normal.png,CHUNSOFT / Emmuffin,sprite/0449/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0450,Hippowdon,portrait/0450/Normal.png,CHUNSOFT / baronessfaron,sprite/0450/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0451,Skorupi,portrait/0451/Normal.png,CHUNSOFT / Sunny / Cloudy,sprite/0451/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0452,Drapion,portrait/0452/Normal.png,CHUNSOFT,sprite/0452/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0453,Croagunk,portrait/0453/Normal.png,CHUNSOFT / Emboarger / Noo / Estelarists,sprite/0453/,Walk Sleep Idle Hop Eat,CHUNSOFT / Caitemis,Include,Idle
+0454,Toxicroak,portrait/0454/Normal.png,CHUNSOFT / baronessfaron,sprite/0454/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0455,Carnivine,portrait/0455/Normal.png,CHUNSOFT / JFain,sprite/0455/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0456,Finneon,portrait/0456/Normal.png,CHUNSOFT / <@!776403448220483615> / JFain / Morei,sprite/0456/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0457,Lumineon,portrait/0457/Normal.png,CHUNSOFT / Emboarger,sprite/0457/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0458,Mantyke,portrait/0458/Normal.png,CHUNSOFT / Estelarists,sprite/0458/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0459,Snover,portrait/0459/Normal.png,CHUNSOFT / Jarleypeño,sprite/0459/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0460,Abomasnow,portrait/0460/Normal.png,CHUNSOFT / SingingMudkip,sprite/0460/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0461,Weavile,portrait/0461/Normal.png,CHUNSOFT / JFain / PhillipsYoung / ShyStarryRain,sprite/0461/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0462,Magnezone,portrait/0462/Normal.png,CHUNSOFT / baronessfaron,sprite/0462/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0463,Lickilicky,portrait/0463/Normal.png,CHUNSOFT / Emmuffin,sprite/0463/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0464,Rhyperior,portrait/0464/Normal.png,CHUNSOFT / G〜,sprite/0464/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0465,Tangrowth,portrait/0465/Normal.png,CHUNSOFT,sprite/0465/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0466,Electivire,portrait/0466/Normal.png,CHUNSOFT / Emboarger / JustAGunk,sprite/0466/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0467,Magmortar,portrait/0467/Normal.png,CHUNSOFT,sprite/0467/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0468,Togekiss,portrait/0468/Normal.png,CHUNSOFT / <@!436940337865293834>,sprite/0468/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0469,Yanmega,portrait/0469/Normal.png,CHUNSOFT / Top_Kec,sprite/0469/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0470,Leafeon,portrait/0470/Normal.png,CHUNSOFT / baronessfaron,sprite/0470/,Walk Sleep Idle Hop Eat,CHUNSOFT / baronessfaron,Include,Idle
+0471,Glaceon,portrait/0471/Normal.png,CHUNSOFT / PhillipsYoung,sprite/0471/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain / baronessfaron,Include,Idle
+0472,Gliscor,portrait/0472/Normal.png,CHUNSOFT / Emmuffin,sprite/0472/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0473,Mamoswine,portrait/0473/Normal.png,CHUNSOFT / G〜,sprite/0473/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0474,Porygon-Z,portrait/0474/Normal.png,CHUNSOFT / Fable / G〜,sprite/0474/,Walk Sleep Idle Hop,CHUNSOFT / Caitemis,Include,Idle
+0475,Gallade,portrait/0475/Normal.png,CHUNSOFT / baronessfaron,sprite/0475/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0476,Probopass,portrait/0476/Normal.png,CHUNSOFT / G〜,sprite/0476/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0477,Dusknoir,portrait/0477/Normal.png,CHUNSOFT / G〜,sprite/0477/,Walk Sleep Idle Hop Eat,CHUNSOFT / Caitemis,Include,Idle
+0478,Froslass,portrait/0478/Normal.png,CHUNSOFT / baronessfaron,sprite/0478/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0479,Rotom,portrait/0479/Normal.png,CHUNSOFT / Orange,sprite/0479/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0480,Uxie,portrait/0480/Normal.png,CHUNSOFT / baronessfaron,sprite/0480/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0481,Mesprit,portrait/0481/Normal.png,CHUNSOFT / baronessfaron,sprite/0481/,Walk Sleep Idle Hop Eat,CHUNSOFT / baronessfaron,Include,Idle
+0482,Azelf,portrait/0482/Normal.png,CHUNSOFT / baronessfaron,sprite/0482/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0483,Dialga,portrait/0483/Normal.png,CHUNSOFT / G〜,sprite/0483/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0484,Palkia,portrait/0484/Normal.png,CHUNSOFT / baronessfaron,sprite/0484/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0485,Heatran,portrait/0485/Normal.png,CHUNSOFT / G〜,sprite/0485/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0486,Regigigas,portrait/0486/Normal.png,CHUNSOFT / baronessfaron,sprite/0486/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0487,Giratina,portrait/0487/Normal.png,CHUNSOFT / G〜,sprite/0487/,Walk Sleep Idle Hop,CHUNSOFT,Include,Idle
+0488,Cresselia,portrait/0488/Normal.png,CHUNSOFT / baronessfaron / Emmuffin,sprite/0488/,Walk Sleep Idle Hop Eat,CHUNSOFT / baronessfaron,Include,Idle
+0489,Phione,portrait/0489/Normal.png,CHUNSOFT / Emmuffin,sprite/0489/,Walk Sleep Idle Hop Eat,CHUNSOFT / Emmuffin,Include,Idle
+0490,Manaphy,portrait/0490/Normal.png,CHUNSOFT / Emmuffin,sprite/0490/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0491,Darkrai,portrait/0491/Normal.png,CHUNSOFT / baronessfaron,sprite/0491/,Walk Sleep Idle Hop Eat,CHUNSOFT / baronessfaron,Include,Idle
+0492,Shaymin,portrait/0492/Normal.png,CHUNSOFT / Mojo,sprite/0492/,Walk Sleep Idle Hop Eat,CHUNSOFT / JFain,Include,Idle
+0493,Arceus,portrait/0493/Normal.png,baronessfaron,sprite/0493/,Walk Sleep Idle Hop Eat,JFain / baronessfaron,Include,Idle
+0494,Victini,portrait/0494/Normal.png,MonochromeKirby / baronessfaron,sprite/0494/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0495,Snivy,portrait/0495/Normal.png,Emmuffin,sprite/0495/,Walk Sleep Idle Hop Eat,NeroIntruder / G〜,Include,Idle
+0496,Servine,portrait/0496/Normal.png,Deeshura,sprite/0496/,Walk Sleep Idle Hop,NeroIntruder,Include,Idle
+0497,Serperior,portrait/0497/Normal.png,Emmuffin,sprite/0497/,Walk Sleep Idle Hop,NeroIntruder,Include,Idle
+0498,Tepig,portrait/0498/Normal.png,Noivern / Emmuffin,sprite/0498/,Walk Sleep Idle Hop Eat,NeroIntruder / Emboarger / NikolaP / 3P1C,Include,Idle
+0499,Pignite,portrait/0499/Normal.png,Estelarists / baronessfaron,sprite/0499/,Walk Sleep Idle Hop,NeroIntruder / Emboarger,Include,Idle
+0500,Emboar,portrait/0500/Normal.png,G〜,sprite/0500/,Walk Sleep Idle Hop,NeroIntruder / Emboarger,Include,Idle
+0501,Oshawott,portrait/0501/Normal.png,Emmuffin,sprite/0501/,Walk Sleep Idle Hop Eat,Emmuffin / ◥θ┴θ◤,Include,Idle
+0502,Dewott,portrait/0502/Normal.png,baronessfaron / JFain,sprite/0502/,Walk Sleep Idle Hop,JFain,Include,Idle
+0503,Samurott,portrait/0503/Normal.png,Emmuffin,sprite/0503/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0504,Patrat,portrait/0504/Normal.png,baronessfaron,sprite/0504/,Walk Sleep Idle Hop,Pink_no_tori / baronessfaron,Include,Idle
+0505,Watchog,portrait/0505/Normal.png,baronessfaron / ◥θ┴θ◤,sprite/0505/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0506,Lillipup,portrait/0506/Normal.png,baronessfaron / bwappi,sprite/0506/,Walk Sleep Idle Hop Eat,baronessfaron,Include,Idle
+0507,Herdier,portrait/0507/Normal.png,baronessfaron / Caitemis,sprite/0507/,Walk Sleep Idle Hop,LightBlueBlaze,Include,Idle
+0508,Stoutland,portrait/0508/Normal.png,Top_Kec / Emmuffin,sprite/0508/,Walk Sleep Idle Hop,JFain,Include,Idle
+0509,Purrloin,portrait/0509/Normal.png,baronessfaron,sprite/0509/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0510,Liepard,portrait/0510/Normal.png,baronessfaron / Emmuffin,sprite/0510/,Walk Sleep Idle Hop,LightBlueBlaze,Include,Idle
+0511,Pansage,portrait/0511/Normal.png,Top_Kec,sprite/0511/,Walk Sleep Idle Hop,Pokejavi.,Include,Idle
+0512,Simisage,portrait/0512/Normal.png,G〜,sprite/0512/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0513,Pansear,portrait/0513/Normal.png,<@!315528859921678336> / Emmuffin / baronessfaron,sprite/0513/,Walk Sleep Idle Hop,AllPatchedUp,Include,Idle
+0514,Simisear,portrait/0514/Normal.png,Emmuffin,,,,No sheet,PokeAPI front
+0515,Panpour,portrait/0515/Normal.png,Emmuffin / baronessfaron,sprite/0515/,Walk Sleep Idle Hop,Pokejavi.,Include,Idle
+0516,Simipour,portrait/0516/Normal.png,Estelarists,,,,No sheet,PokeAPI front
+0517,Munna,portrait/0517/Normal.png,mucrush / chime / ShyStarryRain / baronessfaron,sprite/0517/,Walk Sleep Idle Hop,baronessfaron / ShyStarryRain,Include,Idle
+0518,Musharna,portrait/0518/Normal.png,baronessfaron,sprite/0518/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0519,Pidove,portrait/0519/Normal.png,TawnySoup,sprite/0519/,Walk Sleep Idle Hop,powercristal / Caitemis,Include,Idle
+0520,Tranquill,portrait/0520/Normal.png,Estelarists,,,,No sheet,PokeAPI front
+0521,Unfezant,portrait/0521/Normal.png,Estelarists,sprite/0521/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0522,Blitzle,portrait/0522/Normal.png,mucrush / Emmuffin,,,,No sheet,PokeAPI front
+0523,Zebstrika,portrait/0523/Normal.png,Estelarists,,,,No sheet,PokeAPI front
+0524,Roggenrola,portrait/0524/Normal.png,Estelarists,sprite/0524/,Walk Sleep Idle Hop,powercristal,Include,Idle
+0525,Boldore,portrait/0525/Normal.png,Emmuffin,sprite/0525/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0526,Gigalith,portrait/0526/Normal.png,G〜,sprite/0526/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0527,Woobat,portrait/0527/Normal.png,Emmuffin,sprite/0527/,Walk Sleep Idle Hop,NeroIntruder / ShyStarryRain,Include,Idle
+0528,Swoobat,portrait/0528/Normal.png,mucrush / Emmuffin,sprite/0528/,Walk Sleep Idle Hop,NeroIntruder,Include,Idle
+0529,Drilbur,portrait/0529/Normal.png,Estelarists / Top_Kec,sprite/0529/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0530,Excadrill,portrait/0530/Normal.png,baronessfaron,sprite/0530/,Walk Sleep Idle Hop Eat,Soulja / Skycloud383,Include,Idle
+0531,Audino,portrait/0531/Normal.png,baronessfaron,sprite/0531/,Walk Sleep Idle Hop Eat,baronessfaron / Emmuffin,Include,Idle
+0532,Timburr,portrait/0532/Normal.png,G〜 / JustAGunk,sprite/0532/,Walk Sleep Idle Hop,Katach314,Include,Idle
+0533,Gurdurr,portrait/0533/Normal.png,G〜,sprite/0533/,Walk Sleep Idle Hop,Soulja / Inv3rse / Katach314,Include,Idle
+0534,Conkeldurr,portrait/0534/Normal.png,mucrush / Estelarists,sprite/0534/,Walk Sleep Idle Hop,Inv3rse / Soulja,Include,Idle
+0535,Tympole,portrait/0535/Normal.png,G〜 / JustAGunk,sprite/0535/,Walk Sleep Idle Hop,JFain,Include,Idle
+0536,Palpitoad,portrait/0536/Normal.png,mucrush / G〜 / JustAGunk,sprite/0536/,Walk Sleep Idle Hop,JFain,Include,Idle
+0537,Seismitoad,portrait/0537/Normal.png,G〜 / JustAGunk,sprite/0537/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0538,Throh,portrait/0538/Normal.png,mucrush / G〜,,,,No sheet,PokeAPI front
+0539,Sawk,portrait/0539/Normal.png,mucrush / G〜,sprite/0539/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0540,Sewaddle,portrait/0540/Normal.png,Emmuffin,sprite/0540/,Walk Sleep Idle Hop,Emboarger,Include,Idle
+0541,Swadloon,portrait/0541/Normal.png,Emmuffin,sprite/0541/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0542,Leavanny,portrait/0542/Normal.png,baronessfaron,sprite/0542/,Walk Sleep Idle Hop,baronessfaron / G〜,Include,Idle
+0543,Venipede,portrait/0543/Normal.png,Soulja / Emmuffin,sprite/0543/,Walk Sleep Idle Hop Eat,baronessfaron / pi3.14 / Soulja / JFain,Include,Idle
+0544,Whirlipede,portrait/0544/Normal.png,G〜,sprite/0544/,Walk Sleep Idle Hop,G〜 / Soulja,Include,Idle
+0545,Scolipede,portrait/0545/Normal.png,Emmuffin,sprite/0545/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0546,Cottonee,portrait/0546/Normal.png,Emmuffin,sprite/0546/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0547,Whimsicott,portrait/0547/Normal.png,baronessfaron,sprite/0547/,Walk Sleep Idle Hop,JFain,Include,Idle
+0548,Petilil,portrait/0548/Normal.png,Emmuffin,sprite/0548/,Walk Sleep Idle Hop Eat,Emmuffin,Include,Idle
+0549,Lilligant,portrait/0549/Normal.png,Emmuffin,sprite/0549/,Walk Sleep Idle Hop Eat,metalbear / baronessfaron / powercristal / G〜,Include,Idle
+0550,Basculin,portrait/0550/Normal.png,G〜,sprite/0550/,Walk Sleep Idle Hop,Pink_no_tori,Include,Idle
+0551,Sandile,portrait/0551/Normal.png,Noivern,sprite/0551/,Walk Sleep Idle Hop,Noivern / baronessfaron,Include,Idle
+0552,Krokorok,portrait/0552/Normal.png,Emmuffin,sprite/0552/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0553,Krookodile,portrait/0553/Normal.png,baronessfaron,sprite/0553/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0554,Darumaka,portrait/0554/Normal.png,Emmuffin,sprite/0554/,Walk Sleep Idle Hop,Pink_no_tori / baronessfaron,Include,Idle
+0555,Darmanitan,portrait/0555/Normal.png,G〜,sprite/0555/,Walk Sleep Idle Hop,Soulja / Michael12,Include,Idle
+0556,Maractus,portrait/0556/Normal.png,baronessfaron,sprite/0556/,Walk Sleep Idle Hop,JFain,Include,Idle
+0557,Dwebble,portrait/0557/Normal.png,Emmuffin,sprite/0557/,Walk Sleep Idle Hop Eat,Pink_no_tori / Leif,Include,Idle
+0558,Crustle,portrait/0558/Normal.png,Emmuffin,,,,No sheet,PokeAPI front
+0559,Scraggy,portrait/0559/Normal.png,Soulja,sprite/0559/,Walk Sleep Idle Hop Eat,Soulja,Include,Idle
+0560,Scrafty,portrait/0560/Normal.png,NeroIntruder / baronessfaron / Emmuffin,sprite/0560/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0561,Sigilyph,portrait/0561/Normal.png,G〜,sprite/0561/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0562,Yamask,portrait/0562/Normal.png,Emmuffin,sprite/0562/,Walk Sleep Idle Hop,Michael12 / baronessfaron,Include,Idle
+0563,Cofagrigus,portrait/0563/Normal.png,Top_Kec,sprite/0563/,Walk Sleep Idle Hop,Pink_no_tori / baronessfaron,Include,Idle
+0564,Tirtouga,portrait/0564/Normal.png,Noo,,,,No sheet,PokeAPI front
+0565,Carracosta,portrait/0565/Normal.png,G〜,,,,No sheet,PokeAPI front
+0566,Archen,portrait/0566/Normal.png,Emmuffin,sprite/0566/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0567,Archeops,portrait/0567/Normal.png,Top_Kec,sprite/0567/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0568,Trubbish,portrait/0568/Normal.png,cyboy_bit / powercristal / Noo,sprite/0568/,Walk Sleep Idle Hop Eat,powercristal / cyboy_bit,Include,Idle
+0569,Garbodor,portrait/0569/Normal.png,Emmuffin,sprite/0569/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0570,Zorua,portrait/0570/Normal.png,baronessfaron / MilesFarber,sprite/0570/,Walk Sleep Idle Hop Eat,Emmuffin / baronessfaron,Include,Idle
+0571,Zoroark,portrait/0571/Normal.png,0palite / baronessfaron / Deeshura,sprite/0571/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0572,Minccino,portrait/0572/Normal.png,mucrush / baronessfaron,sprite/0572/,Walk Sleep Idle Hop Eat,baronessfaron / powercristal,Include,Idle
+0573,Cinccino,portrait/0573/Normal.png,Emmuffin,sprite/0573/,Walk Sleep Idle Hop Eat,baronessfaron / Emmuffin,Include,Idle
+0574,Gothita,portrait/0574/Normal.png,baronessfaron,sprite/0574/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0575,Gothorita,portrait/0575/Normal.png,baronessfaron,sprite/0575/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0576,Gothitelle,portrait/0576/Normal.png,baronessfaron,sprite/0576/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0577,Solosis,portrait/0577/Normal.png,Emmuffin / NOLASMOR,sprite/0577/,Walk Sleep Idle Hop Eat,◥θ┴θ◤ / Uni,Include,Idle
+0578,Duosion,portrait/0578/Normal.png,◥θ┴θ◤ / Magu,sprite/0578/,Walk Sleep Idle Hop,powercristal / Caitemis / baronessfaron / Emmuffin,Include,Idle
+0579,Reuniclus,portrait/0579/Normal.png,Emmuffin,sprite/0579/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0580,Ducklett,portrait/0580/Normal.png,Noo / Emboarger,sprite/0580/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0581,Swanna,portrait/0581/Normal.png,G〜,sprite/0581/,Walk Sleep Idle Hop,Katach314,Include,Idle
+0582,Vanillite,portrait/0582/Normal.png,NOLASMOR,sprite/0582/,Walk Sleep Idle Hop Eat,baronessfaron,Include,Idle
+0583,Vanillish,portrait/0583/Normal.png,mucrush / Emboarger / Emmuffin,sprite/0583/,Walk Sleep Idle Hop,JFain,Include,Idle
+0584,Vanilluxe,portrait/0584/Normal.png,G〜,sprite/0584/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0585,Deerling,portrait/0585/Normal.png,baronessfaron / Emmuffin,sprite/0585/,Walk Sleep Idle Hop Eat,baronessfaron,Include,Idle
+0586,Sawsbuck,portrait/0586/Normal.png,baronessfaron,sprite/0586/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0587,Emolga,portrait/0587/Normal.png,Emmuffin,sprite/0587/,Walk Sleep Idle Hop Eat,baronessfaron,Include,Idle
+0588,Karrablast,portrait/0588/Normal.png,mucrush,sprite/0588/,Walk Sleep Idle Hop,Pink_no_tori / Pokejavi.,Include,Idle
+0589,Escavalier,portrait/0589/Normal.png,baronessfaron / Top_Kec,sprite/0589/,Walk Sleep Idle Hop,JFain,Include,Idle
+0590,Foongus,portrait/0590/Normal.png,Estelarists,sprite/0590/,Walk Sleep Idle Hop,JFain,Include,Idle
+0591,Amoonguss,portrait/0591/Normal.png,Top_Kec,,,,No sheet,PokeAPI front
+0592,Frillish,portrait/0592/Normal.png,mucrush / Emmuffin,,,,No sheet,PokeAPI front
+0593,Jellicent,portrait/0593/Normal.png,Emmuffin / Soulja,sprite/0593/,Walk Sleep Idle,G〜,Include,Idle
+0594,Alomomola,portrait/0594/Normal.png,Estelarists / Soulja,sprite/0594/,Walk Sleep Idle Hop,baronessfaron / Inv3rse,Include,Idle
+0595,Joltik,portrait/0595/Normal.png,Top_Kec,sprite/0595/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0596,Galvantula,portrait/0596/Normal.png,Estelarists,sprite/0596/,Walk Sleep Idle Hop,JFain,Include,Idle
+0597,Ferroseed,portrait/0597/Normal.png,G〜,sprite/0597/,Walk Sleep Idle Hop Eat,G〜 / Emmuffin,Include,Idle
+0598,Ferrothorn,portrait/0598/Normal.png,G〜,sprite/0598/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0599,Klink,portrait/0599/Normal.png,Emmuffin,sprite/0599/,Walk Sleep Idle Hop,baronessfaron / stressparticles,Include,Idle
+0600,Klang,portrait/0600/Normal.png,Emmuffin,sprite/0600/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0601,Klinklang,portrait/0601/Normal.png,Emmuffin,sprite/0601/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0602,Tynamo,portrait/0602/Normal.png,Emmuffin,sprite/0602/,Walk Sleep Idle Hop,mosscoated,Include,Idle
+0603,Eelektrik,portrait/0603/Normal.png,Estelarists,sprite/0603/,Walk Sleep Idle Hop,powercristal / Soulja / Emmuffin,Include,Idle
+0604,Eelektross,portrait/0604/Normal.png,Estelarists / CeleryGuy / Emmuffin,sprite/0604/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0605,Elgyem,portrait/0605/Normal.png,Noo / Soulja,sprite/0605/,Walk Sleep Idle Hop Eat,Limomon / Soulja,Include,Idle
+0606,Beheeyem,portrait/0606/Normal.png,Noo / G〜,sprite/0606/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0607,Litwick,portrait/0607/Normal.png,Emmuffin,sprite/0607/,Walk Sleep Idle Hop Eat,Emmuffin,Include,Idle
+0608,Lampent,portrait/0608/Normal.png,Emmuffin,sprite/0608/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0609,Chandelure,portrait/0609/Normal.png,Emmuffin,sprite/0609/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0610,Axew,portrait/0610/Normal.png,G〜,sprite/0610/,Walk Sleep Idle Hop Eat,baronessfaron / G〜 / FrivolousAqua,Include,Idle
+0611,Fraxure,portrait/0611/Normal.png,Deeshura,sprite/0611/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0612,Haxorus,portrait/0612/Normal.png,Emmuffin / Soulja,sprite/0612/,Walk Sleep Idle Hop,Pink_no_tori / baronessfaron / Deeshura,Include,Idle
+0613,Cubchoo,portrait/0613/Normal.png,G〜,sprite/0613/,Walk Sleep Idle Hop,Emboarger,Include,Idle
+0614,Beartic,portrait/0614/Normal.png,Estelarists,sprite/0614/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0615,Cryogonal,portrait/0615/Normal.png,G〜,sprite/0615/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0616,Shelmet,portrait/0616/Normal.png,Estelarists,,,,No sheet,PokeAPI front
+0617,Accelgor,portrait/0617/Normal.png,baronessfaron / Top_Kec,sprite/0617/,Walk Sleep Idle Hop,Johanne2,Include,Idle
+0618,Stunfisk,portrait/0618/Normal.png,G〜,sprite/0618/,Idle,Emmuffin,Include,Idle
+0619,Mienfoo,portrait/0619/Normal.png,Fresco,sprite/0619/,Walk Sleep Idle Hop Eat,JFain,Include,Idle
+0620,Mienshao,portrait/0620/Normal.png,baronessfaron,sprite/0620/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0621,Druddigon,portrait/0621/Normal.png,Deeshura,sprite/0621/,Walk Sleep Idle Hop Eat,baronessfaron,Include,Idle
+0622,Golett,portrait/0622/Normal.png,baronessfaron / Soulja,sprite/0622/,Walk Sleep Idle Hop Eat,Soulja,Include,Idle
+0623,Golurk,portrait/0623/Normal.png,baronessfaron,sprite/0623/,Walk Sleep Idle Hop,Soulja / baronessfaron,Include,Idle
+0624,Pawniard,portrait/0624/Normal.png,Noivern / baronessfaron,sprite/0624/,Walk Sleep Idle Hop Eat,baronessfaron,Include,Idle
+0625,Bisharp,portrait/0625/Normal.png,Emmuffin,sprite/0625/,Walk Sleep Idle Hop Eat,Emmuffin,Include,Idle
+0626,Bouffalant,portrait/0626/Normal.png,mucrush,,,,No sheet,PokeAPI front
+0627,Rufflet,portrait/0627/Normal.png,Emmuffin / Ichor,sprite/0627/,Walk Sleep Idle Hop Eat,baronessfaron / ◥θ┴θ◤,Include,Idle
+0628,Braviary,portrait/0628/Normal.png,Noo,sprite/0628/,Walk Sleep Idle Hop,Caitemis,Include,Idle
+0629,Vullaby,portrait/0629/Normal.png,Emmuffin,sprite/0629/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0630,Mandibuzz,portrait/0630/Normal.png,Emmuffin,sprite/0630/,Walk Sleep Idle Hop,powercristal,Include,Idle
+0631,Heatmor,portrait/0631/Normal.png,baronessfaron,sprite/0631/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0632,Durant,portrait/0632/Normal.png,baronessfaron,sprite/0632/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0633,Deino,portrait/0633/Normal.png,mucrush / Caitemis,sprite/0633/,Walk Sleep Idle Hop Eat,Jhony-Rex / Emboarger / Uni,Include,Idle
+0634,Zweilous,portrait/0634/Normal.png,Emmuffin,sprite/0634/,Walk Sleep Idle Hop,Pink_no_tori / baronessfaron,Include,Idle
+0635,Hydreigon,portrait/0635/Normal.png,baronessfaron / JustAGunk / RaccoonThePestic,sprite/0635/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0636,Larvesta,portrait/0636/Normal.png,baronessfaron,sprite/0636/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0637,Volcarona,portrait/0637/Normal.png,G〜 / Deeshura,sprite/0637/,Walk Sleep Idle Hop,powercristal / pi3.14 / Soulja,Include,Idle
+0638,Cobalion,portrait/0638/Normal.png,Deeshura,sprite/0638/,Walk Sleep Idle Hop,powercristal / Noo / Deeshura,Include,Idle
+0639,Terrakion,portrait/0639/Normal.png,Noo / G〜,sprite/0639/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0640,Virizion,portrait/0640/Normal.png,baronessfaron,sprite/0640/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0641,Tornadus,portrait/0641/Normal.png,G〜,sprite/0641/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0642,Thundurus,portrait/0642/Normal.png,G〜,sprite/0642/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0643,Reshiram,portrait/0643/Normal.png,Emmuffin,sprite/0643/,Walk Sleep Idle Hop Eat,Top_Kec,Include,Idle
+0644,Zekrom,portrait/0644/Normal.png,baronessfaron,sprite/0644/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0645,Landorus,portrait/0645/Normal.png,G〜,sprite/0645/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0646,Kyurem,portrait/0646/Normal.png,Noo,sprite/0646/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0647,Keldeo,portrait/0647/Normal.png,<@!557599571170033664> / Ichor / Fingernails,sprite/0647/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0648,Meloetta,portrait/0648/Normal.png,Deleca7755 / SkeleSpider / Ariakyu,sprite/0648/,Walk Sleep Idle Hop Eat,baronessfaron / Ariakyu,Include,Idle
+0649,Genesect,portrait/0649/Normal.png,chime,sprite/0649/,Walk Sleep Idle Hop,Emboarger,Include,Idle
+0650,Chespin,portrait/0650/Normal.png,Noo / Emmuffin,sprite/0650/,Walk Sleep Idle Hop Eat,Emmuffin / G〜,Include,Idle
+0651,Quilladin,portrait/0651/Normal.png,baronessfaron / JustAGunk,sprite/0651/,Walk Sleep Idle Hop,◥θ┴θ◤ / baronessfaron / Soulja,Include,Idle
+0652,Chesnaught,portrait/0652/Normal.png,Soulja,sprite/0652/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0653,Fennekin,portrait/0653/Normal.png,G〜,sprite/0653/,Walk Sleep Idle Hop Eat,Smalusion / Emmuffin,Include,Idle
+0654,Braixen,portrait/0654/Normal.png,Emmuffin,sprite/0654/,Walk Sleep Idle Hop Eat,Emmuffin / baronessfaron,Include,Idle
+0655,Delphox,portrait/0655/Normal.png,Emmuffin,sprite/0655/,Walk Sleep Idle Hop,Jhony-Rex / Emmuffin,Include,Idle
+0656,Froakie,portrait/0656/Normal.png,Emmuffin / G〜 / Cloudy / ◥θ┴θ◤ / baronessfaron,sprite/0656/,Walk Sleep Idle Hop Eat,Emmuffin,Include,Idle
+0657,Frogadier,portrait/0657/Normal.png,baronessfaron / ◥θ┴θ◤ / NOLASMOR / JustAGunk,sprite/0657/,Walk Sleep Idle Hop,Caitemis,Include,Idle
+0658,Greninja,portrait/0658/Normal.png,Emmuffin,sprite/0658/,Walk Sleep Idle Hop,Jhony-Rex / Soulja,Include,Idle
+0659,Bunnelby,portrait/0659/Normal.png,baronessfaron,sprite/0659/,Walk Sleep Idle Hop,pi3.14 / baronessfaron,Include,Idle
+0660,Diggersby,portrait/0660/Normal.png,Aviivix / Morei,sprite/0660/,Walk Sleep Idle Hop,pi3.14 / Soulja,Include,Idle
+0661,Fletchling,portrait/0661/Normal.png,Emmuffin,sprite/0661/,Walk Sleep Idle Hop,Axcel,Include,Idle
+0662,Fletchinder,portrait/0662/Normal.png,Chesyon / Soulja / Emmuffin,sprite/0662/,Walk Sleep Idle Hop Eat,Emmuffin / Soulja,Include,Idle
+0663,Talonflame,portrait/0663/Normal.png,G〜,sprite/0663/,Walk Sleep Idle Hop,Michael12 / Soulja / Emmuffin,Include,Idle
+0664,Scatterbug,portrait/0664/Normal.png,G〜,sprite/0664/,Walk Sleep Idle Hop,Riodise / baronessfaron,Include,Idle
+0665,Spewpa,portrait/0665/Normal.png,Emmuffin,sprite/0665/,Walk Sleep Idle Hop,Emmuffin / baronessfaron,Include,Idle
+0666,Vivillon,portrait/0666/Normal.png,Emmuffin,sprite/0666/,Walk Sleep Idle Hop Eat,Emmuffin,Include,Idle
+0667,Litleo,portrait/0667/Normal.png,G〜,sprite/0667/,Walk Sleep Idle Hop Eat,Caitemis,Include,Idle
+0668,Pyroar,portrait/0668/Normal.png,G〜,sprite/0668/0000/0000/0002/,Walk Idle,baronessfaron / ZoroarkDX,Include,Idle
+0669,Flabébé,portrait/0669/Normal.png,baronessfaron,sprite/0669/,Walk Sleep Idle Hop Eat,baronessfaron,Include,Idle
+0670,Floette,portrait/0670/Normal.png,baronessfaron,sprite/0670/,Walk Sleep Idle Hop Eat,baronessfaron,Include,Idle
+0671,Florges,portrait/0671/Normal.png,baronessfaron / Emmuffin,sprite/0671/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0672,Skiddo,portrait/0672/Normal.png,Emmuffin / TawnySoup,sprite/0672/,Walk Sleep Idle Hop Eat,TawnySoup,Include,Idle
+0673,Gogoat,portrait/0673/Normal.png,G〜,sprite/0673/,Walk Sleep Idle Hop,JFain,Include,Idle
+0674,Pancham,portrait/0674/Normal.png,Emmuffin,sprite/0674/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0675,Pangoro,portrait/0675/Normal.png,Emmuffin / baronessfaron / Soulja,sprite/0675/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0676,Furfrou,portrait/0676/Normal.png,Aviivix / deltaflare / ◥θ┴θ◤ / NeonCityRain,sprite/0676/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0677,Espurr,portrait/0677/Normal.png,baronessfaron,sprite/0677/,Walk Sleep Idle Hop Eat,NeroIntruder,Include,Idle
+0678,Meowstic,portrait/0678/Normal.png,Emmuffin,sprite/0678/,Walk Sleep Idle Hop Eat,NeroIntruder / Emmuffin,Include,Idle
+0679,Honedge,portrait/0679/Normal.png,G〜 / Emmuffin,sprite/0679/,Walk Sleep Idle Hop Eat,Emmuffin,Include,Idle
+0680,Doublade,portrait/0680/Normal.png,baronessfaron,sprite/0680/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0681,Aegislash,portrait/0681/Normal.png,baronessfaron / Emmuffin,sprite/0681/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0682,Spritzee,portrait/0682/Normal.png,baronessfaron / Caitemis,sprite/0682/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0683,Aromatisse,portrait/0683/Normal.png,baronessfaron,sprite/0683/,Idle,baronessfaron / stressparticles,Include,Idle
+0684,Swirlix,portrait/0684/Normal.png,baronessfaron / mixy:3,sprite/0684/,Walk Sleep Idle Hop Eat,mixy:3,Include,Idle
+0685,Slurpuff,portrait/0685/Normal.png,mixy:3,sprite/0685/,Walk Sleep Idle Hop,mixy:3,Include,Idle
+0686,Inkay,portrait/0686/Normal.png,Aviivix / NOLASMOR,sprite/0686/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0687,Malamar,portrait/0687/Normal.png,baronessfaron,sprite/0687/,Walk Sleep Idle Hop,Soulja / pi3.14 / JFain,Include,Idle
+0688,Binacle,portrait/0688/Normal.png,baronessfaron,sprite/0688/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0689,Barbaracle,portrait/0689/Normal.png,G〜 / Soulja,sprite/0689/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0690,Skrelp,portrait/0690/Normal.png,baronessfaron / brookriver,sprite/0690/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0691,Dragalge,portrait/0691/Normal.png,baronessfaron,sprite/0691/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0692,Clauncher,portrait/0692/Normal.png,baronessfaron,sprite/0692/,Walk Sleep Idle Hop,Jhony-Rex / baronessfaron,Include,Idle
+0693,Clawitzer,portrait/0693/Normal.png,baronessfaron / TDLoriat,sprite/0693/,Walk Sleep Idle Hop,Pink_no_tori / baronessfaron,Include,Idle
+0694,Helioptile,portrait/0694/Normal.png,Noo,sprite/0694/,Walk Sleep Idle Hop Eat,Emmuffin / Leif,Include,Idle
+0695,Heliolisk,portrait/0695/Normal.png,Emmuffin,sprite/0695/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0696,Tyrunt,portrait/0696/Normal.png,NeroIntruder,sprite/0696/,Walk Sleep Idle Hop,NeroIntruder / baronessfaron / Tainted#3886,Include,Idle
+0697,Tyrantrum,portrait/0697/Normal.png,NeroIntruder / Soulja,sprite/0697/,Walk Sleep Idle Hop,Soulja / Jhony-Rex,Include,Idle
+0698,Amaura,portrait/0698/Normal.png,Emmuffin,sprite/0698/,Walk Sleep Idle Hop Eat,Emmuffin,Include,Idle
+0699,Aurorus,portrait/0699/Normal.png,Emmuffin,sprite/0699/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0700,Sylveon,portrait/0700/Normal.png,Emmuffin / MilesFarber / <@!727245570191786085> / NeonCityRain,sprite/0700/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0701,Hawlucha,portrait/0701/Normal.png,Soulja,sprite/0701/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0702,Dedenne,portrait/0702/Normal.png,Emmuffin / Top_Kec,sprite/0702/,Walk Sleep Idle Hop,Inv3rse / baronessfaron,Include,Idle
+0703,Carbink,portrait/0703/Normal.png,baronessfaron / G〜 / Emmuffin / Luca,sprite/0703/,Walk Sleep Idle Hop,Caitemis,Include,Idle
+0704,Goomy,portrait/0704/Normal.png,RacieB,sprite/0704/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0705,Sliggoo,portrait/0705/Normal.png,baronessfaron,sprite/0705/,Walk Sleep Idle Hop,NeroIntruder / Emmuffin,Include,Idle
+0706,Goodra,portrait/0706/Normal.png,baronessfaron,sprite/0706/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0707,Klefki,portrait/0707/Normal.png,baronessfaron / ◥θ┴θ◤,sprite/0707/,Walk Sleep Idle Hop,◥θ┴θ◤ / Emmuffin,Include,Idle
+0708,Phantump,portrait/0708/Normal.png,baronessfaron / <@!218959749276893184>,sprite/0708/,Walk Sleep Idle Hop,Emmuffin / ShyStarryRain,Include,Idle
+0709,Trevenant,portrait/0709/Normal.png,baronessfaron,sprite/0709/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0710,Pumpkaboo,portrait/0710/Normal.png,baronessfaron / G〜,sprite/0710/,Walk Sleep Idle Hop Eat,baronessfaron,Include,Idle
+0711,Gourgeist,portrait/0711/Normal.png,baronessfaron / Soulja / Emmuffin,sprite/0711/,Walk Sleep Idle Hop,JFain / baronessfaron,Include,Idle
+0712,Bergmite,portrait/0712/Normal.png,Noivern / <ElGian>,sprite/0712/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0713,Avalugg,portrait/0713/Normal.png,Noivern,sprite/0713/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0714,Noibat,portrait/0714/Normal.png,Noivern / Azifel / Caitemis,sprite/0714/,Walk Sleep Idle Hop Eat,JFain / Emboarger / G〜 / baronessfaron,Include,Idle
+0715,Noivern,portrait/0715/Normal.png,Noivern / TawnySoup / G〜,sprite/0715/,Walk Sleep Idle Hop,Soulja / Top_Kec,Include,Idle
+0716,Xerneas,portrait/0716/Normal.png,baronessfaron / ◥θ┴θ◤,sprite/0716/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0717,Yveltal,portrait/0717/Normal.png,Top_Kec,sprite/0717/,Walk Sleep Idle Hop,Deleca7755 / Top_Kec,Include,Idle
+0718,Zygarde,portrait/0718/Normal.png,Noo,sprite/0718/,Walk Sleep Idle Hop,Soulja / Jhony-Rex / Emmuffin / Deeshura / DeltaL,Include,Idle
+0719,Diancie,portrait/0719/Normal.png,baronessfaron,sprite/0719/,Walk Sleep Idle Hop Eat,Emmuffin,Include,Idle
+0720,Hoopa,portrait/0720/Normal.png,programmedsleepstate,sprite/0720/,Walk Sleep Idle Hop,programmedsleepstate,Include,Idle
+0721,Volcanion,portrait/0721/Normal.png,Top_Kec,sprite/0721/,Walk Sleep Idle Hop,Dejais,Include,Idle
+0722,Rowlet,portrait/0722/Normal.png,Emmuffin,sprite/0722/,Walk Sleep Idle Hop Eat,Reimu\_needs\_$$$ / Emmuffin,Include,Idle
+0723,Dartrix,portrait/0723/Normal.png,◥θ┴θ◤ / JustAGunk,sprite/0723/,Walk Sleep Idle Hop,Reimu\_needs\_$$$,Include,Idle
+0724,Decidueye,portrait/0724/Normal.png,baronessfaron / Top_Kec,sprite/0724/,Walk Sleep Idle Hop,Reimu\_needs\_$$$ / Audino,Include,Idle
+0725,Litten,portrait/0725/Normal.png,Emmuffin,sprite/0725/,Walk Sleep Idle Hop Eat,Top_Kec,Include,Idle
+0726,Torracat,portrait/0726/Normal.png,baronessfaron,sprite/0726/,Walk Sleep Idle Hop,baronessfaron / ◥θ┴θ◤ / Kawaiitron,Include,Idle
+0727,Incineroar,portrait/0727/Normal.png,baronessfaron,sprite/0727/,Walk Sleep Idle Hop Eat,avalancheman / G〜 / mixy:3 / JFain,Include,Idle
+0728,Popplio,portrait/0728/Normal.png,Fable / ◥θ┴θ◤ / Emmuffin,sprite/0728/,Walk Sleep Idle Hop Eat,◥θ┴θ◤ / JFain,Include,Idle
+0729,Brionne,portrait/0729/Normal.png,baronessfaron / Top_Kec,sprite/0729/,Walk Sleep Idle Hop,◥θ┴θ◤ / baronessfaron,Include,Idle
+0730,Primarina,portrait/0730/Normal.png,<@!225139021079117824> / ◥θ┴θ◤ / baronessfaron,sprite/0730/,Walk Sleep Idle Hop,baronessfaron / ◥θ┴θ◤ / JFain,Include,Idle
+0731,Pikipek,portrait/0731/Normal.png,Aviivix / Morei / NOLASMOR,sprite/0731/,Walk Sleep Idle Hop,FlowerSnek,Include,Idle
+0732,Trumbeak,portrait/0732/Normal.png,Emmuffin,,,,No sheet,PokeAPI front
+0733,Toucannon,portrait/0733/Normal.png,G〜,sprite/0733/,Idle,G〜,Include,Idle
+0734,Yungoos,portrait/0734/Normal.png,Emmuffin,sprite/0734/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0735,Gumshoos,portrait/0735/Normal.png,baronessfaron / Soulja,,,,No sheet,PokeAPI front
+0736,Grubbin,portrait/0736/Normal.png,JFain,sprite/0736/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0737,Charjabug,portrait/0737/Normal.png,Deeshura,sprite/0737/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0738,Vikavolt,portrait/0738/Normal.png,baronessfaron,sprite/0738/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0739,Crabrawler,portrait/0739/Normal.png,Emmuffin,sprite/0739/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0740,Crabominable,portrait/0740/Normal.png,Emmuffin / Soulja,sprite/0740/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0741,Oricorio,portrait/0741/Normal.png,Emmuffin / Top_Kec,sprite/0741/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0742,Cutiefly,portrait/0742/Normal.png,baronessfaron / NOLASMOR,sprite/0742/,Walk Sleep Idle Hop Eat,baronessfaron / Mitsubachi / Emmuffin,Include,Idle
+0743,Ribombee,portrait/0743/Normal.png,Emmuffin,sprite/0743/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0744,Rockruff,portrait/0744/Normal.png,Emmuffin,sprite/0744/,Walk Sleep Idle Hop Eat,baronessfaron,Include,Idle
+0745,Lycanroc,portrait/0745/Normal.png,Emmuffin,sprite/0745/,Walk Sleep Idle Hop Eat,baronessfaron / Emmuffin / JFain,Include,Idle
+0746,Wishiwashi,portrait/0746/Normal.png,chime,sprite/0746/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0747,Mareanie,portrait/0747/Normal.png,Aviivix / baronessfaron,sprite/0747/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0748,Toxapex,portrait/0748/Normal.png,G〜,sprite/0748/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0749,Mudbray,portrait/0749/Normal.png,bwappi,sprite/0749/,Walk Sleep Idle Hop,Ichor / bwappi,Include,Idle
+0750,Mudsdale,portrait/0750/Normal.png,bwappi,sprite/0750/,Walk Sleep Idle Hop,bwappi,Include,Idle
+0751,Dewpider,portrait/0751/Normal.png,Soulja,sprite/0751/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0752,Araquanid,portrait/0752/Normal.png,Soulja,sprite/0752/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0753,Fomantis,portrait/0753/Normal.png,Aviivix / Emmuffin,sprite/0753/,Walk Sleep Idle Hop Eat,Emmuffin,Include,Idle
+0754,Lurantis,portrait/0754/Normal.png,Emmuffin,sprite/0754/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0755,Morelull,portrait/0755/Normal.png,Emmuffin,sprite/0755/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0756,Shiinotic,portrait/0756/Normal.png,Emmuffin,,,,No sheet,PokeAPI front
+0757,Salandit,portrait/0757/Normal.png,baronessfaron,sprite/0757/,Walk Sleep Idle Hop Eat,baronessfaron / Soulja,Include,Idle
+0758,Salazzle,portrait/0758/Normal.png,baronessfaron,sprite/0758/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0759,Stufful,portrait/0759/Normal.png,baronessfaron / G〜,sprite/0759/,Walk Sleep Idle Hop,JFain,Include,Idle
+0760,Bewear,portrait/0760/Normal.png,baronessfaron,sprite/0760/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0761,Bounsweet,portrait/0761/Normal.png,baronessfaron / NOLASMOR,sprite/0761/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0762,Steenee,portrait/0762/Normal.png,JFain / Morei / G〜,sprite/0762/,Walk Sleep Idle Hop Eat,JFain,Include,Idle
+0763,Tsareena,portrait/0763/Normal.png,baronessfaron,sprite/0763/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0764,Comfey,portrait/0764/Normal.png,Emmuffin / baronessfaron / G〜,sprite/0764/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0765,Oranguru,portrait/0765/Normal.png,gromchurch / Top_Kec,,,,No sheet,PokeAPI front
+0766,Passimian,portrait/0766/Normal.png,G〜,sprite/0766/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0767,Wimpod,portrait/0767/Normal.png,Soulja,sprite/0767/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0768,Golisopod,portrait/0768/Normal.png,Deleca7755 / Soulja,sprite/0768/,Walk Sleep Idle Hop,Soulja / Michael12,Include,Idle
+0769,Sandygast,portrait/0769/Normal.png,JFain / Emmuffin,sprite/0769/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0770,Palossand,portrait/0770/Normal.png,Emmuffin,sprite/0770/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0771,Pyukumuku,portrait/0771/Normal.png,Soulja,sprite/0771/,Walk Sleep Idle Hop,G〜 / Soulja,Include,Idle
+0772,Type: Null,portrait/0772/Normal.png,baronessfaron,sprite/0772/,Walk Sleep Idle Hop Eat,Top_Kec,Include,Idle
+0773,Silvally,portrait/0773/Normal.png,Emmuffin,sprite/0773/,Walk Sleep Idle Hop Eat,Top_Kec,Include,Idle
+0774,Minior,portrait/0774/Normal.png,baronessfaron,sprite/0774/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0775,Komala,portrait/0775/Normal.png,Top_Kec,sprite/0775/,Walk Sleep Idle Hop Eat,Emmuffin,Include,Idle
+0776,Turtonator,portrait/0776/Normal.png,TawnySoup,sprite/0776/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0777,Togedemaru,portrait/0777/Normal.png,Emmuffin,sprite/0777/,Walk Sleep Idle Hop Eat,Emmuffin,Include,Idle
+0778,Mimikyu,portrait/0778/Normal.png,Emmuffin,sprite/0778/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0779,Bruxish,portrait/0779/Normal.png,baronessfaron,sprite/0779/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0780,Drampa,portrait/0780/Normal.png,baronessfaron / Soulja,sprite/0780/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0781,Dhelmise,portrait/0781/Normal.png,Emmuffin,sprite/0781/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0782,Jangmo-o,portrait/0782/Normal.png,baronessfaron,sprite/0782/,Walk Sleep Idle Hop Eat,Top_Kec / Soulja,Include,Idle
+0783,Hakamo-o,portrait/0783/Normal.png,G〜,sprite/0783/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0784,Kommo-o,portrait/0784/Normal.png,Emmuffin / Soulja,sprite/0784/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0785,Tapu Koko,portrait/0785/Normal.png,baronessfaron,sprite/0785/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0786,Tapu Lele,portrait/0786/Normal.png,baronessfaron,sprite/0786/,Walk Sleep Idle Hop Eat,baronessfaron,Include,Idle
+0787,Tapu Bulu,portrait/0787/Normal.png,baronessfaron,sprite/0787/,Walk Sleep Idle Hop,JFain,Include,Idle
+0788,Tapu Fini,portrait/0788/Normal.png,baronessfaron,sprite/0788/,Walk Sleep Idle Hop,JFain / baronessfaron,Include,Idle
+0789,Cosmog,portrait/0789/Normal.png,XxWindpawxX / Emboarger / G〜,sprite/0789/,Walk Sleep Idle Hop,Emboarger / Yari,Include,Idle
+0790,Cosmoem,portrait/0790/Normal.png,Emboarger,sprite/0790/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0791,Solgaleo,portrait/0791/Normal.png,0palite / Emboarger / G〜,sprite/0791/,Walk Sleep Idle Hop,nataniel-sama,Include,Idle
+0792,Lunala,portrait/0792/Normal.png,Deeshura,sprite/0792/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0793,Nihilego,portrait/0793/Normal.png,gromchurch / Noivern / Emboarger,sprite/0793/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0794,Buzzwole,portrait/0794/Normal.png,Soulja,sprite/0794/,Walk Sleep Idle Hop,Top_Kec / Soulja,Include,Idle
+0795,Pheromosa,portrait/0795/Normal.png,baronessfaron,sprite/0795/,Walk Sleep Idle Hop,baronessfaron / Emmuffin,Include,Idle
+0796,Xurkitree,portrait/0796/Normal.png,Emmuffin / Top_Kec,sprite/0796/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0797,Celesteela,portrait/0797/Normal.png,baronessfaron,sprite/0797/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0798,Kartana,portrait/0798/Normal.png,JFain / Emboarger,sprite/0798/,Walk Sleep Idle Hop,Top_Kec / Soulja,Include,Idle
+0799,Guzzlord,portrait/0799/Normal.png,Emboarger,sprite/0799/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0800,Necrozma,portrait/0800/Normal.png,0palite / Emboarger / baronessfaron,sprite/0800/,Walk Sleep Idle Hop,Jhony-Rex / Top_Kec / Deeshura,Include,Idle
+0801,Magearna,portrait/0801/Normal.png,baronessfaron,sprite/0801/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0802,Marshadow,portrait/0802/Normal.png,Top_Kec,sprite/0802/,Walk Sleep Idle Hop Eat,Dejais,Include,Idle
+0803,Poipole,portrait/0803/Normal.png,XxWindpawxX / Emboarger,sprite/0803/,Walk Sleep Idle Hop,Emboarger,Include,Idle
+0804,Naganadel,portrait/0804/Normal.png,Emboarger,sprite/0804/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0805,Stakataka,portrait/0805/Normal.png,Emboarger / Top_Kec,sprite/0805/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0806,Blacephalon,portrait/0806/Normal.png,Emboarger,sprite/0806/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0807,Zeraora,portrait/0807/Normal.png,Emmuffin / Top_Kec,sprite/0807/,Walk Sleep Idle Hop,Emmuffin / Caitemis,Include,Idle
+0808,Meltan,portrait/0808/Normal.png,G〜,sprite/0808/,Walk Sleep Idle Hop,FlowerSnek,Include,Idle
+0809,Melmetal,portrait/0809/Normal.png,G〜,sprite/0809/,Walk Sleep Idle Hop,Jhony-Rex / DeltaL / Soulja,Include,Idle
+0810,Grookey,portrait/0810/Normal.png,G〜 / JustAGunk,sprite/0810/,Walk Sleep Idle Hop Eat,bwappi / JFain,Include,Idle
+0811,Thwackey,portrait/0811/Normal.png,Emmuffin / JustAGunk,sprite/0811/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0812,Rillaboom,portrait/0812/Normal.png,G〜 / JustAGunk,sprite/0812/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0813,Scorbunny,portrait/0813/Normal.png,NeroIntruder / Emmuffin,sprite/0813/,Walk Sleep Idle Hop Eat,NeroIntruder / Emmuffin,Include,Idle
+0814,Raboot,portrait/0814/Normal.png,NeroIntruder / Emmuffin,sprite/0814/,Walk Sleep Idle Hop Eat,Emmuffin,Include,Idle
+0815,Cinderace,portrait/0815/Normal.png,Emmuffin,sprite/0815/,Walk Sleep Idle Hop,NeroIntruder,Include,Idle
+0816,Sobble,portrait/0816/Normal.png,Emmuffin / G〜,sprite/0816/,Walk Sleep Idle Hop Eat,JFain / G〜 / baronessfaron,Include,Idle
+0817,Drizzile,portrait/0817/Normal.png,Emmuffin,sprite/0817/,Walk Sleep Idle Hop,JFain,Include,Idle
+0818,Inteleon,portrait/0818/Normal.png,Emmuffin / TawnySoup,sprite/0818/,Walk Sleep Idle Hop,TawnySoup,Include,Idle
+0819,Skwovet,portrait/0819/Normal.png,G〜,sprite/0819/,Walk Sleep Idle Hop,Jhony-Rex / Soulja,Include,Idle
+0820,Greedent,portrait/0820/Normal.png,G〜,sprite/0820/,Walk Sleep Idle Hop,Jhony-Rex / Soulja,Include,Idle
+0821,Rookidee,portrait/0821/Normal.png,G〜 / Cloudy,sprite/0821/,Walk Sleep Idle Hop,Michael12 / Soulja / Caitemis,Include,Idle
+0822,Corvisquire,portrait/0822/Normal.png,Emmuffin,sprite/0822/,Walk Sleep Idle Hop Eat,Emmuffin,Include,Idle
+0823,Corviknight,portrait/0823/Normal.png,EzerArt / Soulja,sprite/0823/,Walk Sleep Idle Hop,nataniel-sama / ◥θ┴θ◤ / G〜 / Soulja,Include,Idle
+0824,Blipbug,portrait/0824/Normal.png,Emmuffin,sprite/0824/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0825,Dottler,portrait/0825/Normal.png,Emmuffin,sprite/0825/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0826,Orbeetle,portrait/0826/Normal.png,baronessfaron,sprite/0826/,Walk Sleep Idle Hop,Jhony-Rex / Soulja,Include,Idle
+0827,Nickit,portrait/0827/Normal.png,Top_Kec,sprite/0827/,Walk Sleep Idle Hop Eat,Top_Kec,Include,Idle
+0828,Thievul,portrait/0828/Normal.png,Emmuffin,sprite/0828/,Walk Sleep Idle Hop,Smalusion,Include,Idle
+0829,Gossifleur,portrait/0829/Normal.png,Emmuffin / baronessfaron,sprite/0829/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0830,Eldegoss,portrait/0830/Normal.png,EzerArt / Emmuffin / Soulja,sprite/0830/,Walk Sleep Idle Hop,Top_Kec / Emmuffin,Include,Idle
+0831,Wooloo,portrait/0831/Normal.png,Emmuffin,sprite/0831/,Walk Sleep Idle Hop Eat,Emmuffin / JFain,Include,Idle
+0832,Dubwool,portrait/0832/Normal.png,G〜 / Emmuffin,sprite/0832/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0833,Chewtle,portrait/0833/Normal.png,EzerArt / Emmuffin,sprite/0833/,Walk Sleep Idle Hop,nataniel-sama / Emmuffin / Soulja,Include,Idle
+0834,Drednaw,portrait/0834/Normal.png,EzerArt / Emmuffin,sprite/0834/,Walk Sleep Idle Hop,nataniel-sama / Soulja,Include,Idle
+0835,Yamper,portrait/0835/Normal.png,RelicCipher,sprite/0835/,Walk Sleep Idle Hop Eat,RelicCipher / baronessfaron / Emmuffin,Include,Idle
+0836,Boltund,portrait/0836/Normal.png,Emmuffin / Estelarists,sprite/0836/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0837,Rolycoly,portrait/0837/Normal.png,<@!319728945920475137>,sprite/0837/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0838,Carkol,portrait/0838/Normal.png,Emmuffin,sprite/0838/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0839,Coalossal,portrait/0839/Normal.png,Emmuffin,,,,No sheet,PokeAPI front
+0840,Applin,portrait/0840/Normal.png,Emmuffin,sprite/0840/,Walk Sleep Idle Hop Eat,Emmuffin,Include,Idle
+0841,Flapple,portrait/0841/Normal.png,EzerArt / Emboarger / HopeBurnsBright2008,sprite/0841/,Walk Sleep Idle Hop,JFain / Emmuffin,Include,Idle
+0842,Appletun,portrait/0842/Normal.png,Emmuffin,sprite/0842/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0843,Silicobra,portrait/0843/Normal.png,Jelly / NikolaP / NeonCityRain,sprite/0843/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0844,Sandaconda,portrait/0844/Normal.png,baronessfaron / Soulja,sprite/0844/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0845,Cramorant,portrait/0845/Normal.png,G〜,sprite/0845/,Walk Sleep Idle Hop,G〜 / Emmuffin / Top_Kec,Include,Idle
+0846,Arrokuda,portrait/0846/Normal.png,Caitemis,sprite/0846/,Walk Sleep Idle Hop,Jhony-Rex / Noo / Caitemis,Include,Idle
+0847,Barraskewda,portrait/0847/Normal.png,baronessfaron,sprite/0847/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0848,Toxel,portrait/0848/Normal.png,EzerArt / Emmuffin,sprite/0848/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0849,Toxtricity,portrait/0849/Normal.png,Emmuffin,sprite/0849/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0850,Sizzlipede,portrait/0850/Normal.png,Emmuffin,sprite/0850/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0851,Centiskorch,portrait/0851/Normal.png,baronessfaron,sprite/0851/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0852,Clobbopus,portrait/0852/Normal.png,Emmuffin,sprite/0852/,Walk Sleep Idle Hop Eat,Emmuffin / Uni,Include,Idle
+0853,Grapploct,portrait/0853/Normal.png,Soulja,sprite/0853/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0854,Sinistea,portrait/0854/Normal.png,JFain / EzerArt / ShyStarryRain / baronessfaron,sprite/0854/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0855,Polteageist,portrait/0855/Normal.png,EzerArt / Emmuffin,sprite/0855/,Walk Sleep Idle Hop,JFain,Include,Idle
+0856,Hatenna,portrait/0856/Normal.png,Waffluffe / baronessfaron / EzerArt,sprite/0856/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0857,Hattrem,portrait/0857/Normal.png,baronessfaron,sprite/0857/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0858,Hatterene,portrait/0858/Normal.png,baronessfaron,sprite/0858/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0859,Impidimp,portrait/0859/Normal.png,Emmuffin,sprite/0859/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0860,Morgrem,portrait/0860/Normal.png,baronessfaron,sprite/0860/,Walk Sleep Idle Hop,JFain / Soulja,Include,Idle
+0861,Grimmsnarl,portrait/0861/Normal.png,G〜,sprite/0861/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0862,Obstagoon,portrait/0862/Normal.png,baronessfaron,sprite/0862/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0863,Perrserker,portrait/0863/Normal.png,baronessfaron,sprite/0863/,Walk Sleep Idle Hop,Johanne2,Include,Idle
+0864,Cursola,portrait/0864/Normal.png,Emmuffin,sprite/0864/,Walk Sleep Idle Hop,JFain,Include,Idle
+0865,Sirfetch’d,portrait/0865/Normal.png,baronessfaron,sprite/0865/,Walk Idle,baronessfaron,Include,Idle
+0866,Mr. Rime,portrait/0866/Normal.png,G〜,,,,No sheet,PokeAPI front
+0867,Runerigus,portrait/0867/Normal.png,baronessfaron / Soulja,sprite/0867/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0868,Milcery,portrait/0868/Normal.png,mixy:3 / Emmuffin,sprite/0868/,Walk Sleep Idle Hop,Riodise,Include,Idle
+0869,Alcremie,portrait/0869/Normal.png,Emmuffin,sprite/0869/,Walk Sleep Idle Hop Eat,Emmuffin,Include,Idle
+0870,Falinks,portrait/0870/Normal.png,Emmuffin,sprite/0870/0002/,Walk Sleep Idle Hop,◥θ┴θ◤,Include,Idle
+0871,Pincurchin,portrait/0871/Normal.png,Emmuffin,sprite/0871/,Walk Sleep Idle Hop,Michael12 / Shadowcrafts,Include,Idle
+0872,Snom,portrait/0872/Normal.png,Jelly / ◥θ┴θ◤,sprite/0872/,Walk Sleep Idle Hop,JFain / ◥θ┴θ◤,Include,Idle
+0873,Frosmoth,portrait/0873/Normal.png,Emmuffin,sprite/0873/,Walk Sleep Idle Hop,Jhony-Rex / Caitemis / Emmuffin,Include,Idle
+0874,Stonjourner,portrait/0874/Normal.png,Emmuffin,sprite/0874/,Walk Idle,baronessfaron / Emmuffin,Include,Idle
+0875,Eiscue,portrait/0875/Normal.png,baronessfaron,sprite/0875/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0876,Indeedee,portrait/0876/Normal.png,Emmuffin,sprite/0876/,Walk Sleep Idle Hop,JFain,Include,Idle
+0877,Morpeko,portrait/0877/Normal.png,Emmuffin,sprite/0877/,Walk Sleep Idle Hop,Emmuffin / Uni,Include,Idle
+0878,Cufant,portrait/0878/Normal.png,Estelarists,sprite/0878/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0879,Copperajah,portrait/0879/Normal.png,EzerArt / Emboarger,sprite/0879/,Walk Idle,nataniel-sama / Emmuffin,Include,Idle
+0880,Dracozolt,portrait/0880/Normal.png,Emmuffin,sprite/0880/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0881,Arctozolt,portrait/0881/Normal.png,Soulja,sprite/0881/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0882,Dracovish,portrait/0882/Normal.png,Emmuffin,sprite/0882/,Walk Sleep Idle Hop,baronessfaron / JFain,Include,Idle
+0883,Arctovish,portrait/0883/Normal.png,Soulja,sprite/0883/,Walk Idle,Soulja,Include,Idle
+0884,Duraludon,portrait/0884/Normal.png,EzerArt / Emboarger / Soulja,sprite/0884/,Walk Sleep Idle Hop Eat,Soulja,Include,Idle
+0885,Dreepy,portrait/0885/Normal.png,G〜 / Deeshura / NOLASMOR / Top_Kec,sprite/0885/,Walk Sleep Idle Hop,Jhony-Rex / Caitemis,Include,Idle
+0886,Drakloak,portrait/0886/Normal.png,Emmuffin,sprite/0886/,Walk Sleep Idle Hop,Jhony-Rex / Caitemis,Include,Idle
+0887,Dragapult,portrait/0887/Normal.png,Emmuffin,sprite/0887/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0888,Zacian,portrait/0888/Normal.png,Emmuffin / Soulja,sprite/0888/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0889,Zamazenta,portrait/0889/Normal.png,G〜,sprite/0889/,Walk Sleep Idle Hop,FerMrack / DeltaL,Include,Idle
+0890,Eternatus,portrait/0890/Normal.png,Soulja,sprite/0890/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0891,Kubfu,portrait/0891/Normal.png,JustAGunk,sprite/0891/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0892,Urshifu,portrait/0892/Normal.png,Emmuffin / Top_Kec,sprite/0892/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0893,Zarude,portrait/0893/Normal.png,G〜 / Soulja,,,,No sheet,PokeAPI front
+0894,Regieleki,portrait/0894/Normal.png,EzerArt / CamusZekeSirius,sprite/0894/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0895,Regidrago,portrait/0895/Normal.png,EzerArt / CamusZekeSirius,sprite/0895/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0896,Glastrier,portrait/0896/Normal.png,baronessfaron,sprite/0896/,Walk Sleep Idle Hop,JFain,Include,Idle
+0897,Spectrier,portrait/0897/Normal.png,Emmuffin / baronessfaron,sprite/0897/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0898,Calyrex,portrait/0898/Normal.png,EzerArt / ◥θ┴θ◤ / G〜,sprite/0898/,Walk Sleep Idle Hop,FerMrack / DeltaL,Include,Idle
+0899,Wyrdeer,portrait/0899/Normal.png,G〜,sprite/0899/,Walk Sleep Idle Hop,VOID,Include,Idle
+0900,Kleavor,portrait/0900/Normal.png,Soulja,sprite/0900/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0901,Ursaluna,portrait/0901/Normal.png,G〜,sprite/0901/,Walk Sleep Idle Hop,Emmuffin / baronessfaron,Include,Idle
+0902,Basculegion,portrait/0902/Normal.png,G〜,sprite/0902/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0903,Sneasler,portrait/0903/Normal.png,Emmuffin / baronessfaron,sprite/0903/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0904,Overqwil,portrait/0904/Normal.png,Novie / G〜,sprite/0904/,Walk Sleep Idle Hop,JFain,Include,Idle
+0905,Enamorus,portrait/0905/Normal.png,baronessfaron,sprite/0905/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0906,Sprigatito,portrait/0906/Normal.png,Emmuffin,sprite/0906/,Walk Sleep Idle Hop Eat,Emmuffin / baronessfaron,Include,Idle
+0907,Floragato,portrait/0907/Normal.png,Emmuffin / JustAGunk / G〜,sprite/0907/,Walk Sleep Idle Hop,◥θ┴θ◤ / Soulja,Include,Idle
+0908,Meowscarada,portrait/0908/Normal.png,distress,sprite/0908/,Walk Sleep Idle Hop Eat,LazerBlitz / JFain,Include,Idle
+0909,Fuecoco,portrait/0909/Normal.png,G〜,sprite/0909/,Walk Sleep Idle Hop Eat,JFain / G〜 / Caitemis,Include,Idle
+0910,Crocalor,portrait/0910/Normal.png,◥θ┴θ◤ / JustAGunk,sprite/0910/,Walk Sleep Idle Hop,Soulja / pi3.14,Include,Idle
+0911,Skeledirge,portrait/0911/Normal.png,◥θ┴θ◤,sprite/0911/,Walk Sleep Idle Hop,Soulja / pi3.14,Include,Idle
+0912,Quaxly,portrait/0912/Normal.png,Emmuffin / Caitemis,sprite/0912/,Walk Sleep Idle Hop Eat,JFain / NickOnimura,Include,Idle
+0913,Quaxwell,portrait/0913/Normal.png,◥θ┴θ◤ / JustAGunk,sprite/0913/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0914,Quaquaval,portrait/0914/Normal.png,Top_Kec,sprite/0914/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0915,Lechonk,portrait/0915/Normal.png,Emmuffin / NikolaP,sprite/0915/,Walk Sleep Idle Hop,Emboarger,Include,Idle
+0916,Oinkologne,portrait/0916/Normal.png,Emmuffin,sprite/0916/,Walk Sleep Idle Hop,DavKriz,Include,Idle
+0917,Tarountula,portrait/0917/Normal.png,Emmuffin,sprite/0917/,Walk Sleep Idle,G〜,Include,Idle
+0918,Spidops,portrait/0918/Normal.png,G〜,sprite/0918/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0919,Nymble,portrait/0919/Normal.png,baronessfaron / Axcel,sprite/0919/,Walk Sleep Idle Hop,JFain,Include,Idle
+0920,Lokix,portrait/0920/Normal.png,G〜,sprite/0920/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0921,Pawmi,portrait/0921/Normal.png,Emmuffin / G〜,sprite/0921/,Walk Sleep Idle Hop Eat,ShyStarryRain / JFain,Include,Idle
+0922,Pawmo,portrait/0922/Normal.png,G〜 / ◥θ┴θ◤,sprite/0922/,Walk Sleep Idle Hop,ShyStarryRain,Include,Idle
+0923,Pawmot,portrait/0923/Normal.png,Emmuffin,sprite/0923/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0924,Tandemaus,portrait/0924/Normal.png,G〜,sprite/0924/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0925,Maushold,portrait/0925/Normal.png,G〜,sprite/0925/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0926,Fidough,portrait/0926/Normal.png,Emmuffin,sprite/0926/,Walk Sleep Idle Hop Eat,Emmuffin,Include,Idle
+0927,Dachsbun,portrait/0927/Normal.png,Emmuffin,sprite/0927/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0928,Smoliv,portrait/0928/Normal.png,Emmuffin / Ajifer,sprite/0928/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0929,Dolliv,portrait/0929/Normal.png,Emmuffin,sprite/0929/,Idle,G〜,Include,Idle
+0930,Arboliva,portrait/0930/Normal.png,Emmuffin / G〜 / jelEmerald,sprite/0930/,Walk Sleep Idle Hop Eat,JFain / pi3.14,Include,Idle
+0931,Squawkabilly,portrait/0931/Normal.png,Emmuffin,,,,No sheet,PokeAPI front
+0932,Nacli,portrait/0932/Normal.png,Emmuffin,sprite/0932/,Walk Sleep Idle Hop,DavKriz / baronessfaron,Include,Idle
+0933,Naclstack,portrait/0933/Normal.png,G〜,sprite/0933/,Walk Sleep Idle Hop,Soulja / baronessfaron,Include,Idle
+0934,Garganacl,portrait/0934/Normal.png,G〜,sprite/0934/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0935,Charcadet,portrait/0935/Normal.png,Emmuffin,sprite/0935/,Walk Sleep Idle Hop Eat,Emmuffin,Include,Idle
+0936,Armarouge,portrait/0936/Normal.png,G〜,sprite/0936/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0937,Ceruledge,portrait/0937/Normal.png,baronessfaron,sprite/0937/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0938,Tadbulb,portrait/0938/Normal.png,◥θ┴θ◤,sprite/0938/,Walk Sleep Idle Hop,Inv3rse / Soulja,Include,Idle
+0939,Bellibolt,portrait/0939/Normal.png,G〜,sprite/0939/,Walk Sleep Idle Hop,G〜,Include,Idle
+0940,Wattrel,portrait/0940/Normal.png,Aviivix / JustAGunk,sprite/0940/,Walk Sleep Idle Hop,Soulja / DavKriz,Include,Idle
+0941,Kilowattrel,portrait/0941/Normal.png,G〜,sprite/0941/,Walk Sleep Idle Hop,Soulja / DavKriz,Include,Idle
+0942,Maschiff,portrait/0942/Normal.png,Emmuffin,,,,No sheet,PokeAPI front
+0943,Mabosstiff,portrait/0943/Normal.png,baronessfaron,,,,No sheet,PokeAPI front
+0944,Shroodle,portrait/0944/Normal.png,G〜,,,,No sheet,PokeAPI front
+0945,Grafaiai,portrait/0945/Normal.png,Emmuffin,sprite/0945/,Idle,G〜,Include,Idle
+0946,Bramblin,portrait/0946/Normal.png,Emmuffin,sprite/0946/,Walk Sleep Idle Hop,Johanne2,Include,Idle
+0947,Brambleghast,portrait/0947/Normal.png,Emmuffin,,,,No sheet,PokeAPI front
+0948,Toedscool,portrait/0948/Normal.png,Okami,sprite/0948/,Walk Sleep Idle,pi3.14 / Gelius,Include,Idle
+0949,Toedscruel,portrait/0949/Normal.png,G〜,,,,No sheet,PokeAPI front
+0950,Klawf,portrait/0950/Normal.png,Emmuffin,,,,No sheet,PokeAPI front
+0951,Capsakid,portrait/0951/Normal.png,G〜,sprite/0951/,Walk Sleep Idle Hop,pi3.14 / Soulja,Include,Idle
+0952,Scovillain,portrait/0952/Normal.png,G〜,sprite/0952/,Walk Sleep Idle Hop,pi3.14 / Soulja / baronessfaron,Include,Idle
+0953,Rellor,portrait/0953/Normal.png,Noivern,sprite/0953/,Walk Sleep Idle Hop,Johanne2,Include,Idle
+0954,Rabsca,portrait/0954/Normal.png,G〜,,,,No sheet,PokeAPI front
+0955,Flittle,portrait/0955/Normal.png,Emmuffin,sprite/0955/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0956,Espathra,portrait/0956/Normal.png,baronessfaron,,,,No sheet,PokeAPI front
+0957,Tinkatink,portrait/0957/Normal.png,Emmuffin,sprite/0957/,Walk Sleep Idle Hop,JFain,Include,Idle
+0958,Tinkatuff,portrait/0958/Normal.png,Emmuffin / baronessfaron,sprite/0958/,Walk Sleep Idle Hop,JFain,Include,Idle
+0959,Tinkaton,portrait/0959/Normal.png,Emmuffin,sprite/0959/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0960,Wiglett,portrait/0960/Normal.png,Emmuffin,sprite/0960/,Walk Sleep Idle Hop,Limomon,Include,Idle
+0961,Wugtrio,portrait/0961/Normal.png,Emmuffin,sprite/0961/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0962,Bombirdier,portrait/0962/Normal.png,baronessfaron,sprite/0962/,Walk Sleep Idle Hop,JFain,Include,Idle
+0963,Finizen,portrait/0963/Normal.png,Emmuffin / ◥θ┴θ◤,sprite/0963/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0964,Palafin,portrait/0964/Normal.png,Emmuffin / ◥θ┴θ◤,sprite/0964/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0965,Varoom,portrait/0965/Normal.png,G〜,sprite/0965/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0966,Revavroom,portrait/0966/Normal.png,G〜 / Soulja,sprite/0966/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0967,Cyclizar,portrait/0967/Normal.png,G〜,sprite/0967/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0968,Orthworm,portrait/0968/Normal.png,TawnySoup / Soulja,sprite/0968/,Walk Sleep Idle Hop,Soulja / DavKriz / baronessfaron,Include,Idle
+0969,Glimmet,portrait/0969/Normal.png,G〜 / Deeshura,sprite/0969/,Walk Sleep Idle Hop,G〜,Include,Idle
+0970,Glimmora,portrait/0970/Normal.png,G〜,sprite/0970/,Walk Sleep Idle Hop,G〜,Include,Idle
+0971,Greavard,portrait/0971/Normal.png,Emmuffin / <@!727245570191786085>,sprite/0971/,Walk Sleep Idle Hop,pi3.14 / baronessfaron,Include,Idle
+0972,Houndstone,portrait/0972/Normal.png,Emmuffin,sprite/0972/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0973,Flamigo,portrait/0973/Normal.png,Top_Kec / jelEmerald,,,,No sheet,PokeAPI front
+0974,Cetoddle,portrait/0974/Normal.png,Emmuffin,sprite/0974/,Walk Sleep Idle Hop,pi3.14 / DeltaL,Include,Idle
+0975,Cetitan,portrait/0975/Normal.png,Emmuffin,sprite/0975/,Walk Sleep Idle Hop,pi3.14 / DeltaL / Soulja,Include,Idle
+0976,Veluza,portrait/0976/Normal.png,G〜,sprite/0976/,Walk Sleep Idle Hop,FlowerSnek,Include,Idle
+0977,Dondozo,portrait/0977/Normal.png,baronessfaron,sprite/0977/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0978,Tatsugiri,portrait/0978/Normal.png,Emmuffin,sprite/0978/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+0979,Annihilape,portrait/0979/Normal.png,baronessfaron / <ElGian>,sprite/0979/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0980,Clodsire,portrait/0980/Normal.png,Emmuffin,sprite/0980/,Walk Sleep Idle Hop,Katach314,Include,Idle
+0981,Farigiraf,portrait/0981/Normal.png,Emmuffin / baronessfaron,sprite/0981/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0982,Dudunsparce,portrait/0982/Normal.png,Emmuffin,sprite/0982/,Walk Sleep Idle Hop,pi3.14 / baronessfaron,Include,Idle
+0983,Kingambit,portrait/0983/Normal.png,G〜,sprite/0983/,Walk Sleep Idle Hop,Top_Kec,Include,Idle
+0984,Great Tusk,portrait/0984/Normal.png,TawnySoup,sprite/0984/,Walk Sleep Idle Hop,G〜 / Soulja,Include,Idle
+0985,Scream Tail,portrait/0985/Normal.png,G〜,sprite/0985/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0986,Brute Bonnet,portrait/0986/Normal.png,Emmuffin,,,,No sheet,PokeAPI front
+0987,Flutter Mane,portrait/0987/Normal.png,baronessfaron,sprite/0987/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+0988,Slither Wing,portrait/0988/Normal.png,baronessfaron,sprite/0988/,Walk Sleep Idle Hop,Soulja / baronessfaron,Include,Idle
+0989,Sandy Shocks,portrait/0989/Normal.png,Emmuffin,sprite/0989/,Walk Sleep Idle Hop,Soulja / G〜,Include,Idle
+0990,Iron Treads,portrait/0990/Normal.png,TawnySoup / Cocosquid.,sprite/0990/,Sleep Idle,G〜,Include,Idle
+0991,Iron Bundle,portrait/0991/Normal.png,baronessfaron / ShyStarryRain / G〜,sprite/0991/,Walk Sleep Idle Hop,JFain,Include,Idle
+0992,Iron Hands,portrait/0992/Normal.png,G〜,sprite/0992/,Walk Sleep Idle Hop,pi3.14 / Soulja,Include,Idle
+0993,Iron Jugulis,portrait/0993/Normal.png,G〜,,,,No sheet,PokeAPI front
+0994,Iron Moth,portrait/0994/Normal.png,baronessfaron / G〜,sprite/0994/,Walk Sleep Idle Hop,pi3.14 / Soulja,Include,Idle
+0995,Iron Thorns,portrait/0995/Normal.png,G〜,sprite/0995/,Walk Sleep Idle Hop,Soulja,Include,Idle
+0996,Frigibax,portrait/0996/Normal.png,G〜,sprite/0996/,Walk Sleep Idle Hop,Soulja / pi3.14 / Inv3rse,Include,Idle
+0997,Arctibax,portrait/0997/Normal.png,◥θ┴θ◤,sprite/0997/,Walk Sleep Idle Hop,Soulja / pi3.14,Include,Idle
+0998,Baxcalibur,portrait/0998/Normal.png,G〜,sprite/0998/,Walk Sleep Idle Hop,Soulja / pi3.14,Include,Idle
+0999,Gimmighoul,portrait/0999/Normal.png,Emmuffin,sprite/0999/0001/,Walk Sleep Idle Hop Eat,G〜,Include,Idle
+1000,Gholdengo,portrait/1000/Normal.png,Emmuffin,sprite/1000/,Walk Sleep Idle Hop,baronessfaron / G〜,Include,Idle
+1001,Wo-Chien,portrait/1001/Normal.png,Emmuffin,,,,No sheet,PokeAPI front
+1002,Chien-Pao,portrait/1002/Normal.png,Emmuffin,,,,No sheet,PokeAPI front
+1003,Ting-Lu,portrait/1003/Normal.png,Emmuffin,sprite/1003/0001/,Walk Sleep Idle Hop,pi3.14 / DeltaL,Include,Idle
+1004,Chi-Yu,portrait/1004/Normal.png,Emmuffin,sprite/1004/,Walk Sleep Idle Hop,pi3.14 / DeltaL,Include,Idle
+1005,Roaring Moon,portrait/1005/Normal.png,G〜 / distress,sprite/1005/,Walk Sleep Idle Hop,FerMrack / Soulja / pi3.14,Include,Idle
+1006,Iron Valiant,portrait/1006/Normal.png,baronessfaron / Emmuffin,sprite/1006/,Walk Sleep Idle Hop,Emmuffin,Include,Idle
+1007,Koraidon,portrait/1007/Normal.png,Emmuffin,sprite/1007/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+1008,Miraidon,portrait/1008/Normal.png,Emmuffin,sprite/1008/0001/,Walk Sleep Idle Hop Eat,Top_Kec,Include,Idle
+1009,Walking Wake,portrait/1009/Normal.png,Emmuffin / G〜 / baronessfaron,sprite/1009/,Walk Sleep Idle Hop,baronessfaron / G〜 / Soulja,Include,Idle
+1010,Iron Leaves,portrait/1010/Normal.png,Emmuffin,sprite/1010/,Walk Sleep Idle Hop Eat,pi3.14 / Emmuffin,Include,Idle
+1011,Dipplin,portrait/1011/Normal.png,Emmuffin,sprite/1011/,Walk Sleep Idle Hop,Soulja,Include,Idle
+1012,Poltchageist,portrait/1012/Normal.png,Emmuffin,sprite/1012/,Walk Sleep Idle Hop,Shadowcrafts / Emmuffin,Include,Idle
+1013,Sinistcha,portrait/1013/Normal.png,Emmuffin,sprite/1013/,Walk Sleep Idle Hop,Shadowcrafts / Emmuffin,Include,Idle
+1014,Okidogi,portrait/1014/Normal.png,Emmuffin,,,,No sheet,PokeAPI front
+1015,Munkidori,portrait/1015/Normal.png,Emmuffin / Rustnuttie,sprite/1015/,Walk Sleep Idle Hop,JFain,Include,Idle
+1016,Fezandipiti,portrait/1016/Normal.png,Emmuffin,sprite/1016/,Walk Sleep Idle Hop Eat,Emmuffin,Include,Idle
+1017,Ogerpon,portrait/1017/Normal.png,◥θ┴θ◤ / baronessfaron,sprite/1017/,Walk Sleep Idle Hop,baronessfaron,Include,Idle
+1018,Archaludon,portrait/1018/Normal.png,Emmuffin,sprite/1018/,Walk Sleep Idle Hop,Soulja,Include,Idle
+1019,Hydrapple,portrait/1019/Normal.png,Emmuffin / Soulja / GenarftheUnfunny,sprite/1019/,Walk Sleep Idle Hop,Soulja / Emmuffin,Include,Idle
+1020,Gouging Fire,portrait/1020/Normal.png,G〜,sprite/1020/,Idle,G〜,Include,Idle
+1021,Raging Bolt,portrait/1021/Normal.png,Emmuffin,sprite/1021/,Sleep Idle,Michael12 / pi3.14 / Caitemis,Include,Idle
+1022,Iron Boulder,portrait/1022/Normal.png,G〜,,,,No sheet,PokeAPI front
+1023,Iron Crown,portrait/1023/Normal.png,G〜 / Top_Kec,,,,No sheet,PokeAPI front
+1024,Terapagos,portrait/1024/Normal.png,Emmuffin / Cloudy,sprite/1024/,Walk Sleep Idle Hop,G〜,Include,Idle
+1025,Pecharunt,portrait/1025/Normal.png,Emmuffin,sprite/1025/,Walk Sleep Idle,G〜,Include,Idle

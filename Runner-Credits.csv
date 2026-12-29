@@ -1,0 +1,989 @@
+﻿No,Species,Path,Action,Direction row,Distinct frames,Contributors
+1,Bulbasaur,sprite/0001/,Walk,6,4,CHUNSOFT
+2,Ivysaur,sprite/0002/,Walk,6,3,CHUNSOFT
+3,Venusaur,sprite/0003/,Walk,6,3,CHUNSOFT
+4,Charmander,sprite/0004/,Walk,6,3,CHUNSOFT
+5,Charmeleon,sprite/0005/,Walk,6,3,CHUNSOFT / <@!199989579682414592> / bwappi / Grimlin
+6,Charizard,sprite/0006/,Walk,6,3,CHUNSOFT / Emboarger
+7,Squirtle,sprite/0007/,Walk,6,3,CHUNSOFT
+8,Wartortle,sprite/0008/,Walk,6,3,CHUNSOFT
+9,Blastoise,sprite/0009/,Walk,6,3,CHUNSOFT
+10,Caterpie,sprite/0010/,Walk,6,3,CHUNSOFT
+11,Metapod,sprite/0011/,Walk,6,4,CHUNSOFT
+12,Butterfree,sprite/0012/,Walk,6,4,CHUNSOFT
+13,Weedle,sprite/0013/,Walk,6,3,CHUNSOFT
+14,Kakuna,sprite/0014/,Walk,6,3,CHUNSOFT
+15,Beedrill,sprite/0015/,Hover,6,3,CHUNSOFT
+16,Pidgey,sprite/0016/,Walk,6,4,CHUNSOFT / JFain
+17,Pidgeotto,sprite/0017/,Walk,6,3,CHUNSOFT
+18,Pidgeot,sprite/0018/,Walk,6,3,CHUNSOFT
+19,Rattata,sprite/0019/,Walk,6,4,CHUNSOFT
+20,Raticate,sprite/0020/,Walk,6,4,CHUNSOFT
+21,Spearow,sprite/0021/,Hover,6,4,CHUNSOFT
+22,Fearow,sprite/0022/,Hover,6,3,CHUNSOFT
+23,Ekans,sprite/0023/,Walk,6,4,CHUNSOFT / Emmuffin
+24,Arbok,sprite/0024/,Walk,6,4,CHUNSOFT
+25,Pikachu,sprite/0025/,Walk,6,3,CHUNSOFT
+26,Raichu,sprite/0026/,Walk,6,3,CHUNSOFT / Grimlin / Top_Kec
+27,Sandshrew,sprite/0027/,Walk,6,3,CHUNSOFT / Emboarger / 3P1C
+28,Sandslash,sprite/0028/,Walk,6,3,CHUNSOFT / Emmuffin
+29,Nidoran♀,sprite/0029/,Walk,6,4,CHUNSOFT
+30,Nidorina,sprite/0030/,Walk,6,3,CHUNSOFT
+31,Nidoqueen,sprite/0031/,Walk,6,3,CHUNSOFT
+32,Nidoran♂,sprite/0032/,Walk,6,4,CHUNSOFT
+33,Nidorino,sprite/0033/,Walk,6,3,CHUNSOFT
+34,Nidoking,sprite/0034/,Walk,6,3,CHUNSOFT
+35,Clefairy,sprite/0035/,Walk,6,3,CHUNSOFT
+36,Clefable,sprite/0036/,Walk,6,3,CHUNSOFT
+37,Vulpix,sprite/0037/,Walk,6,4,CHUNSOFT
+38,Ninetales,sprite/0038/,Walk,6,3,CHUNSOFT / baronessfaron
+39,Jigglypuff,sprite/0039/,Walk,6,4,CHUNSOFT / JFain
+40,Wigglytuff,sprite/0040/,Walk,6,3,CHUNSOFT
+41,Zubat,sprite/0041/,Shoot,6,3,CHUNSOFT
+42,Golbat,sprite/0042/,Hover,6,3,CHUNSOFT
+43,Oddish,sprite/0043/,Walk,6,3,CHUNSOFT
+44,Gloom,sprite/0044/,Walk,6,3,CHUNSOFT
+45,Vileplume,sprite/0045/,Walk,6,3,CHUNSOFT
+46,Paras,sprite/0046/,Walk,6,3,CHUNSOFT
+47,Parasect,sprite/0047/,Walk,6,3,CHUNSOFT
+48,Venonat,sprite/0048/,Walk,6,4,CHUNSOFT / anomalocaris
+49,Venomoth,sprite/0049/,Walk,6,4,CHUNSOFT
+50,Diglett,sprite/0050/,Walk,6,3,CHUNSOFT
+51,Dugtrio,sprite/0051/,Walk,6,3,CHUNSOFT
+52,Meowth,sprite/0052/,Walk,6,3,CHUNSOFT
+53,Persian,sprite/0053/,Walk,6,3,CHUNSOFT
+54,Psyduck,sprite/0054/,Walk,6,3,CHUNSOFT
+55,Golduck,sprite/0055/,Walk,6,3,CHUNSOFT
+56,Mankey,sprite/0056/,Walk,6,3,CHUNSOFT
+57,Primeape,sprite/0057/,Walk,6,3,CHUNSOFT
+58,Growlithe,sprite/0058/,Walk,6,3,CHUNSOFT / Emmuffin / JustAGunk
+59,Arcanine,sprite/0059/,Walk,6,3,CHUNSOFT
+60,Poliwag,sprite/0060/,Walk,6,4,CHUNSOFT
+61,Poliwhirl,sprite/0061/,Walk,6,3,CHUNSOFT
+62,Poliwrath,sprite/0062/,Walk,6,3,CHUNSOFT
+63,Abra,sprite/0063/,Walk,6,4,CHUNSOFT / Emmuffin
+64,Kadabra,sprite/0064/,Walk,6,3,CHUNSOFT
+65,Alakazam,sprite/0065/,Walk,6,3,CHUNSOFT
+66,Machop,sprite/0066/,Walk,6,3,CHUNSOFT / Emboarger
+67,Machoke,sprite/0067/,Walk,6,3,CHUNSOFT
+68,Machamp,sprite/0068/,Walk,6,3,CHUNSOFT
+69,Bellsprout,sprite/0069/,Walk,6,3,CHUNSOFT
+70,Weepinbell,sprite/0070/,Walk,6,3,CHUNSOFT
+71,Victreebel,sprite/0071/,Walk,6,4,CHUNSOFT
+72,Tentacool,sprite/0072/,Walk,6,3,CHUNSOFT
+73,Tentacruel,sprite/0073/,Walk,6,3,CHUNSOFT
+74,Geodude,sprite/0074/,Walk,6,3,CHUNSOFT
+75,Graveler,sprite/0075/,Walk,6,3,CHUNSOFT / Emmuffin
+76,Golem,sprite/0076/,Walk,6,3,CHUNSOFT / Emmuffin
+77,Ponyta,sprite/0077/,Walk,6,3,CHUNSOFT / JFain
+78,Rapidash,sprite/0078/,Walk,6,3,CHUNSOFT
+79,Slowpoke,sprite/0079/,Walk,6,3,CHUNSOFT
+80,Slowbro,sprite/0080/,Walk,6,3,CHUNSOFT
+81,Magnemite,sprite/0081/,Walk,6,4,CHUNSOFT
+82,Magneton,sprite/0082/,Walk,6,4,CHUNSOFT
+83,Farfetch’d,sprite/0083/,Walk,6,3,CHUNSOFT
+84,Doduo,sprite/0084/,Walk,6,3,CHUNSOFT
+85,Dodrio,sprite/0085/,Walk,6,3,CHUNSOFT
+86,Seel,sprite/0086/,Walk,6,4,CHUNSOFT
+87,Dewgong,sprite/0087/,Walk,6,4,CHUNSOFT
+88,Grimer,sprite/0088/,Walk,6,4,CHUNSOFT
+89,Muk,sprite/0089/,Walk,6,4,CHUNSOFT
+90,Shellder,sprite/0090/,Walk,6,4,CHUNSOFT
+91,Cloyster,sprite/0091/,Walk,6,4,CHUNSOFT
+92,Gastly,sprite/0092/,Walk,6,3,CHUNSOFT
+93,Haunter,sprite/0093/,Walk,6,4,CHUNSOFT
+94,Gengar,sprite/0094/,Walk,6,3,CHUNSOFT / Emboarger
+95,Onix,sprite/0095/,Walk,6,3,CHUNSOFT
+96,Drowzee,sprite/0096/,Walk,6,3,CHUNSOFT
+97,Hypno,sprite/0097/,Walk,6,3,CHUNSOFT
+98,Krabby,sprite/0098/,Walk,6,3,CHUNSOFT
+99,Kingler,sprite/0099/,Walk,6,3,CHUNSOFT
+100,Voltorb,sprite/0100/,Walk,6,4,CHUNSOFT / Emboarger
+101,Electrode,sprite/0101/,Walk,6,4,CHUNSOFT
+102,Exeggcute,sprite/0102/,Walk,6,3,CHUNSOFT
+103,Exeggutor,sprite/0103/,Walk,6,3,CHUNSOFT
+104,Cubone,sprite/0104/,Walk,6,3,CHUNSOFT / Emmuffin / Sceptile / Some_Shinx
+105,Marowak,sprite/0105/,Walk,6,3,CHUNSOFT
+106,Hitmonlee,sprite/0106/,Walk,6,3,CHUNSOFT
+107,Hitmonchan,sprite/0107/,Walk,6,3,CHUNSOFT
+108,Lickitung,sprite/0108/,Walk,6,3,CHUNSOFT
+109,Koffing,sprite/0109/,Walk,6,3,CHUNSOFT
+110,Weezing,sprite/0110/,Walk,6,3,CHUNSOFT
+111,Rhyhorn,sprite/0111/,Walk,6,3,CHUNSOFT
+112,Rhydon,sprite/0112/,Walk,6,3,CHUNSOFT
+113,Chansey,sprite/0113/,Walk,6,3,CHUNSOFT
+114,Tangela,sprite/0114/,Walk,6,4,CHUNSOFT
+115,Kangaskhan,sprite/0115/,Walk,6,3,CHUNSOFT
+116,Horsea,sprite/0116/,Walk,6,3,CHUNSOFT
+117,Seadra,sprite/0117/,Walk,6,3,CHUNSOFT
+118,Goldeen,sprite/0118/,Walk,6,4,CHUNSOFT
+119,Seaking,sprite/0119/,Walk,6,4,CHUNSOFT
+120,Staryu,sprite/0120/,Walk,6,3,CHUNSOFT
+121,Starmie,sprite/0121/,Walk,6,3,CHUNSOFT
+122,Mr. Mime,sprite/0122/,Walk,6,3,CHUNSOFT
+123,Scyther,sprite/0123/,Walk,6,3,CHUNSOFT
+124,Jynx,sprite/0124/,Walk,6,3,CHUNSOFT
+125,Electabuzz,sprite/0125/,Walk,6,3,CHUNSOFT
+126,Magmar,sprite/0126/,Walk,6,3,CHUNSOFT
+127,Pinsir,sprite/0127/,Walk,6,3,CHUNSOFT
+128,Tauros,sprite/0128/,Walk,6,4,CHUNSOFT
+129,Magikarp,sprite/0129/,Walk,6,4,CHUNSOFT
+130,Gyarados,sprite/0130/,Walk,6,3,CHUNSOFT
+131,Lapras,sprite/0131/,Walk,6,3,CHUNSOFT
+132,Ditto,sprite/0132/,Walk,6,4,CHUNSOFT / Caitemis
+133,Eevee,sprite/0133/,Walk,6,4,CHUNSOFT
+134,Vaporeon,sprite/0134/,Walk,6,3,CHUNSOFT
+135,Jolteon,sprite/0135/,Walk,6,3,CHUNSOFT / dmDash
+136,Flareon,sprite/0136/,Walk,6,3,CHUNSOFT / Ginnie / JFain
+137,Porygon,sprite/0137/,Walk,6,4,CHUNSOFT
+138,Omanyte,sprite/0138/,Walk,6,3,CHUNSOFT
+139,Omastar,sprite/0139/,Walk,6,3,CHUNSOFT
+140,Kabuto,sprite/0140/,Walk,6,3,CHUNSOFT / anomalocaris
+141,Kabutops,sprite/0141/,Walk,6,3,CHUNSOFT
+142,Aerodactyl,sprite/0142/,Hover,6,2,CHUNSOFT
+143,Snorlax,sprite/0143/,Walk,6,3,CHUNSOFT
+144,Articuno,sprite/0144/,Walk,6,3,CHUNSOFT
+145,Zapdos,sprite/0145/,Walk,6,3,CHUNSOFT
+146,Moltres,sprite/0146/,Hover,6,3,CHUNSOFT
+147,Dratini,sprite/0147/,Walk,6,4,CHUNSOFT / JFain
+148,Dragonair,sprite/0148/,Walk,6,4,CHUNSOFT
+149,Dragonite,sprite/0149/,Walk,6,3,CHUNSOFT / SethY / Deeshura
+150,Mewtwo,sprite/0150/,Hover,6,4,CHUNSOFT / JFain
+151,Mew,sprite/0151/,Walk,6,4,CHUNSOFT / JFain
+152,Chikorita,sprite/0152/,Walk,6,3,CHUNSOFT
+153,Bayleef,sprite/0153/,Walk,6,3,CHUNSOFT
+154,Meganium,sprite/0154/,Walk,6,3,CHUNSOFT
+155,Cyndaquil,sprite/0155/,Walk,6,3,CHUNSOFT
+156,Quilava,sprite/0156/,Walk,6,3,CHUNSOFT / JFain
+157,Typhlosion,sprite/0157/,Walk,6,3,CHUNSOFT / Emmuffin
+158,Totodile,sprite/0158/,Walk,6,3,CHUNSOFT
+159,Croconaw,sprite/0159/,Walk,6,3,CHUNSOFT
+160,Feraligatr,sprite/0160/,Walk,6,3,CHUNSOFT
+161,Sentret,sprite/0161/,Walk,6,3,CHUNSOFT / Emmuffin / Neat_Neato
+162,Furret,sprite/0162/,Walk,6,4,CHUNSOFT / Neat_Neato
+163,Hoothoot,sprite/0163/,Walk,6,4,CHUNSOFT
+164,Noctowl,sprite/0164/,Walk,6,3,CHUNSOFT / Emmuffin
+165,Ledyba,sprite/0165/,Hover,6,3,CHUNSOFT / JFain
+166,Ledian,sprite/0166/,Hover,6,3,CHUNSOFT
+167,Spinarak,sprite/0167/,Walk,6,3,CHUNSOFT
+168,Ariados,sprite/0168/,Walk,6,3,CHUNSOFT
+169,Crobat,sprite/0169/,Walk,6,4,CHUNSOFT
+170,Chinchou,sprite/0170/,Walk,6,4,CHUNSOFT
+171,Lanturn,sprite/0171/,Walk,6,3,CHUNSOFT / JFain
+172,Pichu,sprite/0172/,Walk,6,3,CHUNSOFT / Spikey-Valentine
+173,Cleffa,sprite/0173/,Walk,6,3,CHUNSOFT
+174,Igglybuff,sprite/0174/,Walk,6,3,CHUNSOFT
+175,Togepi,sprite/0175/,Walk,6,3,CHUNSOFT
+176,Togetic,sprite/0176/,Hover,6,3,CHUNSOFT / Emmuffin
+177,Natu,sprite/0177/,Hover,6,4,CHUNSOFT / Hanbei
+178,Xatu,sprite/0178/,Walk,6,3,CHUNSOFT
+179,Mareep,sprite/0179/,Walk,6,3,CHUNSOFT / Emmuffin
+180,Flaaffy,sprite/0180/,Walk,6,3,CHUNSOFT / Emmuffin
+181,Ampharos,sprite/0181/,Walk,6,3,CHUNSOFT
+182,Bellossom,sprite/0182/,Walk,6,3,CHUNSOFT
+183,Marill,sprite/0183/,Walk,6,3,CHUNSOFT / JFain
+184,Azumarill,sprite/0184/,Walk,6,3,CHUNSOFT
+185,Sudowoodo,sprite/0185/,Walk,6,4,CHUNSOFT
+186,Politoed,sprite/0186/,Walk,6,4,CHUNSOFT
+187,Hoppip,sprite/0187/,Walk,6,4,CHUNSOFT
+188,Skiploom,sprite/0188/,Walk,6,4,CHUNSOFT
+189,Jumpluff,sprite/0189/,Hover,6,3,CHUNSOFT
+190,Aipom,sprite/0190/,Walk,6,3,CHUNSOFT / JFain
+191,Sunkern,sprite/0191/,Walk,6,4,CHUNSOFT / Emboarger
+192,Sunflora,sprite/0192/,Walk,6,3,CHUNSOFT
+193,Yanma,sprite/0193/,Walk,6,4,CHUNSOFT
+194,Wooper,sprite/0194/,Walk,6,3,CHUNSOFT / Caitemis / Anon / Uni
+195,Quagsire,sprite/0195/,Walk,6,3,CHUNSOFT
+196,Espeon,sprite/0196/,Walk,6,3,CHUNSOFT
+197,Umbreon,sprite/0197/,Walk,6,3,CHUNSOFT / Emmuffin
+198,Murkrow,sprite/0198/,Walk,6,4,CHUNSOFT / Smalusion / Caitemis
+199,Slowking,sprite/0199/,Walk,6,3,CHUNSOFT
+200,Misdreavus,sprite/0200/,Walk,6,3,CHUNSOFT / Emboarger
+201,Unown,sprite/0201/,Walk,6,4,CHUNSOFT
+202,Wobbuffet,sprite/0202/,Walk,6,3,CHUNSOFT
+203,Girafarig,sprite/0203/,Walk,6,3,CHUNSOFT / JFain
+204,Pineco,sprite/0204/,Walk,6,4,CHUNSOFT
+205,Forretress,sprite/0205/,Walk,6,4,CHUNSOFT
+206,Dunsparce,sprite/0206/,Walk,6,4,CHUNSOFT / G〜 / Hanbei
+207,Gligar,sprite/0207/,Walk,6,4,CHUNSOFT / JFain
+208,Steelix,sprite/0208/,Walk,6,3,CHUNSOFT
+209,Snubbull,sprite/0209/,Walk,6,3,CHUNSOFT / Emmuffin
+210,Granbull,sprite/0210/,Walk,6,3,CHUNSOFT
+211,Qwilfish,sprite/0211/,Walk,6,3,CHUNSOFT
+212,Scizor,sprite/0212/,Walk,6,3,CHUNSOFT
+213,Shuckle,sprite/0213/,Walk,6,3,CHUNSOFT
+214,Heracross,sprite/0214/,Walk,6,3,CHUNSOFT
+215,Sneasel,sprite/0215/,Walk,6,3,CHUNSOFT / JFain / Grimlin
+216,Teddiursa,sprite/0216/,Walk,6,3,CHUNSOFT / Emmuffin
+217,Ursaring,sprite/0217/,Walk,6,3,CHUNSOFT
+218,Slugma,sprite/0218/,Walk,6,3,CHUNSOFT
+219,Magcargo,sprite/0219/,Walk,6,3,CHUNSOFT
+220,Swinub,sprite/0220/,Walk,6,4,CHUNSOFT / Caitemis
+221,Piloswine,sprite/0221/,Walk,6,3,CHUNSOFT
+222,Corsola,sprite/0222/,Walk,6,3,CHUNSOFT
+223,Remoraid,sprite/0223/,Walk,6,3,CHUNSOFT
+224,Octillery,sprite/0224/,Walk,6,4,CHUNSOFT
+225,Delibird,sprite/0225/,Walk,6,3,CHUNSOFT / G〜 / FlowerSnek
+226,Mantine,sprite/0226/,Walk,6,4,CHUNSOFT
+227,Skarmory,sprite/0227/,Walk,6,4,CHUNSOFT
+228,Houndour,sprite/0228/,Walk,6,3,CHUNSOFT / JFain
+229,Houndoom,sprite/0229/,Walk,6,3,CHUNSOFT
+230,Kingdra,sprite/0230/,Walk,6,3,CHUNSOFT
+231,Phanpy,sprite/0231/,Walk,6,3,CHUNSOFT
+232,Donphan,sprite/0232/,Walk,6,3,CHUNSOFT / Emmuffin
+233,Porygon2,sprite/0233/,Walk,6,4,CHUNSOFT
+234,Stantler,sprite/0234/,Walk,6,4,CHUNSOFT
+235,Smeargle,sprite/0235/,Walk,6,3,CHUNSOFT / Emmuffin
+236,Tyrogue,sprite/0236/,Walk,6,3,CHUNSOFT / Caitemis
+237,Hitmontop,sprite/0237/,Walk,6,3,CHUNSOFT
+238,Smoochum,sprite/0238/,Walk,6,3,CHUNSOFT / baronessfaron
+239,Elekid,sprite/0239/,Walk,6,4,CHUNSOFT
+240,Magby,sprite/0240/,Walk,6,3,CHUNSOFT / Emboarger
+241,Miltank,sprite/0241/,Walk,6,3,CHUNSOFT
+242,Blissey,sprite/0242/,Walk,6,3,CHUNSOFT
+243,Raikou,sprite/0243/,Walk,6,3,CHUNSOFT
+244,Entei,sprite/0244/,Walk,6,3,CHUNSOFT
+245,Suicune,sprite/0245/,Walk,6,3,CHUNSOFT
+246,Larvitar,sprite/0246/,Walk,6,3,CHUNSOFT / JFain
+247,Pupitar,sprite/0247/,Walk,6,4,CHUNSOFT
+248,Tyranitar,sprite/0248/,Walk,6,3,CHUNSOFT
+249,Lugia,sprite/0249/,Hover,6,3,CHUNSOFT
+250,Ho-Oh,sprite/0250/,Hover,6,1,CHUNSOFT
+251,Celebi,sprite/0251/,Walk,6,3,CHUNSOFT / Smalusion / Emmuffin
+252,Treecko,sprite/0252/,Walk,6,3,CHUNSOFT
+253,Grovyle,sprite/0253/,Walk,6,3,CHUNSOFT / Deeshura / JFain
+254,Sceptile,sprite/0254/,Walk,6,3,CHUNSOFT
+255,Torchic,sprite/0255/,Walk,6,3,CHUNSOFT
+256,Combusken,sprite/0256/,Walk,6,3,CHUNSOFT
+257,Blaziken,sprite/0257/,Walk,6,3,CHUNSOFT
+258,Mudkip,sprite/0258/,Walk,6,4,CHUNSOFT
+259,Marshtomp,sprite/0259/,Walk,6,3,CHUNSOFT
+260,Swampert,sprite/0260/,Walk,6,3,CHUNSOFT / Emmuffin
+261,Poochyena,sprite/0261/,Walk,6,4,CHUNSOFT / Smalusion
+262,Mightyena,sprite/0262/,Walk,6,3,CHUNSOFT / KCN015
+263,Zigzagoon,sprite/0263/,Walk,6,4,CHUNSOFT / Caitemis / Emmuffin
+264,Linoone,sprite/0264/,Walk,6,4,CHUNSOFT
+265,Wurmple,sprite/0265/,Walk,6,4,CHUNSOFT
+266,Silcoon,sprite/0266/,Walk,6,3,CHUNSOFT
+267,Beautifly,sprite/0267/,Walk,6,4,CHUNSOFT
+268,Cascoon,sprite/0268/,Walk,6,3,CHUNSOFT
+269,Dustox,sprite/0269/,Walk,6,4,CHUNSOFT
+270,Lotad,sprite/0270/,Walk,6,3,CHUNSOFT
+271,Lombre,sprite/0271/,Walk,6,3,CHUNSOFT
+272,Ludicolo,sprite/0272/,Walk,6,3,CHUNSOFT
+273,Seedot,sprite/0273/,Walk,6,3,CHUNSOFT / Caitemis
+274,Nuzleaf,sprite/0274/,Walk,6,3,CHUNSOFT / JFain
+275,Shiftry,sprite/0275/,Walk,6,3,CHUNSOFT
+276,Taillow,sprite/0276/,Walk,6,4,CHUNSOFT
+277,Swellow,sprite/0277/,Walk,6,3,CHUNSOFT / Emmuffin
+278,Wingull,sprite/0278/,Hover,6,2,CHUNSOFT
+279,Pelipper,sprite/0279/,Walk,6,4,CHUNSOFT
+280,Ralts,sprite/0280/,Walk,6,3,CHUNSOFT / JFain / NeroIntruder
+281,Kirlia,sprite/0281/,Walk,6,4,CHUNSOFT / JFain
+282,Gardevoir,sprite/0282/,Walk,6,3,CHUNSOFT
+283,Surskit,sprite/0283/,Walk,6,4,CHUNSOFT
+284,Masquerain,sprite/0284/,Hover,6,3,CHUNSOFT
+285,Shroomish,sprite/0285/,Walk,6,3,CHUNSOFT
+286,Breloom,sprite/0286/,Walk,6,3,CHUNSOFT / Emmuffin
+287,Slakoth,sprite/0287/,Walk,6,3,CHUNSOFT
+288,Vigoroth,sprite/0288/,Walk,6,3,CHUNSOFT
+289,Slaking,sprite/0289/,Walk,6,3,CHUNSOFT
+290,Nincada,sprite/0290/,Walk,6,3,CHUNSOFT
+291,Ninjask,sprite/0291/,Hover,6,3,CHUNSOFT
+292,Shedinja,sprite/0292/,Walk,6,4,CHUNSOFT
+293,Whismur,sprite/0293/,Walk,6,3,CHUNSOFT
+294,Loudred,sprite/0294/,Walk,6,3,CHUNSOFT
+295,Exploud,sprite/0295/,Walk,6,3,CHUNSOFT
+296,Makuhita,sprite/0296/,Walk,6,3,CHUNSOFT / anomalocaris
+297,Hariyama,sprite/0297/,Walk,6,3,CHUNSOFT
+298,Azurill,sprite/0298/,Walk,6,4,CHUNSOFT
+299,Nosepass,sprite/0299/,Walk,6,3,CHUNSOFT
+300,Skitty,sprite/0300/,Walk,6,4,CHUNSOFT
+301,Delcatty,sprite/0301/,Walk,6,3,CHUNSOFT / Ginnie
+302,Sableye,sprite/0302/,Walk,6,3,CHUNSOFT
+303,Mawile,sprite/0303/,Walk,6,3,CHUNSOFT
+304,Aron,sprite/0304/,Walk,6,3,CHUNSOFT / Emboarger
+305,Lairon,sprite/0305/,Walk,6,3,CHUNSOFT
+306,Aggron,sprite/0306/,Walk,6,3,CHUNSOFT
+307,Meditite,sprite/0307/,Walk,6,4,CHUNSOFT
+308,Medicham,sprite/0308/,Walk,6,3,CHUNSOFT
+309,Electrike,sprite/0309/,Walk,6,3,CHUNSOFT / JFain
+310,Manectric,sprite/0310/,Walk,6,3,CHUNSOFT / Caitemis
+311,Plusle,sprite/0311/,Walk,6,3,CHUNSOFT / baronessfaron
+312,Minun,sprite/0312/,Walk,6,3,CHUNSOFT / baronessfaron
+313,Volbeat,sprite/0313/,Walk,6,4,CHUNSOFT
+314,Illumise,sprite/0314/,Hover,6,4,CHUNSOFT
+315,Roselia,sprite/0315/,Walk,6,3,CHUNSOFT / JFain
+316,Gulpin,sprite/0316/,Walk,6,4,CHUNSOFT
+317,Swalot,sprite/0317/,Walk,6,4,CHUNSOFT
+318,Carvanha,sprite/0318/,Walk,6,3,CHUNSOFT
+319,Sharpedo,sprite/0319/,Walk,6,4,CHUNSOFT
+320,Wailmer,sprite/0320/,Walk,6,4,CHUNSOFT
+321,Wailord,sprite/0321/,Walk,6,4,CHUNSOFT
+322,Numel,sprite/0322/,Walk,6,3,CHUNSOFT
+323,Camerupt,sprite/0323/,Walk,6,3,CHUNSOFT
+324,Torkoal,sprite/0324/,Walk,6,3,CHUNSOFT
+325,Spoink,sprite/0325/,Walk,6,4,CHUNSOFT
+326,Grumpig,sprite/0326/,Walk,6,3,CHUNSOFT
+327,Spinda,sprite/0327/,Walk,6,4,CHUNSOFT / JFain
+328,Trapinch,sprite/0328/,Walk,6,3,CHUNSOFT / Caitemis / Emmuffin
+329,Vibrava,sprite/0329/,Walk,6,4,CHUNSOFT
+330,Flygon,sprite/0330/,Walk,6,3,CHUNSOFT
+331,Cacnea,sprite/0331/,Walk,6,3,CHUNSOFT
+332,Cacturne,sprite/0332/,Walk,6,3,CHUNSOFT
+333,Swablu,sprite/0333/,Hover,6,1,CHUNSOFT / Emmuffin
+334,Altaria,sprite/0334/,Hover,6,1,CHUNSOFT / TawnySoup
+335,Zangoose,sprite/0335/,Walk,6,3,CHUNSOFT / KCN015
+336,Seviper,sprite/0336/,Walk,6,3,CHUNSOFT
+337,Lunatone,sprite/0337/,Walk,6,4,CHUNSOFT
+338,Solrock,sprite/0338/,Walk,6,4,CHUNSOFT
+339,Barboach,sprite/0339/,Walk,6,4,CHUNSOFT
+340,Whiscash,sprite/0340/,Walk,6,4,CHUNSOFT
+341,Corphish,sprite/0341/,Walk,6,3,CHUNSOFT / Caitemis
+342,Crawdaunt,sprite/0342/,Walk,6,3,CHUNSOFT
+343,Baltoy,sprite/0343/,Walk,6,3,CHUNSOFT
+344,Claydol,sprite/0344/,Walk,6,4,CHUNSOFT
+345,Lileep,sprite/0345/,Walk,6,3,CHUNSOFT
+346,Cradily,sprite/0346/,Walk,6,3,CHUNSOFT / JFain
+347,Anorith,sprite/0347/,Walk,6,4,CHUNSOFT
+348,Armaldo,sprite/0348/,Walk,6,3,CHUNSOFT
+349,Feebas,sprite/0349/,Walk,6,4,CHUNSOFT
+350,Milotic,sprite/0350/,Walk,6,4,CHUNSOFT
+351,Castform,sprite/0351/,Walk,6,4,CHUNSOFT
+352,Kecleon,sprite/0352/,Walk,6,3,CHUNSOFT / Top_Kec
+353,Shuppet,sprite/0353/,Walk,6,4,CHUNSOFT / Caitemis
+354,Banette,sprite/0354/,Walk,6,3,CHUNSOFT
+355,Duskull,sprite/0355/,Walk,6,4,CHUNSOFT / JFain
+356,Dusclops,sprite/0356/,Walk,6,3,CHUNSOFT
+357,Tropius,sprite/0357/,Hover,6,4,CHUNSOFT / Emmuffin
+358,Chimecho,sprite/0358/,Walk,6,4,CHUNSOFT
+359,Absol,sprite/0359/,Walk,6,3,CHUNSOFT / Deeshura / Top_Kec
+360,Wynaut,sprite/0360/,Walk,6,3,CHUNSOFT
+361,Snorunt,sprite/0361/,Walk,6,3,CHUNSOFT / JFain
+362,Glalie,sprite/0362/,Walk,6,4,CHUNSOFT
+363,Spheal,sprite/0363/,Walk,6,4,CHUNSOFT / JFain
+364,Sealeo,sprite/0364/,Walk,6,4,CHUNSOFT
+365,Walrein,sprite/0365/,Walk,6,4,CHUNSOFT
+366,Clamperl,sprite/0366/,Walk,6,4,CHUNSOFT
+367,Huntail,sprite/0367/,Walk,6,4,CHUNSOFT
+368,Gorebyss,sprite/0368/,Walk,6,3,CHUNSOFT
+369,Relicanth,sprite/0369/,Walk,6,3,CHUNSOFT
+370,Luvdisc,sprite/0370/,Walk,6,4,CHUNSOFT
+371,Bagon,sprite/0371/,Walk,6,3,CHUNSOFT / JFain
+372,Shelgon,sprite/0372/,Walk,6,3,CHUNSOFT
+373,Salamence,sprite/0373/,Walk,6,4,CHUNSOFT / Emmuffin
+374,Beldum,sprite/0374/,Walk,6,4,CHUNSOFT
+375,Metang,sprite/0375/,Walk,6,4,CHUNSOFT
+376,Metagross,sprite/0376/,Walk,6,3,CHUNSOFT
+377,Regirock,sprite/0377/,Walk,6,3,CHUNSOFT
+378,Regice,sprite/0378/,Walk,6,4,CHUNSOFT
+379,Registeel,sprite/0379/,Walk,6,3,CHUNSOFT
+380,Latias,sprite/0380/,Walk,6,2,CHUNSOFT / Emmuffin
+381,Latios,sprite/0381/,Walk,6,4,CHUNSOFT
+382,Kyogre,sprite/0382/,Walk,6,4,CHUNSOFT
+383,Groudon,sprite/0383/,Walk,6,3,CHUNSOFT
+384,Rayquaza,sprite/0384/,Walk,6,4,CHUNSOFT
+385,Jirachi,sprite/0385/,Hover,6,3,CHUNSOFT / Grimlin
+386,Deoxys,sprite/0386/,Walk,6,4,CHUNSOFT
+387,Turtwig,sprite/0387/,Walk,6,3,CHUNSOFT
+388,Grotle,sprite/0388/,Walk,6,3,CHUNSOFT / Caitemis
+389,Torterra,sprite/0389/,Walk,6,3,CHUNSOFT
+390,Chimchar,sprite/0390/,Walk,6,4,CHUNSOFT
+391,Monferno,sprite/0391/,Walk,6,4,CHUNSOFT
+392,Infernape,sprite/0392/,Walk,6,3,CHUNSOFT / Caitemis
+393,Piplup,sprite/0393/,Walk,6,3,CHUNSOFT
+394,Prinplup,sprite/0394/,Walk,6,3,CHUNSOFT
+395,Empoleon,sprite/0395/,Walk,6,3,CHUNSOFT
+396,Starly,sprite/0396/,Hover,6,4,CHUNSOFT / Emboarger / JFain
+397,Staravia,sprite/0397/,Hover,6,4,CHUNSOFT
+398,Staraptor,sprite/0398/,Hover,6,4,CHUNSOFT / Audino
+399,Bidoof,sprite/0399/,Walk,6,3,CHUNSOFT / Emmuffin
+400,Bibarel,sprite/0400/,Walk,6,3,CHUNSOFT
+401,Kricketot,sprite/0401/,Walk,6,3,CHUNSOFT
+402,Kricketune,sprite/0402/,Walk,6,3,CHUNSOFT
+403,Shinx,sprite/0403/,Walk,6,4,CHUNSOFT
+404,Luxio,sprite/0404/,Walk,6,3,CHUNSOFT / Caitemis
+405,Luxray,sprite/0405/,Walk,6,3,CHUNSOFT
+406,Budew,sprite/0406/,Walk,6,3,CHUNSOFT / Uni
+407,Roserade,sprite/0407/,Walk,6,3,CHUNSOFT / JFain / G〜
+408,Cranidos,sprite/0408/,Walk,6,3,CHUNSOFT
+409,Rampardos,sprite/0409/,Walk,6,3,CHUNSOFT
+410,Shieldon,sprite/0410/,Walk,6,3,CHUNSOFT
+411,Bastiodon,sprite/0411/,Walk,6,3,CHUNSOFT
+412,Burmy,sprite/0412/,Walk,6,2,CHUNSOFT / Caitemis
+413,Wormadam,sprite/0413/,Walk,6,3,CHUNSOFT
+414,Mothim,sprite/0414/,Hover,6,2,CHUNSOFT
+415,Combee,sprite/0415/,Hover,6,4,CHUNSOFT
+416,Vespiquen,sprite/0416/,Walk,6,4,CHUNSOFT
+417,Pachirisu,sprite/0417/,Walk,6,3,CHUNSOFT / JFain / baronessfaron
+418,Buizel,sprite/0418/,Walk,6,3,CHUNSOFT / Reimu\_needs\_$$$
+419,Floatzel,sprite/0419/,Walk,6,3,CHUNSOFT
+420,Cherubi,sprite/0420/,Walk,6,3,CHUNSOFT
+421,Cherrim,sprite/0421/,Walk,6,3,CHUNSOFT
+422,Shellos,sprite/0422/,Walk,6,4,CHUNSOFT
+423,Gastrodon,sprite/0423/,Walk,6,4,CHUNSOFT
+424,Ambipom,sprite/0424/,Walk,6,3,CHUNSOFT
+425,Drifloon,sprite/0425/,Walk,6,4,CHUNSOFT
+426,Drifblim,sprite/0426/,Walk,6,4,CHUNSOFT
+427,Buneary,sprite/0427/,Walk,6,4,CHUNSOFT / JFain
+428,Lopunny,sprite/0428/,Walk,6,4,CHUNSOFT / JFain
+429,Mismagius,sprite/0429/,Walk,6,4,CHUNSOFT
+430,Honchkrow,sprite/0430/,Hover,6,4,CHUNSOFT / Caitemis
+431,Glameow,sprite/0431/,Walk,6,3,CHUNSOFT / baronessfaron
+432,Purugly,sprite/0432/,Walk,6,3,CHUNSOFT
+433,Chingling,sprite/0433/,Walk,6,4,CHUNSOFT / anomalocaris
+434,Stunky,sprite/0434/,Walk,6,3,CHUNSOFT / JFain
+435,Skuntank,sprite/0435/,Walk,6,3,CHUNSOFT
+436,Bronzor,sprite/0436/,Walk,6,4,CHUNSOFT
+437,Bronzong,sprite/0437/,Walk,6,4,CHUNSOFT
+438,Bonsly,sprite/0438/,Walk,6,3,CHUNSOFT
+439,Mime Jr.,sprite/0439/,Walk,6,3,CHUNSOFT / JFain
+440,Happiny,sprite/0440/,Walk,6,3,CHUNSOFT / JFain
+441,Chatot,sprite/0441/,Walk,6,4,CHUNSOFT / JFain
+442,Spiritomb,sprite/0442/,Walk,6,4,CHUNSOFT
+443,Gible,sprite/0443/,Walk,6,3,CHUNSOFT
+444,Gabite,sprite/0444/,Walk,6,3,CHUNSOFT
+445,Garchomp,sprite/0445/,Walk,6,3,CHUNSOFT
+446,Munchlax,sprite/0446/,Walk,6,3,CHUNSOFT
+447,Riolu,sprite/0447/,Walk,6,3,CHUNSOFT
+448,Lucario,sprite/0448/,Walk,6,3,CHUNSOFT / Emmuffin
+449,Hippopotas,sprite/0449/,Walk,6,3,CHUNSOFT
+450,Hippowdon,sprite/0450/,Walk,6,3,CHUNSOFT
+451,Skorupi,sprite/0451/,Walk,6,3,CHUNSOFT
+452,Drapion,sprite/0452/,Walk,6,3,CHUNSOFT
+453,Croagunk,sprite/0453/,Walk,6,3,CHUNSOFT / Caitemis
+454,Toxicroak,sprite/0454/,Walk,6,3,CHUNSOFT
+455,Carnivine,sprite/0455/,Walk,6,4,CHUNSOFT
+456,Finneon,sprite/0456/,Walk,6,4,CHUNSOFT / JFain
+457,Lumineon,sprite/0457/,Walk,6,4,CHUNSOFT
+458,Mantyke,sprite/0458/,Walk,6,4,CHUNSOFT
+459,Snover,sprite/0459/,Walk,6,3,CHUNSOFT
+460,Abomasnow,sprite/0460/,Walk,6,3,CHUNSOFT
+461,Weavile,sprite/0461/,Walk,6,3,CHUNSOFT
+462,Magnezone,sprite/0462/,Walk,6,3,CHUNSOFT
+463,Lickilicky,sprite/0463/,Walk,6,3,CHUNSOFT
+464,Rhyperior,sprite/0464/,Walk,6,3,CHUNSOFT
+465,Tangrowth,sprite/0465/,Walk,6,3,CHUNSOFT
+466,Electivire,sprite/0466/,Walk,6,3,CHUNSOFT
+467,Magmortar,sprite/0467/,Walk,6,3,CHUNSOFT
+468,Togekiss,sprite/0468/,Hover,6,2,CHUNSOFT
+469,Yanmega,sprite/0469/,Walk,6,4,CHUNSOFT
+470,Leafeon,sprite/0470/,Walk,6,3,CHUNSOFT / baronessfaron
+471,Glaceon,sprite/0471/,Walk,6,3,CHUNSOFT / JFain / baronessfaron
+472,Gliscor,sprite/0472/,Hover,6,4,CHUNSOFT
+473,Mamoswine,sprite/0473/,Walk,6,3,CHUNSOFT
+474,Porygon-Z,sprite/0474/,Walk,6,4,CHUNSOFT / Caitemis
+475,Gallade,sprite/0475/,Walk,6,3,CHUNSOFT
+476,Probopass,sprite/0476/,Walk,6,3,CHUNSOFT
+477,Dusknoir,sprite/0477/,Walk,6,3,CHUNSOFT / Caitemis
+478,Froslass,sprite/0478/,Walk,6,4,CHUNSOFT
+479,Rotom,sprite/0479/,Walk,6,4,CHUNSOFT
+480,Uxie,sprite/0480/,Hover,6,4,CHUNSOFT
+481,Mesprit,sprite/0481/,Hover,6,4,CHUNSOFT / baronessfaron
+482,Azelf,sprite/0482/,Hover,6,4,CHUNSOFT
+483,Dialga,sprite/0483/,Walk,6,3,CHUNSOFT
+484,Palkia,sprite/0484/,Walk,6,3,CHUNSOFT
+485,Heatran,sprite/0485/,Walk,6,3,CHUNSOFT
+486,Regigigas,sprite/0486/,Walk,6,3,CHUNSOFT
+487,Giratina,sprite/0487/,Walk,6,3,CHUNSOFT
+488,Cresselia,sprite/0488/,Walk,6,4,CHUNSOFT / baronessfaron
+489,Phione,sprite/0489/,Walk,6,4,CHUNSOFT / Emmuffin
+490,Manaphy,sprite/0490/,Walk,6,4,CHUNSOFT / JFain
+491,Darkrai,sprite/0491/,Walk,6,4,CHUNSOFT / baronessfaron
+492,Shaymin,sprite/0492/,Walk,6,3,CHUNSOFT / JFain
+493,Arceus,sprite/0493/,Walk,6,3,JFain / baronessfaron
+494,Victini,sprite/0494/,Walk,6,4,baronessfaron
+495,Snivy,sprite/0495/,Walk,6,3,NeroIntruder / G〜
+496,Servine,sprite/0496/,Walk,6,3,NeroIntruder
+497,Serperior,sprite/0497/,Walk,6,4,NeroIntruder
+498,Tepig,sprite/0498/,Walk,6,3,NeroIntruder / Emboarger / NikolaP / 3P1C
+499,Pignite,sprite/0499/,Walk,6,3,NeroIntruder / Emboarger
+500,Emboar,sprite/0500/,Walk,6,3,NeroIntruder / Emboarger
+501,Oshawott,sprite/0501/,Walk,6,3,Emmuffin / ◥θ┴θ◤
+502,Dewott,sprite/0502/,Walk,6,3,JFain
+503,Samurott,sprite/0503/,Walk,6,3,Top_Kec
+504,Patrat,sprite/0504/,Walk,6,4,Pink_no_tori / baronessfaron
+505,Watchog,sprite/0505/,Walk,6,3,baronessfaron
+506,Lillipup,sprite/0506/,Walk,6,4,baronessfaron
+507,Herdier,sprite/0507/,Walk,6,3,LightBlueBlaze
+508,Stoutland,sprite/0508/,Walk,6,3,JFain
+509,Purrloin,sprite/0509/,Walk,6,3,baronessfaron
+510,Liepard,sprite/0510/,Walk,6,3,LightBlueBlaze
+511,Pansage,sprite/0511/,Walk,6,3,Pokejavi.
+512,Simisage,sprite/0512/,Walk,6,3,baronessfaron
+513,Pansear,sprite/0513/,Walk,6,3,AllPatchedUp
+515,Panpour,sprite/0515/,Walk,6,3,Pokejavi.
+517,Munna,sprite/0517/,Walk,6,2,baronessfaron / ShyStarryRain
+518,Musharna,sprite/0518/,Walk,6,3,baronessfaron
+519,Pidove,sprite/0519/,Walk,6,4,powercristal / Caitemis
+521,Unfezant,sprite/0521/,Hover,6,4,Top_Kec
+524,Roggenrola,sprite/0524/,Walk,6,3,powercristal
+525,Boldore,sprite/0525/,Walk,6,3,Soulja
+526,Gigalith,sprite/0526/,Walk,6,3,Soulja
+527,Woobat,sprite/0527/,Shoot,6,3,NeroIntruder / ShyStarryRain
+528,Swoobat,sprite/0528/,Hover,6,3,NeroIntruder
+529,Drilbur,sprite/0529/,Walk,6,3,baronessfaron
+530,Excadrill,sprite/0530/,Walk,6,3,Soulja / Skycloud383
+531,Audino,sprite/0531/,Walk,6,3,baronessfaron / Emmuffin
+532,Timburr,sprite/0532/,Walk,6,3,Katach314
+533,Gurdurr,sprite/0533/,Walk,6,3,Soulja / Inv3rse / Katach314
+534,Conkeldurr,sprite/0534/,Walk,6,3,Inv3rse / Soulja
+535,Tympole,sprite/0535/,Walk,6,4,JFain
+536,Palpitoad,sprite/0536/,Walk,6,3,JFain
+537,Seismitoad,sprite/0537/,Walk,6,3,Soulja
+539,Sawk,sprite/0539/,Walk,6,3,Emmuffin
+540,Sewaddle,sprite/0540/,Walk,6,4,Emboarger
+541,Swadloon,sprite/0541/,Walk,6,3,baronessfaron
+542,Leavanny,sprite/0542/,Walk,6,4,baronessfaron / G〜
+543,Venipede,sprite/0543/,Walk,6,3,baronessfaron / pi3.14 / Soulja / JFain
+544,Whirlipede,sprite/0544/,Walk,6,3,G〜 / Soulja
+545,Scolipede,sprite/0545/,Walk,6,3,baronessfaron
+546,Cottonee,sprite/0546/,Walk,6,4,Emmuffin
+547,Whimsicott,sprite/0547/,Walk,6,3,JFain
+548,Petilil,sprite/0548/,Walk,6,3,Emmuffin
+549,Lilligant,sprite/0549/,Walk,6,3,metalbear / baronessfaron / powercristal / G〜
+550,Basculin,sprite/0550/,Walk,6,3,Pink_no_tori
+551,Sandile,sprite/0551/,Walk,6,3,Noivern / baronessfaron
+552,Krokorok,sprite/0552/,Walk,6,3,Soulja
+553,Krookodile,sprite/0553/,Walk,6,3,Soulja
+554,Darumaka,sprite/0554/,Walk,6,3,Pink_no_tori / baronessfaron
+555,Darmanitan,sprite/0555/,Walk,6,3,Soulja / Michael12
+556,Maractus,sprite/0556/,Walk,6,3,JFain
+557,Dwebble,sprite/0557/,Walk,6,3,Pink_no_tori / Leif
+559,Scraggy,sprite/0559/,Walk,6,3,Soulja
+560,Scrafty,sprite/0560/,Walk,6,3,baronessfaron
+561,Sigilyph,sprite/0561/,Walk,6,3,Soulja
+562,Yamask,sprite/0562/,Walk,6,4,Michael12 / baronessfaron
+563,Cofagrigus,sprite/0563/,Walk,6,3,Pink_no_tori / baronessfaron
+566,Archen,sprite/0566/,Walk,6,3,Soulja
+567,Archeops,sprite/0567/,Hover,6,2,Top_Kec
+568,Trubbish,sprite/0568/,Walk,6,4,powercristal / cyboy_bit
+569,Garbodor,sprite/0569/,Walk,6,3,baronessfaron
+570,Zorua,sprite/0570/,Walk,6,4,Emmuffin / baronessfaron
+571,Zoroark,sprite/0571/,Walk,6,3,baronessfaron
+572,Minccino,sprite/0572/,Walk,6,3,baronessfaron / powercristal
+573,Cinccino,sprite/0573/,Walk,6,3,baronessfaron / Emmuffin
+574,Gothita,sprite/0574/,Walk,6,3,baronessfaron
+575,Gothorita,sprite/0575/,Walk,6,3,baronessfaron
+576,Gothitelle,sprite/0576/,Walk,6,3,baronessfaron
+577,Solosis,sprite/0577/,Walk,6,4,◥θ┴θ◤ / Uni
+578,Duosion,sprite/0578/,Walk,6,3,powercristal / Caitemis / baronessfaron / Emmuffin
+579,Reuniclus,sprite/0579/,Walk,6,4,Emmuffin
+580,Ducklett,sprite/0580/,Walk,6,3,baronessfaron
+581,Swanna,sprite/0581/,Walk,6,3,Katach314
+582,Vanillite,sprite/0582/,Walk,6,4,baronessfaron
+583,Vanillish,sprite/0583/,Walk,6,4,JFain
+584,Vanilluxe,sprite/0584/,Walk,6,3,baronessfaron
+585,Deerling,sprite/0585/,Walk,6,4,baronessfaron
+586,Sawsbuck,sprite/0586/,Walk,6,4,baronessfaron
+587,Emolga,sprite/0587/,Walk,6,3,baronessfaron
+588,Karrablast,sprite/0588/,Walk,6,3,Pink_no_tori / Pokejavi.
+589,Escavalier,sprite/0589/,Charge,6,2,JFain
+590,Foongus,sprite/0590/,Walk,6,3,JFain
+593,Jellicent,sprite/0593/,Walk,6,4,G〜
+594,Alomomola,sprite/0594/,Walk,6,4,baronessfaron / Inv3rse
+595,Joltik,sprite/0595/,Walk,6,3,baronessfaron
+596,Galvantula,sprite/0596/,Walk,6,3,JFain
+597,Ferroseed,sprite/0597/,Walk,6,4,G〜 / Emmuffin
+598,Ferrothorn,sprite/0598/,Walk,6,4,Top_Kec
+599,Klink,sprite/0599/,Walk,6,4,baronessfaron / stressparticles
+600,Klang,sprite/0600/,Walk,6,4,baronessfaron
+601,Klinklang,sprite/0601/,Walk,6,4,baronessfaron
+602,Tynamo,sprite/0602/,Walk,6,4,mosscoated
+603,Eelektrik,sprite/0603/,Walk,6,3,powercristal / Soulja / Emmuffin
+604,Eelektross,sprite/0604/,Walk,6,4,Soulja
+605,Elgyem,sprite/0605/,Walk,6,4,Limomon / Soulja
+606,Beheeyem,sprite/0606/,Walk,6,4,Soulja
+607,Litwick,sprite/0607/,Walk,6,3,Emmuffin
+608,Lampent,sprite/0608/,Walk,6,4,baronessfaron
+609,Chandelure,sprite/0609/,Walk,6,4,baronessfaron
+610,Axew,sprite/0610/,Walk,6,3,baronessfaron / G〜 / FrivolousAqua
+611,Fraxure,sprite/0611/,Walk,6,3,Top_Kec
+612,Haxorus,sprite/0612/,Walk,6,3,Pink_no_tori / baronessfaron / Deeshura
+613,Cubchoo,sprite/0613/,Walk,6,3,Emboarger
+614,Beartic,sprite/0614/,Walk,6,3,baronessfaron
+615,Cryogonal,sprite/0615/,Walk,6,4,baronessfaron
+617,Accelgor,sprite/0617/,Walk,6,4,Johanne2
+618,Stunfisk,sprite/0618/,Idle,6,1,Emmuffin
+619,Mienfoo,sprite/0619/,Walk,6,3,JFain
+620,Mienshao,sprite/0620/,Walk,6,3,baronessfaron
+621,Druddigon,sprite/0621/,Walk,6,3,baronessfaron
+622,Golett,sprite/0622/,Walk,6,3,Soulja
+623,Golurk,sprite/0623/,Walk,6,3,Soulja / baronessfaron
+624,Pawniard,sprite/0624/,Walk,6,3,baronessfaron
+625,Bisharp,sprite/0625/,Walk,6,3,Emmuffin
+627,Rufflet,sprite/0627/,Walk,6,4,baronessfaron / ◥θ┴θ◤
+628,Braviary,sprite/0628/,Hover,6,4,Caitemis
+629,Vullaby,sprite/0629/,Walk,6,3,baronessfaron
+630,Mandibuzz,sprite/0630/,Walk,6,3,powercristal
+631,Heatmor,sprite/0631/,Walk,6,3,baronessfaron
+632,Durant,sprite/0632/,Walk,6,3,baronessfaron
+633,Deino,sprite/0633/,Walk,6,3,Jhony-Rex / Emboarger / Uni
+634,Zweilous,sprite/0634/,Walk,6,3,Pink_no_tori / baronessfaron
+635,Hydreigon,sprite/0635/,Walk,6,4,Top_Kec
+636,Larvesta,sprite/0636/,Walk,6,3,baronessfaron
+637,Volcarona,sprite/0637/,Walk,6,3,powercristal / pi3.14 / Soulja
+638,Cobalion,sprite/0638/,Walk,6,3,powercristal / Noo / Deeshura
+639,Terrakion,sprite/0639/,Walk,6,3,Emmuffin
+640,Virizion,sprite/0640/,Walk,6,3,baronessfaron
+641,Tornadus,sprite/0641/,Walk,6,4,Top_Kec
+642,Thundurus,sprite/0642/,Walk,6,4,Top_Kec
+643,Reshiram,sprite/0643/,Walk,6,4,Top_Kec
+644,Zekrom,sprite/0644/,Walk,6,4,Top_Kec
+645,Landorus,sprite/0645/,Walk,6,4,Top_Kec
+646,Kyurem,sprite/0646/,Walk,6,3,Emmuffin
+647,Keldeo,sprite/0647/,Walk,6,3,baronessfaron
+648,Meloetta,sprite/0648/,Walk,6,3,baronessfaron / Ariakyu
+649,Genesect,sprite/0649/,Walk,6,3,Emboarger
+650,Chespin,sprite/0650/,Walk,6,3,Emmuffin / G〜
+651,Quilladin,sprite/0651/,Walk,6,3,◥θ┴θ◤ / baronessfaron / Soulja
+652,Chesnaught,sprite/0652/,Walk,6,3,Soulja
+653,Fennekin,sprite/0653/,Walk,6,4,Smalusion / Emmuffin
+654,Braixen,sprite/0654/,Walk,6,3,Emmuffin / baronessfaron
+655,Delphox,sprite/0655/,Walk,6,3,Jhony-Rex / Emmuffin
+656,Froakie,sprite/0656/,Walk,6,4,Emmuffin
+657,Frogadier,sprite/0657/,Walk,6,3,Caitemis
+658,Greninja,sprite/0658/,Walk,6,3,Jhony-Rex / Soulja
+659,Bunnelby,sprite/0659/,Walk,6,4,pi3.14 / baronessfaron
+660,Diggersby,sprite/0660/,Walk,6,3,pi3.14 / Soulja
+661,Fletchling,sprite/0661/,Walk,6,4,Axcel
+662,Fletchinder,sprite/0662/,Hover,6,1,Emmuffin / Soulja
+663,Talonflame,sprite/0663/,Hover,6,4,Michael12 / Soulja / Emmuffin
+664,Scatterbug,sprite/0664/,Walk,6,4,Riodise / baronessfaron
+665,Spewpa,sprite/0665/,Walk,6,3,Emmuffin / baronessfaron
+666,Vivillon,sprite/0666/,Walk,6,4,Emmuffin
+667,Litleo,sprite/0667/,Walk,6,4,Caitemis
+668,Pyroar,sprite/0668/0000/0000/0002/,Walk,6,3,baronessfaron / ZoroarkDX
+669,Flabébé,sprite/0669/,Walk,6,4,baronessfaron
+670,Floette,sprite/0670/,Walk,6,4,baronessfaron
+671,Florges,sprite/0671/,Walk,6,3,baronessfaron
+672,Skiddo,sprite/0672/,Walk,6,4,TawnySoup
+673,Gogoat,sprite/0673/,Walk,6,4,JFain
+674,Pancham,sprite/0674/,Walk,6,3,baronessfaron
+675,Pangoro,sprite/0675/,Walk,6,3,Soulja
+676,Furfrou,sprite/0676/,Walk,6,3,baronessfaron
+677,Espurr,sprite/0677/,Walk,6,3,NeroIntruder
+678,Meowstic,sprite/0678/,Walk,6,3,NeroIntruder / Emmuffin
+679,Honedge,sprite/0679/,Walk,6,4,Emmuffin
+680,Doublade,sprite/0680/,Walk,6,4,Emmuffin
+681,Aegislash,sprite/0681/,Walk,6,4,Top_Kec
+682,Spritzee,sprite/0682/,Hover,6,3,baronessfaron
+683,Aromatisse,sprite/0683/,Idle,6,1,baronessfaron / stressparticles
+684,Swirlix,sprite/0684/,Walk,6,3,mixy:3
+685,Slurpuff,sprite/0685/,Walk,6,3,mixy:3
+686,Inkay,sprite/0686/,Walk,6,3,baronessfaron
+687,Malamar,sprite/0687/,Walk,6,4,Soulja / pi3.14 / JFain
+688,Binacle,sprite/0688/,Walk,6,4,Soulja
+689,Barbaracle,sprite/0689/,Walk,6,3,Soulja
+690,Skrelp,sprite/0690/,Walk,6,3,Top_Kec
+691,Dragalge,sprite/0691/,Walk,6,3,baronessfaron
+692,Clauncher,sprite/0692/,Walk,6,3,Jhony-Rex / baronessfaron
+693,Clawitzer,sprite/0693/,Walk,6,3,Pink_no_tori / baronessfaron
+694,Helioptile,sprite/0694/,Walk,6,3,Emmuffin / Leif
+695,Heliolisk,sprite/0695/,Walk,6,3,Emmuffin
+696,Tyrunt,sprite/0696/,Walk,6,3,NeroIntruder / baronessfaron / Tainted#3886
+697,Tyrantrum,sprite/0697/,Walk,6,3,Soulja / Jhony-Rex
+698,Amaura,sprite/0698/,Walk,6,3,Emmuffin
+699,Aurorus,sprite/0699/,Walk,6,3,Emmuffin
+700,Sylveon,sprite/0700/,Walk,6,3,baronessfaron
+701,Hawlucha,sprite/0701/,Walk,6,3,Emmuffin
+702,Dedenne,sprite/0702/,Walk,6,3,Inv3rse / baronessfaron
+703,Carbink,sprite/0703/,Walk,6,3,Caitemis
+704,Goomy,sprite/0704/,Walk,6,4,Emmuffin
+705,Sliggoo,sprite/0705/,Walk,6,3,NeroIntruder / Emmuffin
+706,Goodra,sprite/0706/,Walk,6,3,Emmuffin
+707,Klefki,sprite/0707/,Walk,6,4,◥θ┴θ◤ / Emmuffin
+708,Phantump,sprite/0708/,Walk,6,4,Emmuffin / ShyStarryRain
+709,Trevenant,sprite/0709/,Walk,6,3,baronessfaron
+710,Pumpkaboo,sprite/0710/,Walk,6,4,baronessfaron
+711,Gourgeist,sprite/0711/,Charge,6,2,JFain / baronessfaron
+712,Bergmite,sprite/0712/,Walk,6,3,baronessfaron
+713,Avalugg,sprite/0713/,Walk,6,3,baronessfaron
+714,Noibat,sprite/0714/,Shoot,6,3,JFain / Emboarger / G〜 / baronessfaron
+715,Noivern,sprite/0715/,Hover,6,2,Soulja / Top_Kec
+716,Xerneas,sprite/0716/,Walk,6,3,baronessfaron
+717,Yveltal,sprite/0717/,Walk,6,4,Deleca7755 / Top_Kec
+718,Zygarde,sprite/0718/,Walk,6,3,Soulja / Jhony-Rex / Emmuffin / Deeshura / DeltaL
+719,Diancie,sprite/0719/,Walk,6,3,Emmuffin
+720,Hoopa,sprite/0720/,Walk,6,4,programmedsleepstate
+721,Volcanion,sprite/0721/,Walk,6,3,Dejais
+722,Rowlet,sprite/0722/,Walk,6,3,Reimu\_needs\_$$$ / Emmuffin
+723,Dartrix,sprite/0723/,Walk,6,3,Reimu\_needs\_$$$
+724,Decidueye,sprite/0724/,Walk,6,3,Reimu\_needs\_$$$ / Audino
+725,Litten,sprite/0725/,Walk,6,4,Top_Kec
+726,Torracat,sprite/0726/,Walk,6,3,baronessfaron / ◥θ┴θ◤ / Kawaiitron
+727,Incineroar,sprite/0727/,Walk,6,3,avalancheman / G〜 / mixy:3 / JFain
+728,Popplio,sprite/0728/,Walk,6,3,◥θ┴θ◤ / JFain
+729,Brionne,sprite/0729/,Walk,6,4,◥θ┴θ◤ / baronessfaron
+730,Primarina,sprite/0730/,Walk,6,4,baronessfaron / ◥θ┴θ◤ / JFain
+731,Pikipek,sprite/0731/,Hover,6,4,FlowerSnek
+733,Toucannon,sprite/0733/,Idle,6,1,G〜
+734,Yungoos,sprite/0734/,Walk,6,3,baronessfaron
+736,Grubbin,sprite/0736/,Walk,6,3,Soulja
+737,Charjabug,sprite/0737/,Walk,6,4,Soulja
+738,Vikavolt,sprite/0738/,Walk,6,4,Soulja
+739,Crabrawler,sprite/0739/,Walk,6,3,Soulja
+740,Crabominable,sprite/0740/,Walk,6,3,Soulja
+741,Oricorio,sprite/0741/,Walk,6,3,baronessfaron
+742,Cutiefly,sprite/0742/,Hover,6,3,baronessfaron / Mitsubachi / Emmuffin
+743,Ribombee,sprite/0743/,Hover,6,3,baronessfaron
+744,Rockruff,sprite/0744/,Walk,6,4,baronessfaron
+745,Lycanroc,sprite/0745/,Walk,6,3,baronessfaron / Emmuffin / JFain
+746,Wishiwashi,sprite/0746/,Walk,6,3,baronessfaron
+747,Mareanie,sprite/0747/,Walk,6,4,baronessfaron
+748,Toxapex,sprite/0748/,Walk,6,4,baronessfaron
+749,Mudbray,sprite/0749/,Walk,6,3,Ichor / bwappi
+750,Mudsdale,sprite/0750/,Walk,6,3,bwappi
+751,Dewpider,sprite/0751/,Walk,6,3,Soulja
+752,Araquanid,sprite/0752/,Walk,6,3,Soulja
+753,Fomantis,sprite/0753/,Walk,6,3,Emmuffin
+754,Lurantis,sprite/0754/,Walk,6,3,baronessfaron
+755,Morelull,sprite/0755/,Walk,6,4,baronessfaron
+757,Salandit,sprite/0757/,Walk,6,3,baronessfaron / Soulja
+758,Salazzle,sprite/0758/,Walk,6,3,Soulja
+759,Stufful,sprite/0759/,Walk,6,3,JFain
+760,Bewear,sprite/0760/,Walk,6,3,baronessfaron
+761,Bounsweet,sprite/0761/,Walk,6,3,baronessfaron
+762,Steenee,sprite/0762/,Walk,6,3,JFain
+763,Tsareena,sprite/0763/,Walk,6,3,baronessfaron
+764,Comfey,sprite/0764/,Walk,6,4,baronessfaron
+766,Passimian,sprite/0766/,Walk,6,3,baronessfaron
+767,Wimpod,sprite/0767/,Walk,6,3,Soulja
+768,Golisopod,sprite/0768/,Walk,6,3,Soulja / Michael12
+769,Sandygast,sprite/0769/,Walk,6,3,Emmuffin
+770,Palossand,sprite/0770/,Walk,6,4,baronessfaron
+771,Pyukumuku,sprite/0771/,Walk,6,4,G〜 / Soulja
+772,Type: Null,sprite/0772/,Walk,6,3,Top_Kec
+773,Silvally,sprite/0773/,Walk,6,3,Top_Kec
+774,Minior,sprite/0774/,Walk,6,4,baronessfaron
+775,Komala,sprite/0775/,Walk,6,4,Emmuffin
+776,Turtonator,sprite/0776/,Walk,6,3,Emmuffin
+777,Togedemaru,sprite/0777/,Walk,6,3,Emmuffin
+778,Mimikyu,sprite/0778/,Walk,6,3,baronessfaron
+779,Bruxish,sprite/0779/,Walk,6,4,baronessfaron
+780,Drampa,sprite/0780/,Walk,6,3,Emmuffin
+781,Dhelmise,sprite/0781/,Walk,6,4,baronessfaron
+782,Jangmo-o,sprite/0782/,Walk,6,3,Top_Kec / Soulja
+783,Hakamo-o,sprite/0783/,Walk,6,3,Top_Kec
+784,Kommo-o,sprite/0784/,Walk,6,3,Top_Kec
+785,Tapu Koko,sprite/0785/,Walk,6,3,baronessfaron
+786,Tapu Lele,sprite/0786/,Walk,6,3,baronessfaron
+787,Tapu Bulu,sprite/0787/,Walk,6,3,JFain
+788,Tapu Fini,sprite/0788/,Walk,6,3,JFain / baronessfaron
+789,Cosmog,sprite/0789/,Walk,6,3,Emboarger / Yari
+790,Cosmoem,sprite/0790/,Walk,6,4,baronessfaron
+791,Solgaleo,sprite/0791/,Walk,6,3,nataniel-sama
+792,Lunala,sprite/0792/,Walk,6,3,baronessfaron
+793,Nihilego,sprite/0793/,Walk,6,4,Emmuffin
+794,Buzzwole,sprite/0794/,Walk,6,4,Top_Kec / Soulja
+795,Pheromosa,sprite/0795/,Walk,6,3,baronessfaron / Emmuffin
+796,Xurkitree,sprite/0796/,Walk,6,4,Top_Kec
+797,Celesteela,sprite/0797/,Walk,6,4,Top_Kec
+798,Kartana,sprite/0798/,Walk,6,4,Top_Kec / Soulja
+799,Guzzlord,sprite/0799/,Walk,6,3,Top_Kec
+800,Necrozma,sprite/0800/,Walk,6,4,Jhony-Rex / Top_Kec / Deeshura
+801,Magearna,sprite/0801/,Walk,6,3,baronessfaron
+802,Marshadow,sprite/0802/,Walk,6,3,Dejais
+803,Poipole,sprite/0803/,Walk,6,4,Emboarger
+804,Naganadel,sprite/0804/,Walk,6,3,Top_Kec
+805,Stakataka,sprite/0805/,Walk,6,3,Top_Kec
+806,Blacephalon,sprite/0806/,Walk,6,4,Top_Kec
+807,Zeraora,sprite/0807/,Walk,6,3,Emmuffin / Caitemis
+808,Meltan,sprite/0808/,Walk,6,3,FlowerSnek
+809,Melmetal,sprite/0809/,Walk,6,3,Jhony-Rex / DeltaL / Soulja
+810,Grookey,sprite/0810/,Walk,6,4,bwappi / JFain
+811,Thwackey,sprite/0811/,Walk,6,3,baronessfaron
+812,Rillaboom,sprite/0812/,Walk,6,3,baronessfaron
+813,Scorbunny,sprite/0813/,Walk,6,3,NeroIntruder / Emmuffin
+814,Raboot,sprite/0814/,Walk,6,3,Emmuffin
+815,Cinderace,sprite/0815/,Walk,6,3,NeroIntruder
+816,Sobble,sprite/0816/,Walk,6,3,JFain / G〜 / baronessfaron
+817,Drizzile,sprite/0817/,Walk,6,3,JFain
+818,Inteleon,sprite/0818/,Walk,6,3,TawnySoup
+819,Skwovet,sprite/0819/,Walk,6,3,Jhony-Rex / Soulja
+820,Greedent,sprite/0820/,Walk,6,3,Jhony-Rex / Soulja
+821,Rookidee,sprite/0821/,Walk,6,4,Michael12 / Soulja / Caitemis
+822,Corvisquire,sprite/0822/,Hover,6,4,Emmuffin
+823,Corviknight,sprite/0823/,Hover,6,4,nataniel-sama / ◥θ┴θ◤ / G〜 / Soulja
+824,Blipbug,sprite/0824/,Walk,6,4,Soulja
+825,Dottler,sprite/0825/,Walk,6,3,Soulja
+826,Orbeetle,sprite/0826/,Walk,6,4,Jhony-Rex / Soulja
+827,Nickit,sprite/0827/,Walk,6,4,Top_Kec
+828,Thievul,sprite/0828/,Walk,6,3,Smalusion
+829,Gossifleur,sprite/0829/,Walk,6,4,baronessfaron
+830,Eldegoss,sprite/0830/,Walk,6,4,Top_Kec / Emmuffin
+831,Wooloo,sprite/0831/,Walk,6,3,Emmuffin / JFain
+832,Dubwool,sprite/0832/,Walk,6,3,Top_Kec
+833,Chewtle,sprite/0833/,Walk,6,3,nataniel-sama / Emmuffin / Soulja
+834,Drednaw,sprite/0834/,Walk,6,3,nataniel-sama / Soulja
+835,Yamper,sprite/0835/,Walk,6,4,RelicCipher / baronessfaron / Emmuffin
+836,Boltund,sprite/0836/,Walk,6,3,Top_Kec
+837,Rolycoly,sprite/0837/,Walk,6,4,baronessfaron
+838,Carkol,sprite/0838/,Walk,6,3,baronessfaron
+840,Applin,sprite/0840/,Walk,6,4,Emmuffin
+841,Flapple,sprite/0841/,Charge,6,2,JFain / Emmuffin
+842,Appletun,sprite/0842/,Walk,6,3,Emmuffin
+843,Silicobra,sprite/0843/,Walk,6,4,Soulja
+844,Sandaconda,sprite/0844/,Walk,6,4,Soulja
+845,Cramorant,sprite/0845/,Walk,6,3,G〜 / Emmuffin / Top_Kec
+846,Arrokuda,sprite/0846/,Walk,6,4,Jhony-Rex / Noo / Caitemis
+847,Barraskewda,sprite/0847/,Walk,6,3,Soulja
+848,Toxel,sprite/0848/,Walk,6,3,baronessfaron
+849,Toxtricity,sprite/0849/,Walk,6,3,baronessfaron
+850,Sizzlipede,sprite/0850/,Walk,6,4,Soulja
+851,Centiskorch,sprite/0851/,Walk,6,3,Soulja
+852,Clobbopus,sprite/0852/,Walk,6,4,Emmuffin / Uni
+853,Grapploct,sprite/0853/,Walk,6,3,Soulja
+854,Sinistea,sprite/0854/,Walk,6,4,baronessfaron
+855,Polteageist,sprite/0855/,Walk,6,4,JFain
+856,Hatenna,sprite/0856/,Walk,6,3,baronessfaron
+857,Hattrem,sprite/0857/,Walk,6,3,baronessfaron
+858,Hatterene,sprite/0858/,Walk,6,4,baronessfaron
+859,Impidimp,sprite/0859/,Walk,6,3,baronessfaron
+860,Morgrem,sprite/0860/,Walk,6,3,JFain / Soulja
+861,Grimmsnarl,sprite/0861/,Walk,6,3,baronessfaron
+862,Obstagoon,sprite/0862/,Walk,6,3,baronessfaron
+863,Perrserker,sprite/0863/,Walk,6,3,Johanne2
+864,Cursola,sprite/0864/,Walk,6,4,JFain
+865,Sirfetch’d,sprite/0865/,Walk,6,3,baronessfaron
+867,Runerigus,sprite/0867/,Walk,6,2,Top_Kec
+868,Milcery,sprite/0868/,Walk,6,3,Riodise
+869,Alcremie,sprite/0869/,Walk,6,3,Emmuffin
+870,Falinks,sprite/0870/0002/,Walk,6,3,◥θ┴θ◤
+871,Pincurchin,sprite/0871/,Walk,6,3,Michael12 / Shadowcrafts
+872,Snom,sprite/0872/,Walk,6,3,JFain / ◥θ┴θ◤
+873,Frosmoth,sprite/0873/,Walk,6,3,Jhony-Rex / Caitemis / Emmuffin
+874,Stonjourner,sprite/0874/,Walk,6,3,baronessfaron / Emmuffin
+875,Eiscue,sprite/0875/,Walk,6,3,baronessfaron
+876,Indeedee,sprite/0876/,Walk,6,3,JFain
+877,Morpeko,sprite/0877/,Walk,6,4,Emmuffin / Uni
+878,Cufant,sprite/0878/,Walk,6,3,Emmuffin
+879,Copperajah,sprite/0879/,Walk,6,3,nataniel-sama / Emmuffin
+880,Dracozolt,sprite/0880/,Walk,6,3,Soulja
+881,Arctozolt,sprite/0881/,Walk,6,3,Soulja
+882,Dracovish,sprite/0882/,Walk,6,3,baronessfaron / JFain
+883,Arctovish,sprite/0883/,Walk,6,3,Soulja
+884,Duraludon,sprite/0884/,Walk,6,3,Soulja
+885,Dreepy,sprite/0885/,Walk,6,3,Jhony-Rex / Caitemis
+886,Drakloak,sprite/0886/,Walk,6,4,Jhony-Rex / Caitemis
+887,Dragapult,sprite/0887/,Walk,6,4,Emmuffin
+888,Zacian,sprite/0888/,Walk,6,3,baronessfaron
+889,Zamazenta,sprite/0889/,Walk,6,3,FerMrack / DeltaL
+890,Eternatus,sprite/0890/,Walk,6,4,Soulja
+891,Kubfu,sprite/0891/,Walk,6,3,Top_Kec
+892,Urshifu,sprite/0892/,Walk,6,3,baronessfaron
+894,Regieleki,sprite/0894/,Walk,6,3,baronessfaron
+895,Regidrago,sprite/0895/,Walk,6,4,baronessfaron
+896,Glastrier,sprite/0896/,Walk,6,3,JFain
+897,Spectrier,sprite/0897/,Walk,6,3,baronessfaron
+898,Calyrex,sprite/0898/,Walk,6,4,FerMrack / DeltaL
+899,Wyrdeer,sprite/0899/,Walk,6,4,VOID
+900,Kleavor,sprite/0900/,Walk,6,3,Soulja
+901,Ursaluna,sprite/0901/,Walk,6,3,Emmuffin / baronessfaron
+902,Basculegion,sprite/0902/,Walk,6,4,Soulja
+903,Sneasler,sprite/0903/,Walk,6,3,Soulja
+904,Overqwil,sprite/0904/,Walk,6,3,JFain
+905,Enamorus,sprite/0905/,Walk,6,4,baronessfaron
+906,Sprigatito,sprite/0906/,Walk,6,4,Emmuffin / baronessfaron
+907,Floragato,sprite/0907/,Walk,6,3,◥θ┴θ◤ / Soulja
+908,Meowscarada,sprite/0908/,Walk,6,4,LazerBlitz / JFain
+909,Fuecoco,sprite/0909/,Walk,6,3,JFain / G〜 / Caitemis
+910,Crocalor,sprite/0910/,Walk,6,3,Soulja / pi3.14
+911,Skeledirge,sprite/0911/,Walk,6,3,Soulja / pi3.14
+912,Quaxly,sprite/0912/,Walk,6,3,JFain / NickOnimura
+913,Quaxwell,sprite/0913/,Walk,6,3,Emmuffin
+914,Quaquaval,sprite/0914/,Walk,6,3,Top_Kec
+915,Lechonk,sprite/0915/,Walk,6,3,Emboarger
+916,Oinkologne,sprite/0916/,Walk,6,3,DavKriz
+917,Tarountula,sprite/0917/,Walk,6,3,G〜
+918,Spidops,sprite/0918/,Walk,6,3,baronessfaron
+919,Nymble,sprite/0919/,Walk,6,4,JFain
+920,Lokix,sprite/0920/,Walk,6,3,Soulja
+921,Pawmi,sprite/0921/,Walk,6,4,ShyStarryRain / JFain
+922,Pawmo,sprite/0922/,Walk,6,3,ShyStarryRain
+923,Pawmot,sprite/0923/,Walk,6,3,baronessfaron
+924,Tandemaus,sprite/0924/,Walk,6,3,baronessfaron
+925,Maushold,sprite/0925/,Walk,6,3,baronessfaron
+926,Fidough,sprite/0926/,Walk,6,4,Emmuffin
+927,Dachsbun,sprite/0927/,Walk,6,3,baronessfaron
+928,Smoliv,sprite/0928/,Walk,6,3,Emmuffin
+929,Dolliv,sprite/0929/,Idle,6,1,G〜
+930,Arboliva,sprite/0930/,Walk,6,3,JFain / pi3.14
+932,Nacli,sprite/0932/,Walk,6,4,DavKriz / baronessfaron
+933,Naclstack,sprite/0933/,Walk,6,3,Soulja / baronessfaron
+934,Garganacl,sprite/0934/,Walk,6,3,baronessfaron
+935,Charcadet,sprite/0935/,Walk,6,3,Emmuffin
+936,Armarouge,sprite/0936/,Walk,6,3,Soulja
+937,Ceruledge,sprite/0937/,Walk,6,3,baronessfaron
+938,Tadbulb,sprite/0938/,Hover,6,4,Inv3rse / Soulja
+939,Bellibolt,sprite/0939/,Walk,6,4,G〜
+940,Wattrel,sprite/0940/,Walk,6,4,Soulja / DavKriz
+941,Kilowattrel,sprite/0941/,Walk,6,4,Soulja / DavKriz
+945,Grafaiai,sprite/0945/,Idle,6,1,G〜
+946,Bramblin,sprite/0946/,Walk,6,4,Johanne2
+948,Toedscool,sprite/0948/,Walk,6,3,pi3.14 / Gelius
+951,Capsakid,sprite/0951/,Walk,6,3,pi3.14 / Soulja
+952,Scovillain,sprite/0952/,Walk,6,3,pi3.14 / Soulja / baronessfaron
+953,Rellor,sprite/0953/,Walk,6,4,Johanne2
+955,Flittle,sprite/0955/,Walk,6,4,Emmuffin
+957,Tinkatink,sprite/0957/,Walk,6,3,JFain
+958,Tinkatuff,sprite/0958/,Walk,6,3,JFain
+959,Tinkaton,sprite/0959/,Walk,6,3,Emmuffin
+960,Wiglett,sprite/0960/,Walk,6,3,Limomon
+961,Wugtrio,sprite/0961/,Walk,6,4,baronessfaron
+962,Bombirdier,sprite/0962/,Hover,6,3,JFain
+963,Finizen,sprite/0963/,Walk,6,4,baronessfaron
+964,Palafin,sprite/0964/,Walk,6,4,baronessfaron
+965,Varoom,sprite/0965/,Walk,6,3,Soulja
+966,Revavroom,sprite/0966/,Walk,6,4,Soulja
+967,Cyclizar,sprite/0967/,Walk,6,4,baronessfaron
+968,Orthworm,sprite/0968/,Walk,6,3,Soulja / DavKriz / baronessfaron
+969,Glimmet,sprite/0969/,Walk,6,4,G〜
+970,Glimmora,sprite/0970/,Walk,6,3,G〜
+971,Greavard,sprite/0971/,Walk,6,3,pi3.14 / baronessfaron
+972,Houndstone,sprite/0972/,Walk,6,3,baronessfaron
+974,Cetoddle,sprite/0974/,Walk,6,4,pi3.14 / DeltaL
+975,Cetitan,sprite/0975/,Walk,6,3,pi3.14 / DeltaL / Soulja
+976,Veluza,sprite/0976/,Walk,6,4,FlowerSnek
+977,Dondozo,sprite/0977/,Walk,6,4,Soulja
+978,Tatsugiri,sprite/0978/,Walk,6,4,Emmuffin
+979,Annihilape,sprite/0979/,Walk,6,3,Top_Kec
+980,Clodsire,sprite/0980/,Walk,6,3,Katach314
+981,Farigiraf,sprite/0981/,Walk,6,3,Top_Kec
+982,Dudunsparce,sprite/0982/,Walk,6,4,pi3.14 / baronessfaron
+983,Kingambit,sprite/0983/,Walk,6,2,Top_Kec
+984,Great Tusk,sprite/0984/,Walk,6,3,G〜 / Soulja
+985,Scream Tail,sprite/0985/,Walk,6,3,baronessfaron
+987,Flutter Mane,sprite/0987/,Walk,6,3,baronessfaron
+988,Slither Wing,sprite/0988/,Walk,6,3,Soulja / baronessfaron
+989,Sandy Shocks,sprite/0989/,Walk,6,3,Soulja / G〜
+990,Iron Treads,sprite/0990/,Idle,6,1,G〜
+991,Iron Bundle,sprite/0991/,Walk,6,3,JFain
+992,Iron Hands,sprite/0992/,Walk,6,3,pi3.14 / Soulja
+994,Iron Moth,sprite/0994/,Walk,6,4,pi3.14 / Soulja
+995,Iron Thorns,sprite/0995/,Walk,6,3,Soulja
+996,Frigibax,sprite/0996/,Walk,6,3,Soulja / pi3.14 / Inv3rse
+997,Arctibax,sprite/0997/,Walk,6,3,Soulja / pi3.14
+998,Baxcalibur,sprite/0998/,Walk,6,3,Soulja / pi3.14
+999,Gimmighoul,sprite/0999/0001/,Walk,6,3,G〜
+1000,Gholdengo,sprite/1000/,Walk,6,3,baronessfaron / G〜
+1003,Ting-Lu,sprite/1003/0001/,Walk,6,3,pi3.14 / DeltaL
+1004,Chi-Yu,sprite/1004/,Walk,6,4,pi3.14 / DeltaL
+1005,Roaring Moon,sprite/1005/,Hover,6,4,FerMrack / Soulja / pi3.14
+1006,Iron Valiant,sprite/1006/,Walk,6,3,Emmuffin
+1007,Koraidon,sprite/1007/,Walk,6,3,baronessfaron
+1008,Miraidon,sprite/1008/0001/,Walk,6,3,Top_Kec
+1009,Walking Wake,sprite/1009/,Walk,6,3,baronessfaron / G〜 / Soulja
+1010,Iron Leaves,sprite/1010/,Walk,6,3,pi3.14 / Emmuffin
+1011,Dipplin,sprite/1011/,Walk,6,3,Soulja
+1012,Poltchageist,sprite/1012/,Walk,6,4,Shadowcrafts / Emmuffin
+1013,Sinistcha,sprite/1013/,Walk,6,4,Shadowcrafts / Emmuffin
+1015,Munkidori,sprite/1015/,Walk,6,3,JFain
+1016,Fezandipiti,sprite/1016/,Hover,6,4,Emmuffin
+1017,Ogerpon,sprite/1017/,Walk,6,4,baronessfaron
+1018,Archaludon,sprite/1018/,Walk,6,3,Soulja
+1019,Hydrapple,sprite/1019/,Walk,6,4,Soulja / Emmuffin
+1020,Gouging Fire,sprite/1020/,Idle,6,1,G〜
+1021,Raging Bolt,sprite/1021/,Idle,6,1,Michael12 / pi3.14 / Caitemis
+1024,Terapagos,sprite/1024/,Walk,6,3,G〜
+1025,Pecharunt,sprite/1025/,Walk,6,4,G〜

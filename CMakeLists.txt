@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.16)
+set(WATCHER "$ENV{WATCHER_SRC}")
+if(NOT WATCHER)
+ set(WATCHER "${CMAKE_CURRENT_LIST_DIR}/../watcher/factory/examples/watcher125")
+endif()
+set(EXTRA_COMPONENT_DIRS "${WATCHER}/managed_components/espressif__esp-sr" "${WATCHER}/managed_components/espressif__esp-dsp" "${WATCHER}/managed_components/espressif__esp_codec_dev")
+set(COMPONENTS main)
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+project(telenda_field)
+# Do not embed the builder's local SDK tree in voice-library diagnostics.
+idf_component_get_property(sr_target espressif__esp-sr COMPONENT_LIB)
+get_filename_component(WATCHER "${WATCHER}" REALPATH)
+target_compile_options(${sr_target} PRIVATE "-fmacro-prefix-map=${WATCHER}=vendor")
