@@ -23,7 +23,7 @@ static void sweep(int n){
 }
 int main(void){
  FILE*f=fopen("field.bin","rb");assert(f&&fread(data,1,sizeof data,f)==sizeof data);fclose(f);
- fb=display;rom=data;initTest();settingsOpen(HOME);sweep(12);
+ fb=display;rom=data;initTest();settingsOpen(HOME);sweep(7);
  for(game=1;game<=53;game++)if(editions[game-1].n)for(int full=0;full<2;full++){
   for(int mark=0;mark<2;mark++){
    readerMarks.pos[game-1][full]=mark*16;readerMenu(full);sweep(menuSize());

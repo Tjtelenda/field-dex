@@ -7,7 +7,7 @@ def sector(n):
  return b+b'\xff'*20+struct.pack('<II',2,zlib.crc32(b,0xffffffff))+b'\xff'*4064
 data={k:P('../dist/'+v+'.bin').read_bytes() for k,v in dict(art='kit-art',archive='field',speech='srmodels',table='check-table').items()}
 data.update(first=sector(1),second=sector(2),app=(P('../dist/telenda_field.bin') if src==P('..') else P('../build/telenda_field.bin')).read_bytes())
-assert hashlib.sha256(data['app']).hexdigest()=='559a024fd99a35754790a7ee28feac951bc1409b2504118d01cb372b4678e0d6'
+assert hashlib.sha256(data['app']).hexdigest()=='f50f3bf59a2bcf8faa6023c90ada1ff4a859346f63362dd6df2e5518743c44dd'
 assert len(data['art'])<0x200000 and len(data['archive'])<0x380000 and len(data['speech'])<0x300000
 payload={k:[hashlib.sha256(v).hexdigest(),base64.b64encode(v).decode()] for k,v in data.items()}
 bundle=P('esp.mjs').read_text()

@@ -1,6 +1,6 @@
 # Voice Lab
 
-**From National Dex on Home, tap L twice, then R to open Voice Lab.** It is also in the Home Menu under double R. Training is optional and offline. The sprite and name identify the exact species before the mic turns on.
+**From National Dex on Home, tap L twice, then R to open Voice Lab.** Training is optional and offline. The sprite and name identify the exact species before the mic turns on.
 
 | Option | How to use it |
 |---|---|

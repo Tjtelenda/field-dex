@@ -97,7 +97,7 @@ static bool init_audio(void){
 }
 static void ident(bool off,bool sound){
  int16_t pcm[2*FXS];
- bool enabled=sound&&codec&&audible(quiet,!off&&button());
+ bool enabled=sound&&codec&&audible(soundMode()!=0,!off&&button());
  if(enabled){
   esp_codec_dev_set_out_vol(codec,volume>32?32:volume);
   gpio_set_level(9,1);WAIT(15);

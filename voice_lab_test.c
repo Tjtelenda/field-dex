@@ -28,7 +28,7 @@ int main(void){
  enter(94);openIndex();dexPress(true,1);dexPress(true,1);assert(homeCursor==HOME_VOICE);
  dexPress(false,1);assert(page==VOICE_LAB&&studio.id==94);
  dexPress(false,2);assert(page==HOME&&homeCursor==HOME_VOICE&&!vlTotal);
- enter(94);openIndex();dexPress(false,2);assert(page==QUICK);shot();dexPress(false,1);assert(page==VOICE_LAB&&studio.id==94);shot();
+ enter(94);openIndex();homeCursor=HOME_VOICE;shot();dexPress(false,1);assert(page==VOICE_LAB&&studio.id==94);shot();
  studioPress(2);shot();studioSample(pcm,22000);assert(!studio.n);
  sampleVoice(0);assert(studio.n==1);studioArt(9,12);fwrite(display,1,sizeof display,shots);
  studioPress(1);assert(!studio.n&&!vlTotal);
@@ -39,11 +39,11 @@ int main(void){
  int seq[]={1,0,2,5};for(int i=0;i<4;i++){for(int j=0;j<seq[i];j++)studioPress(1);studioPress(2);}
  assert(studio.id==1025&&studio.state==VS_RECORD);shot();studioPress(1);studio.action=4;studioPress(2);assert(studio.id==94);
  studioPress(2);shot();studioPress(1);assert(vlKnown(94));studioPress(2);studioPress(2);assert(!vlKnown(94)&&vlMount()&&!vlTotal);
- studio.action=5;studioPress(2);sampleVoice(0);shot();studioPress(3);studioPress(3);assert(page==QUICK);
- quickRow=1;dexPress(false,1);assert(page==CARD&&cardPage==19);progress.ranks[0]=3;
+ studio.action=5;studioPress(2);sampleVoice(0);shot();studioPress(3);studioPress(3);assert(page==HOME);
+ legendFrom=18;page=CARD;cardPage=19;assert(page==CARD&&cardPage==19);progress.ranks[0]=3;
  dexPress(false,1);assert(page==15&&garden.depth==DECOR&&shelf.pick==7&&!shelf.confirm);decorBack();assert(page==CARD&&cardPage==19);
- dexPress(false,2);assert(page==QUICK);dexPress(false,2);assert(page==HOME);
- settingsOpen(HOME);settingRow=3;quiet=true;settingsPress(2);assert(quiet);
+ dexPress(false,2);assert(page==CARD&&cardPage==18);openIndex();
+ settingsOpen(HOME);quiet=true;volumeNext();assert(quiet);
  print_t voices[3]={0};
  for(int i=1;i<=1025;i++){memcpy(&voices[1],&i,sizeof i);assert(vlSave(i,voices));}
  assert(vlMount()&&vlTotal==1025);

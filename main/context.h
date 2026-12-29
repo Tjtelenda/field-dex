@@ -21,6 +21,11 @@ static const InfoTopic *ctxTopic(void){
  }
  return &infoApps[ctxFrom==CARD?3:ctxFrom==VOICE_LAB?HOME_VOICE:ctxFrom==READER?2:5];
 }
+static int ctxCount(void){
+ if((ctxFrom==SETTINGS&&settingsFrom==HOME)||ctxFrom==VOICE_LAB||
+    (ctxFrom==15&&tr.scene==CAMP&&tr.mode==RETURN))return 3;
+ return 4;
+}
 static void ctxPaint(void){
  const InfoTopic *topic=ctxTopic();
  const char *name=ctxFrom==15&&tr.mode!=RETURN?sign[tr.mode]:topic->title;
@@ -37,11 +42,11 @@ static void ctxPaint(void){
   keysBar(ctxHelp?"Prev":"Menu",ctxHelp<5&&topic->cards[ctxHelp+1]?"Next":"Menu");
   return;
  }
- const char *labels[]={ctxAction(),"How to play",quiet?"Sound on":"Sound off","Close menu","Home"};
+ const char *labels[]={ctxAction(),"How to play",soundRowLabel(),"Home"};
  if(ctxFrom!=15)labels[1]="Instructions";
- for(int i=0;i<5;i++){
-  rect(4,21+16*i,120,14,i==ctxRow?SUN:DIM);
-  text(9,24+16*i,labels[i],1,i==ctxRow?BG:IVORY);
+ for(int i=0;i<ctxCount();i++){
+  rect(4,21+19*i,120,14,i==ctxRow?SUN:DIM);
+  text(9,24+19*i,labels[i],1,i==ctxRow?BG:IVORY);
  }
  text(-1,105,"2R CLOSE",1,TEAL);keysBar("Next","Select");
 }
@@ -53,13 +58,13 @@ static void ctxKey(int key){
   else ctxHelp=-1;
   return;
  }
- if(key==1){ctxRow=(ctxRow+1)%5;return;}
+ if(key==1){ctxRow=(ctxRow+1)%ctxCount();return;}
  if(key==2&&ctxRow==1){ctxHelp=0;return;}
- if(key==2&&ctxRow==2){quiet=!quiet;soundSave();return;}
+ if(key==2&&ctxRow==2){soundNext();return;}
  page=ctxFrom;
  if(page==15)resetPad(now());
- if(key==3||ctxRow==3)return;
- if(ctxRow==4){
+ if(key==3)return;
+ if(ctxRow==3){
   if(page==15){checkpoint();runningGame=false;campAt(GARDEN);}
   openIndex();return;
  }

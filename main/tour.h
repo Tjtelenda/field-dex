@@ -26,7 +26,7 @@ static const InfoTopic infoApps[]={
  "Sync again to bring\nback steps. They\nwarm an egg or give\na partner XP."}},
  {"Settings",{
  "Currently Playing\nsets your edition\nfor catch locations\nand type matchups.",
- "Park music has its\nown volume. Sound\noff mutes both cries\nand music.",
+ "2R on Home opens\nSound. Choose On,\nCries Only or Off.\nVolume is separate.",
  "USB idle can show\nyour habitats. Tap\nL to wake or R to\nvisit that area."}},
  {"Voice Lab",{
  "Choose a name. Hold\nR, say it, release.\nRepeat for three\ngood samples.",
@@ -147,7 +147,7 @@ static void infoPaint(int tick){
  else if(app==HOME_VOICE){
   int prev=homeCursor;homeCursor=HOME_VOICE;drawIndex(tick,NULL);infoCrop(17,26);homeCursor=prev;
  }else{
-  int prev=settingRow;settingRow=leaf==0?0:leaf==1?4:6;drawSettings();settingRow=prev;
+  int prev=settingRow;settingRow=leaf==0?0:3;if(leaf==1){int q=quickRow;quickRow=0;drawQuick();quickRow=q;}else drawSettings();settingRow=prev;
  }
  if(leaf<0){
   rect(0,95,128,20,BG);text(-1,101,info.park?"TOUR / 2R FOR APPS":"INFO TOUR / 2R EXIT",1,TEAL);

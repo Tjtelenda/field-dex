@@ -24,7 +24,7 @@ int main(void){
  campAt(GARDEN);resetPad(simtime);tickPad(5,0);tickPad(20,1);tickPad(50,0);tickPad(260,0);assert(tr.scene==BRIEF);
  campAt(RUN);goBrief();liveStart();tickPad(20,1);assert(!keys.waiting&&keys.immediate);tickPad(40,0);tickPad(40,1);assert(page==15&&keys.immediate);tickPad(40,0);
  page=HOME;studioOpen(HOME);dexPress(false,2);assert(page==APP_MENU);shot();dexPress(false,1);assert(page==HOME);
- settingsOpen(HOME);dexPress(false,2);assert(page==APP_MENU);shot();dexPress(false,2);assert(page==SETTINGS);
+ settingsOpen(HOME);dexPress(false,2);assert(page==APP_MENU&&ctxCount()==3);shot();for(int j=0;j<3;j++)dexPress(true,1);assert(ctxRow==0);dexPress(false,2);assert(page==SETTINGS);
  page=CARD;cardPage=0;dexPress(false,2);assert(page==APP_MENU);shot();dexPress(false,1);assert(page==NAME_ENTRY);
  game=9;readerMenu(true);dexPress(false,2);assert(page==APP_MENU);shot();dexPress(false,1);assert(page==READER&&reader.mode==ASK_LAST);
  fclose(shots);puts("PASS app menus, 15 Park stations, quiz, pause, immediate jump, single R and close");

@@ -21,7 +21,7 @@ int main(int argc,char **argv){
  }
  uint32_t before=checkBytes(lifeFlash,sizeof lifeFlash),journal=checkBytes(flashmem,sizeof flashmem);
  for(mode=0;mode<4;mode++){
-  tick=0;settingsOpen(HOME);for(int i=0;i<10;i++)clicks(1);assert(settingRow==10);clicks(2);assert(journalRead());
+  tick=0;settingsOpen(HOME);for(int i=0;i<5;i++)clicks(1);assert(settingRow==5);clicks(2);assert(journalRead());
   if(mode<3)assert(lastSlot>=0&&onboardingDone&&before==checkBytes(lifeFlash,sizeof lifeFlash)&&journal==checkBytes(flashmem,sizeof flashmem));
  }
  assert(lastSlot<0&&!onboardingDone);

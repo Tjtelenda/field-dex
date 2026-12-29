@@ -8,6 +8,7 @@ const boot='c69672e510a27680029c54665ac088dbf6abb24080685f026233c533e6c41293'
 const prior='deaa9cb16bf058ed8c0e214464b8c670c06a306bcebefd759392a29acd23294f'
 async function previous(data){
  return await sha(data.subarray(0,4149888))===prior||await sha(data.subarray(0,4161344))==='cfbc27df43700441861446ec708b01794b737c0c8ff6444df5bb50db13059120'||await sha(data.subarray(0,4164224))==='5c2db97f085b3eea7b736d094bbafa74e1024c1d5a1858e0f6c49ddaae286a6f'
+||await sha(data.subarray(0,4163568))==='559a024fd99a35754790a7ee28feac951bc1409b2504118d01cb372b4678e0d6'
 }
 const blank=a=>a.every(v=>v===255)
 async function checkBoard(loader,files,read){

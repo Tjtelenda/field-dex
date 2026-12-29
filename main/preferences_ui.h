@@ -21,21 +21,35 @@ static void loadPreferences(void){
 static void soundSave(void){
  dexProfile.options[3]=quiet;dexProfile.options[4]=volume;prefDirty=true;
 }
-enum { SETTINGS_COUNT=12 };
+enum { SETTINGS_COUNT=7, QUICK_COUNT=5 };
+static int soundMode(void){return quiet?2:dexProfile.options[5]==1?1:0;}
+static const char *soundLabel(void){return quiet?"OFF":soundMode()?"CRIES ONLY":"ON";}
+static const char *soundRowLabel(void){return quiet?"Sound: Off":soundMode()?"Sound: Cries only":"Sound: On";}
+static void soundSet(int mode){
+ quiet=mode==2;
+ dexProfile.options[5]=mode==1;
+ soundSave();
+}
+static void soundNext(void){soundSet((soundMode()+1)%3);}
+static void volumeNext(void){volume=volume>=60?10:volume<20?20:volume<32?32:volume<45?45:60;soundSave();}
 static int settingNext(int row,int delta){return (row+SETTINGS_COUNT+delta)%SETTINGS_COUNT;}
 static void drawQuick(void){
  header("HOME MENU");
- const char *items[]={"Voice Lab","Legends","Park music","Sound","Volume","Info Tour","Back"};
- for(int i=0;i<7;i++){
-  int y=21+i*13;
-  if(i==quickRow)rect(3,y-3,122,13,SUN);
-  text(7,y,items[i],1,i==quickRow?BG:IVORY);
-  char v[16];snprintf(v,sizeof v,"%d",volume);
-  int music=dexProfile.options[5];
-  const char *label=i==2?(music==1?"OFF":music==2?"HIGH":music==3?"LOW":"MED"):i==3?(quiet?"OFF":"ON"):i==4?v:"";
-  text(95,y,label,1,i==quickRow?BG:TEAL);
+ const char *items[]={"Sound","Volume","Info Tour","Sleep","Power Down"};
+ for(int i=0;i<QUICK_COUNT;i++){
+  int y=23+i*16;
+  bool sel=i==quickRow;
+  rect(3,y-3,122,14,sel?SUN:DIM);
+  text(7,y,items[i],1,sel?BG:IVORY);
+  int ink=sel?BG:TEAL;
+  if(!i){const char *label=soundLabel();text(121-6*strlen(label),y,label,1,ink);}
+  if(i==1){
+   char v[12];snprintf(v,sizeof v,"%d",volume);text(109,y,v,1,ink);
+   for(int j=0;j<10;j++)rect(56+j*5,y+7-(volume*10>j*65?j/2:0),3,volume*10>j*65?2+j/2:1,ink);
+  }
  }
- keysBar("Next",quickRow>=2&&quickRow<=4?"Change":"Open");
+ text(-1,104,"2R CLOSE",1,TEAL);
+ keysBar("Next",quickRow<2?"Change":"Open");
 }
 static void settingsPress(int count){
  uint8_t *v=dexProfile.options;
@@ -44,21 +58,16 @@ static void settingsPress(int count){
  switch(settingRow){
  case 0:gameOrigin=SETTINGS;gameCursor=game;page=13;return;
  case 1:if(profileOpen)profileOpen();return;
- case 2:quiet=!quiet;soundSave();return;
- case 3:volume=volume>=60?10:volume<20?20:volume<32?32:volume<45?45:60;soundSave();return;
- case 4:v[5]=v[5]==0?1:v[5]==1?3:v[5]==3?2:0;break;
- case 5:v[0]=(v[0]+1)%4;break;
- case 6:v[1]^=1;break;
- case 7:v[2]=(v[2]+1)%3;break;
- case 8:page=HOME;standby=true;return;
- case 9:powerFrom=page;page=8;return;
- case 10:if(resetAction)resetAction();return;
+ case 2:v[0]=(v[0]+1)%4;break;
+ case 3:v[1]^=1;break;
+ case 4:v[2]=(v[2]+1)%3;break;
+ case 5:if(resetAction)resetAction();return;
  default:page=settingsFrom;return;
  }
  prefDirty=true;
 }
 static void drawSettings(void){
- const char *items[]={"Currently playing","Trainer profile","Sound","Volume","Park music","Battery timeout","USB idle","Battery idle","Sleep now","Power off","Erase and reset","Back"};
+ const char *items[]={"Currently playing","Trainer profile","Battery timeout","USB idle","Battery idle","Erase and reset","Back"};
  const char *delay[]={"30 SEC","15 SEC","60 SEC","120 SEC"};
  const char *tour[]={"SCREEN OFF","TOUR 30 SEC","DESK 15 MIN"};
  uint8_t *v=dexProfile.options;char b[28];
@@ -68,9 +77,9 @@ static void drawSettings(void){
   int y=46+i*18;if(!i)rect(3,y-4,122,15,SUN);
   text(-1,y,items[settingNext(settingRow,i)],1,i?IVORY:BG);
  }
- snprintf(b,sizeof b,"LEVEL %d",volume);
- const char *values[]={playing?games[playing-1].name:"CHOOSE GAME",trainerName,quiet?"MUTED":"ON",b,v[5]==1?"OFF":quiet?"MUTED":v[5]==2?"HIGH":v[5]==3?"LOW":"MEDIUM",delay[v[0]%4],v[1]?"SCREEN OFF":"TOUR AFTER 1 MIN",tour[v[2]%3],"DISPLAY OFF","HOLD TO CONFIRM","ALL SAVE DATA","EXIT SETTINGS"};
+
+ const char *values[]={playing?games[playing-1].name:"CHOOSE GAME",trainerName,delay[v[0]%4],v[1]?"SCREEN OFF":"TOUR AFTER 1 MIN",tour[v[2]%3],"ALL SAVE DATA","EXIT SETTINGS"};
  text(-1,83,values[settingRow],1,TEAL);
  snprintf(b,sizeof b,"%s / CELL %s",usbHost?"USB":"MOBILE",batteryLabel());text(-1,101,b,1,IVORY);
- keysBar("Next",settingRow>=2&&settingRow<=7?"Change":"Open");
+ keysBar("Next",settingRow>=2&&settingRow<=4?"Change":"Open");
 }

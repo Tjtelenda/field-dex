@@ -31,7 +31,23 @@ static void cue(bool off,int frame,int16_t *pcm){
 }
 static void signature(bool off,int f){
  rect(0,0,128,128,BG);
- int t=off?31-f*32/15:f*35/47;
+ if(off){
+  if(f<10){
+   badge(35);
+   text(-1,92,"POWER DOWN",1,IVORY);
+   for(int i=0;i<3;i++)if(f<9-3*i)rect(36+20*i,106,16,3,i==0?0xfa27:i==1?SUN:TEAL);
+   if(f<5)return;
+   int edge=11*(f-5);
+   rect(0,0,128,edge,0);rect(0,104-edge,128,24+edge,0);
+   rect(0,edge,128,1,TEAL);rect(0,103-edge,128,1,SUN);
+  }else{
+   rect(0,0,128,128,0);
+   int w=2*(15-f)*(15-f);
+   if(w)rect(64-w,51,2*w,f==10?3:1,f<13?IVORY:TEAL);
+  }
+  return;
+ }
+ int t=f*35/47;
  if(t<0){rect(0,0,128,128,0);return;}
  int radius=t<16?t*2:32;
  badge(t+5);

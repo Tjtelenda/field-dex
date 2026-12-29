@@ -54,8 +54,8 @@ static bool act(int id){
  case 1108:enter(bankStart(gen%9+1));break;
  case 1109:enter(bankStart((gen+7)%9+1));break;
  case 1110:case 1135:digitsStart();break;
- case 1111:quiet=true;soundSave();notify="SOUND OFF";break;
- case 1112:quiet=false;soundSave();notify="SOUND ON";break;
+ case 1111:soundSet(2);notify="SOUND OFF";break;
+ case 1112:soundSet(0);notify="SOUND ON";break;
  case 1113:page=6;break;
  case 1134:if(page==5&&place){int n=0;for(int i=0;i<place;i++)n=n*10+digits[i];if(n)enter(n);else digitsStart();}else digitsStart();break;
  case 1137:page=(page+1)%5;break;
@@ -148,7 +148,8 @@ static bool clicks(int count){
   if(choice==12)return act(3500);
   if(choice==11){powerFrom=7;page=8;return false;}
   if(choice==10){standby=true;return false;}
-  return act(choice==8&&quiet?1112:actions[choice]);
+  if(choice==8){soundNext();notify=soundRowLabel();return false;}
+  return act(actions[choice]);
  }
  if(page==5){
   if(count==1)digits[place]=(digits[place]+1)%10;
@@ -177,18 +178,18 @@ static bool dexPress(bool left,int taps){
  if(page==VOICE_LAB&&voiceLabKey){voiceLabKey(left?1:taps==1?2:3);return false;}
  if(page==HOME&&!left&&taps==2){quickRow=0;page=QUICK;return false;}
  if(page==QUICK){
-  if(left)quickRow=(quickRow+1)%7;
-  else if(taps>1||quickRow==6)page=HOME;
-  else if(quickRow==5){if(infoStart)infoStart();}
-  else if(!quickRow){if(voiceLabOpen)voiceLabOpen(QUICK);}
-  else if(quickRow==1){legendFrom=QUICK;page=CARD;cardPage=19;}
-  else{int prev=settingRow;settingRow=quickRow==2?4:quickRow==3?2:3;settingsPress(2);settingRow=prev;}
+  if(left)quickRow=(quickRow+1)%QUICK_COUNT;
+  else if(taps>1)page=HOME;
+  else if(!quickRow)soundNext();
+  else if(quickRow==1)volumeNext();
+  else if(quickRow==2){if(infoStart)infoStart();}
+  else if(quickRow==3){page=HOME;standby=true;}
+  else{powerFrom=QUICK;page=8;}
   return false;
  }
  if(page==CARD&&cardPage==19&&!left){
   if(taps==1&&jumpHabitat&&jumpHabitat())return false;
-  if(legendFrom==QUICK)page=QUICK;
-  else if(legendFrom==15&&parkResume)parkResume();
+  if(legendFrom==15&&parkResume)parkResume();
   else cardPage=18;
   return false;
  }

@@ -96,9 +96,9 @@ static void stripe(int t){
  rect(42,86,44,2,DIM);rect(51,88,26,1,DIM);
  rect(1,93,126,18,BG);text(-1,94,"FIELD DEX",2,IVORY);footer(t?"LOADING VOICE":"OFFLINE / 1025");
 }
-static const char *options[]={"Entry","Next page","Play cry","Number search","Generation +","Generation -","Next entry","Previous entry","Sound","Help","Sleep","Power off","Type mode","Settings","Where to catch","Game guide","Find by name","Home index","Trainer Park"};
+static const char *options[]={"Entry","Next page","Play cry","Number search","Generation +","Generation -","Next entry","Previous entry","Sound","Help","Sleep","Power Down","Type mode","Settings","Where to catch","Game guide","Find by name","Home index","Trainer Park"};
 static void power_screen(int pct){
- header("POWER OFF");
+ header("POWER DOWN");
  for(int y=-20;y<=20;y++)for(int x=-20;x<=20;x++){
   int r=x*x+y*y;
   if(r<=400 && r>=220 && (y>=0||abs(x)>7))rect(64+x,46+y,1,1,pct?RED:IVORY);
@@ -261,7 +261,7 @@ static void render(int t,const char *notice){
  }else{
   for(int i=-2;i<=2;i++){int y=59+18*i;int k=(choice+i+19)%19;
    if(!i)rect(4,y-4,120,15,TEAL);
-   text(-1,y,k==8?(quiet?"Sound on":"Mute sound"):options[k],1,!i?BG:IVORY);}
+   text(-1,y,k==8?soundRowLabel():options[k],1,!i?BG:IVORY);}
   text(-1,105,"2R CLOSE",1,SUN);
  }
  if(notice)footer(notice);

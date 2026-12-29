@@ -35,8 +35,8 @@ int main(int argc,char **argv){
  rom=data;fb=display;initTest();setupInfoTour();showHomePartner=showCompanion;
  tr.mode=PROF;tr.tick=451;tr.scene=LIVE;
  Trip old=tr;League lg=progress;Book oldBook=book;Colony prev=colony;TrainerProfile prefs=dexProfile;
- gameOrigin=12;gameCursor=31;settingRow=8;openIndex();
- buttonEvent(3);assert(page==QUICK);for(int i=0;i<5;i++)buttonEvent(1);
+ gameOrigin=12;gameCursor=31;settingRow=4;openIndex();
+ buttonEvent(3);assert(page==QUICK);for(int i=0;i<2;i++)buttonEvent(1);
  buttonEvent(2);assert(page==INFO_TOUR);
  for(int pos=0;pos<HOME_COUNT;pos++){
   int app=homeOrder[pos];
@@ -53,7 +53,7 @@ int main(int argc,char **argv){
  buttonEvent(2);buttonEvent(3);assert(info.park&&info.leaf==-1);buttonEvent(3);assert(!info.park);
  buttonEvent(3);assert(page==HOME);
  assert(!memcmp(&old,&tr,sizeof tr)&&!memcmp(&lg,&progress,sizeof lg)&&!memcmp(&oldBook,&book,sizeof book)&&!memcmp(&prev,&colony,sizeof prev)&&!memcmp(&prefs,&dexProfile,sizeof prefs));
- assert(!walkRequested&&gameOrigin==12&&gameCursor==31&&settingRow==8&&quickRow==5&&homeCursor==0);
+ assert(!walkRequested&&gameOrigin==12&&gameCursor==31&&settingRow==4&&quickRow==2&&homeCursor==0);
  for(int i=0;i<3;i++)buttonEvent(1);
  assert(homeCursor==HOME_INFO);buttonEvent(2);assert(page==INFO_TOUR&&info.app==0);
  for(int i=0;i<3;i++)buttonEvent(1);
