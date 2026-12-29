@@ -7,7 +7,7 @@ static void pcName(int index,int y){
 static void drawPC(int z){
  int depth=garden.depth;
  if(depth==PC_HOME){
-  header("HABITAT PC");pr(22,TEAL,"%.19s",gardenName[z]);
+  header("SAFARI ZONE PC");pr(22,TEAL,"%.19s",gardenName[z]);
   const char *menu[]={"Withdraw","Deposit","Back to area"};
   for(int j=0;j<3;j++){
    int y=41+j*18;
@@ -40,6 +40,7 @@ static void drawPC(int z){
   char s[18];snprintf(s,sizeof s,"%d / %d",pc.cursor+1,pc.count);text(52,24,s,1,TEAL);
   snprintf(s,sizeof s,"ID %03d",in);text(52,36,s,1,IVORY);
   snprintf(s,sizeof s,"LEVEL %d",lifeLevel(p));text(52,48,s,1,SUN);
+  editionTag(49,53,p->species);
   pcName(in,65);pr(79,IVORY,"BOND %d",p->bond);
   pr(98,raised(p)?SUN:TEAL,"%s",raised(p)?"RAISED / NO MORE XP":"HOLD TO GO BACK");keysBar("Next","Pick");return;
  }

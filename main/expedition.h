@@ -4,7 +4,7 @@
 enum {RUN,DETECT,BLITZ,FISH,SAFARI,PROF,EGG,GARDEN,ATLAS,QUEST,TOOLS,TOUR,WALK,RETURN,LEGENDS,STATIONS};
 #include "camp_nav.h"
 enum {CAMP,BRIEF,LIVE,REPORT,PAUSE};
-static const char *const sign[]={"Skyline Run","Field Detective","Type Blitz","Tide Line","Safari Trails","Professor","Hatch Lab","Habitat Park","Field Journal","Contracts","Workshop","Grand Tour","Walk Sync",
+static const char *const sign[]={"Skyline Run","Field Detective","Type Blitz","Tide Line","Safari Trails","Professor","Hatch Lab","Safari Zone","Field Journal","Contracts","Workshop","Grand Tour","Walk Sync",
 #ifdef MAC_FIELD
 "Back to top"
 #else
@@ -111,7 +111,7 @@ static void idleGrowth(uint32_t seconds){
  int ticks=((book.tides%15)+units)/15;
  for(int z=0;z<8;z++)for(int k=0;k<3;k++)if(homeIndex[z][k]&&!wlAwaySlot(z,k))attention[z][k]=capi(attention[z][k]+ticks,0,15);
  if(wlTraining()&&!wlAway(&colony.egg))tripSet(tripMinutes()+units);
- partnerTime(units);
+ socialTime(units);partnerTime(units);
  book.tides+=units;labPassive(units);pending=true;
 }
 static void markSpecies(int id){

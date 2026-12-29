@@ -2,11 +2,12 @@
 // Keep the underlying app intact while reading its instructions.
 static int ctxFrom,ctxRow,ctxHelp;
 static bool ctxCanOpen(void){
- return page==READER||page==SETTINGS||(page==CARD&&cardPage<4)||
+ return (page==11&&areaRow()>=0)||page==READER||page==SETTINGS||(page==CARD&&cardPage<4)||
         (page==VOICE_LAB&&studio.state==VS_MENU);
 }
 static const char *ctxAction(void){
  if(ctxFrom==15)return tr.scene==CAMP?"Open activity":tr.scene==PAUSE?"Resume game":tr.scene==LIVE?"Pause game":"Go back";
+ if(ctxFrom==11)return "Exit location";
  if(ctxFrom==CARD)return "Edit my name";
  if(ctxFrom==READER)return reader.mode==READ_PAGE?"Chapter list":"Back one level";
  if(ctxFrom==VOICE_LAB)return "Exit Voice Lab";
@@ -19,9 +20,11 @@ static const InfoTopic *ctxTopic(void){
   if(tr.mode==WALK)return &infoApps[4];
   return &infoPark[tr.mode];
  }
- return &infoApps[ctxFrom==CARD?3:ctxFrom==VOICE_LAB?HOME_VOICE:ctxFrom==READER?2:5];
+ return &infoApps[ctxFrom==CARD?3:ctxFrom==VOICE_LAB?HOME_VOICE:(ctxFrom==READER||ctxFrom==11)?2:5];
 }
+static bool ctxPin(void){return ctxFrom==11||(ctxFrom==READER&&reader.mode==READ_PAGE);}
 static int ctxCount(void){
+ if(ctxPin())return 5;
  if((ctxFrom==SETTINGS&&settingsFrom==HOME)||ctxFrom==VOICE_LAB||
     (ctxFrom==15&&tr.scene==CAMP&&tr.mode==RETURN))return 3;
  return 4;
@@ -42,11 +45,12 @@ static void ctxPaint(void){
   keysBar(ctxHelp?"Prev":"Menu",ctxHelp<5&&topic->cards[ctxHelp+1]?"Next":"Menu");
   return;
  }
- const char *labels[]={ctxAction(),"How to play",soundRowLabel(),"Home"};
+ const char *labels[]={ctxAction(),"How to play",soundRowLabel(),"Home","Home"};
+ if(ctxPin())labels[3]=pinCurrent&&pinCurrent(ctxFrom,false)?"Remove pin":"Add to favorites";
  if(ctxFrom!=15)labels[1]="Instructions";
  for(int i=0;i<ctxCount();i++){
-  rect(4,21+19*i,120,14,i==ctxRow?SUN:DIM);
-  text(9,24+19*i,labels[i],1,i==ctxRow?BG:IVORY);
+  rect(4,21+(ctxPin()?16:19)*i,120,14,i==ctxRow?SUN:DIM);
+  text(9,24+(ctxPin()?16:19)*i,labels[i],1,i==ctxRow?BG:IVORY);
  }
  text(-1,105,"2R CLOSE",1,TEAL);keysBar("Next","Select");
 }
@@ -64,7 +68,8 @@ static void ctxKey(int key){
  page=ctxFrom;
  if(page==15)resetPad(now());
  if(key==3)return;
- if(ctxRow==3){
+ if(ctxPin()&&ctxRow==3){if(pinCurrent)pinCurrent(page,true);return;}
+ if(ctxRow==3||ctxRow==4){
   if(page==15){checkpoint();runningGame=false;campAt(GARDEN);}
   openIndex();return;
  }
@@ -75,7 +80,8 @@ static void ctxKey(int key){
    else inputResearch(true);
   }else if(tr.scene==PAUSE){tr.pauseSel=0;inputResearch(true);}
   else researchBack();
- }else if(page==CARD)editName(false);
+ }else if(page==11)page=0;
+ else if(page==CARD)editName(false);
  else if(page==READER)readerPress(3);
  else if(page==VOICE_LAB)studioPress(3);
  else settingsPress(3);

@@ -1,0 +1,94 @@
+827 May poison, paralyze or put the target to sleep.
+828 Raises Defense.
+829 Swaps offensive and defensive stats.
+830 Sets Stealth Rock in standard battles.
+831 May lower Attack.
+832 Raises Sp. Atk.
+833 Repeats for 2-3 turns then confuses user.
+834 User takes recoil damage.
+835 Costs the user HP.
+836 May flinch.
+837 Raises Attack, Defense and Speed.
+838 Lowers user Defense and Sp. Def.
+839 May poison. Hits poisoned foes harder.
+840 Raises Speed. High critical rate.
+841 Lowers Attack in standard battles.
+842 Sharply boosts Defense in standard battles.
+843 High crit rate. May flinch or lower Defense.
+844 May burn. Stronger on statused targets.
+845 Scatters Spikes in standard battles.
+846 May lower Speed.
+847 May paralyze.
+848 May burn.
+849 Heals HP and status for user and allies.
+850 Cures status and raises Sp. Atk and Sp. Def.
+851 Tera form sets type and can change damage class.
+852 Guards. Contact sharply lowers foe Speed.
+853 May confuse. User crashes on a miss.
+854 More power for each fallen ally.
+855 Sharply lowers target Sp. Def.
+856 Tatsugiri form decides the stat boost.
+857 Strikes with priority.
+858 Sharply raises target Attack and cuts Defense.
+859 Sharply lowers user Speed.
+860 Up to ten hits. Checks accuracy on each hit.
+861 Clears terrain.
+862 User takes double damage until its next move.
+863 Revives a fainted ally at half HP.
+864 Damages each turn. Stronger on Water and Steel.
+865 Three hits.
+866 Poisons targets and clears hazards on user side.
+867 Copies target ability to user and ally.
+868 Half HP cost. Sharply boosts offenses and Speed.
+869 Bypasses accuracy checks.
+870 Always critical unless blocked. Cannot miss.
+871 Raises user Sp. Atk.
+872 Raises user Speed.
+873 Breaks screens. Type depends on form.
+874 Lowers user Sp. Atk.
+875 More power on Electric Terrain.
+876 Sun boosts its power.
+877 Removes half the target current HP.
+878 Extra power on super effective hits.
+879 Extra power on super effective hits.
+880 Spends half HP on a substitute and switches.
+881 Calls snow and switches out.
+882 Clears hazards and substitutes. Raises Attack and Speed.
+883 Starts snow for five turns.
+884 Lowers target Speed.
+885 Raises user Speed.
+886 Lowers target Attack.
+887 Bypasses protection.
+888 Two hits.
+889 More power for each hit taken.
+890 Lowers user Defense and Sp. Def.
+891 Heals half the damage dealt.
+892 User loses Electric type.
+893 Cannot be used twice in a row.
+894 Returns extra damage to the last attacker.
+895 High critical hit rate.
+896 May burn.
+897 May cause sleep.
+898 May poison.
+899 May paralyze.
+900 May confuse.
+901 Cannot be used twice in a row.
+902 Saps HP and may burn.
+903 Lowers Speed over several turns.
+904 Mask sets type. High critical hit rate.
+905 Charges and raises Sp. Atk. Instant in rain.
+906 Hits both foes in Stellar form.
+907 May double in power.
+908 Blocks attacks and burns contact attackers.
+909 Priority hit if foe prepares a damaging move.
+910 Bypasses protection.
+911 Two hits without accuracy checks.
+912 More power against a foe with more HP left.
+913 Raises ally critical rate. More for Dragons.
+914 Confuses targets that raised stats this turn.
+915 Double power after a failed move.
+916 User crashes on a miss.
+917 Blocks healing for two turns.
+918 Can flinch a foe using an attack with priority.
+919 May badly poison.
+920 Ignores Fairy immunity.

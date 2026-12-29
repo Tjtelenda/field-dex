@@ -7,14 +7,14 @@ static void tapR(void){dexPress(false,1);}
 static void doubleR(void){dexPress(false,2);}
 static void tripleR(void){dexPress(false,3);}
 static void dexControls(void){
- openIndex();tapL();tapR();assert(page==15);
+ openIndex();for(int i=0;i<homePos(1);i++)tapL();tapR();assert(page==15);
  openIndex();tapR();assert(page==0);
  enter(1025);tapL();assert(number==1);doubleR();assert(page==7&&choice==16);doubleR();assert(page==0);choice=7;page=7;tapR();assert(number==1025);
  for(int j=0;j<5;j++){assert(page==j);tapR();}assert(page==0);
- for(int k=0;k<19;k++){
-  enter(25);tripleR();for(int j=0;j<(k+3)%19;j++)tapL();assert(choice==k);
+ for(int k=0;k<20;k++){
+  enter(25);tripleR();for(int j=0;j<20&&choice!=k;j++)tapL();assert(choice==k);
   render(0,NULL);tapR();
-  int expected[]={0,1,0,5,0,0,0,0,0,6,0,8,9,SETTINGS,11,13,NAME_ENTRY,HOME,15};
+  int expected[]={0,1,0,5,0,0,0,0,0,6,0,8,9,SETTINGS,11,13,NAME_ENTRY,0,HOME,15};
   assert(page==expected[k]);standby=false;
  }
  quiet=false;
@@ -28,7 +28,7 @@ static void dexControls(void){
   tapR();doubleR();assert(page==source&&game==gameNo);tapR();tapL();tapR();assert(page==source&&game==gameNo%53+1&&step==0&&locationIndex==0);
   render(0,NULL);doubleR();assert(page==0);
  }
- puts("Controls: 19 actions, all 53 game picker routes and catches, cancel and wrap passed");
+ puts("Controls: 20 actions, all 53 game picker routes and catches, cancel and wrap passed");
 }
 static void buttonSample(bool l,bool r,unsigned delta){
  leftHeld=l;rightHeld=r;simtime+=delta;assert(researchFrame(simtime));

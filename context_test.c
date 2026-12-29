@@ -12,6 +12,7 @@ static void prompt(void){
  dexPress(true,1);dexPress(false,1);shot();dexPress(false,2);dexPress(false,2);
  assert(page==15);
 }
+#ifndef PIN_TEST
 int main(void){
  FILE*f=fopen("field.bin","rb");assert(f&&fread(data,1,sizeof data,f)==sizeof data);fclose(f);rom=data;fb=display;
  initTest();setupInfoTour();setupContext();memset(slots,255,sizeof slots);studioInit();shots=fopen("private/menus.raw","wb");
@@ -29,3 +30,4 @@ int main(void){
  game=9;readerMenu(true);dexPress(false,2);assert(page==APP_MENU);shot();dexPress(false,1);assert(page==READER&&reader.mode==ASK_LAST);
  fclose(shots);puts("PASS app menus, 15 Park stations, quiz, pause, immediate jump, single R and close");
 }
+#endif

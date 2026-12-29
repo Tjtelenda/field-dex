@@ -1,12 +1,12 @@
 #pragma once
 static int recruitResident(int species);
 #include "growth.h"
-enum {BROWSE, VISIT, CARE, RECALL, SEND, PC_HOME, PC_DEPOSIT, PC_WITHDRAW, PC_CONFIRM, GROWTH, CONFIRM_GROWTH, SUMMARY, GOALS, GRADUATE, DECOR, DECOR_VISIT, CANDY};
-static struct {int z,branch,depth,focus,action,clock,reply,flash,recall,singer,singing,cry,next,answer,wait,cool;uint32_t rng;bool tour;} garden;
+enum {BROWSE, VISIT, CARE, RECALL, SEND, PC_HOME, PC_DEPOSIT, PC_WITHDRAW, PC_CONFIRM, GROWTH, CONFIRM_GROWTH, SUMMARY, GOALS, GRADUATE, DECOR, DECOR_VISIT, CANDY, PERSONALITY, TASTING, ENCOUNTER};
+static struct {int z,branch,depth,focus,action,clock,reply,flash,recall,singer,singing,cry,next,answer,wait,cool,flavor,status,find;uint32_t turn,rng;bool tour;} garden;
 // Overview + care card followed by one card for each mapped evolution.
 static int inspectPages(const Individual *p){
  int n=0;while(n<8&&growTo[p->species][n])n++;
- return n+2;
+ return n+4; // evolution pages, then ribbons and favorite
 }
 static int partnerPages(void){return partnerSpecies()?inspectPages(partner()):0;}
 static int population(int z){
@@ -16,6 +16,11 @@ static int guestOf(int z){
  const int ids[]={25,129,27,220,16,92,4,54};
  return ids[z];
 }
+static int careOrder(int a,int delta){
+ static const int order[]={5,0,1,2,9,4,7,6,8,3,10};
+ for(int j=0;j<11;j++)if(order[j]==a)return order[(j+11+delta)%11];
+ return 5;
+}
 static int desire(int z,int k){
  Individual *p=atHome(z,k);int worst=0;
  for(int j=1;j<3;j++)if(wellness(p,j)<wellness(p,worst))worst=j;
@@ -24,7 +29,7 @@ static int desire(int z,int k){
 static void enterGarden(void){
  memset(&garden,0,sizeof garden);
  static uint32_t visits;garden.rng=(book.seed^rndState^book.tides^(++visits*2654435761u))|1;garden.next=175+garden.rng%301;
- garden.z=book.hatches?nativeArea[eggSpecies(book.hatches-1)]:0;garden.tour=true;
+ garden.z=colony.last?nativeArea[colony.member[colony.last].species]:book.hatches?nativeArea[eggSpecies(book.hatches-1)]:0;garden.tour=true;
 }
 static unsigned chatter(void){
  garden.rng=garden.rng*1664525u+1013904223u;return garden.rng>>8;
@@ -36,9 +41,17 @@ static void gardenCall(int k,bool social){
  garden.singer=k;garden.singing=21;garden.cool=35;
  garden.cry=n?resident(garden.z,k):guestOf(garden.z);
  garden.next=625+chatter()%876;
- if(social&&n>1){garden.answer=(k+1)%n;garden.wait=40;}
+ if(n>1&&social){
+  int high=-1;
+  for(int j=0;j<n;j++)if(j!=k&&!wlAwaySlot(garden.z,j)){
+   int score=palScore(colony.home[garden.z][k],colony.home[garden.z][j]);
+   if(score>high){garden.answer=j;high=score;}
+  }
+  if(high>=0)garden.wait=40;
+ }
 }
 #include "decor.h"
+#include "habitat_actions.h"
 static void gardenTick(void){
  if(garden.cool)garden.cool--;
  if(garden.singing)garden.singing--;
@@ -46,7 +59,7 @@ static void gardenTick(void){
  if(garden.depth<=VISIT&&garden.z<8&&--garden.next<=0){
   int n=population(garden.z);
   garden.next=625+chatter()%876;
-  if(!garden.tour||garden.clock<245)gardenCall(n?chatter()%n:0,(chatter()%3)!=0);
+  if(!garden.tour||garden.clock<245){int i=n?chatter()%n:0;gardenCall(i,(chatter()%3)!=0||(n&&natureOf(atHome(garden.z,i))==PAL_SOCIAL));}
  }
 
  if(garden.flash)garden.flash--;
@@ -66,6 +79,8 @@ static int reserveIndex(int z,int nth){
 static int reserveId(int z,int nth){return colony.member[reserveIndex(z,nth)].species;}
 #include "pc_logic.h"
 static void returnGarden(void){
+ if(garden.depth==ENCOUNTER){explorePress(false);return;}
+ if(garden.depth==PERSONALITY||garden.depth==TASTING){garden.depth=CARE;garden.action=9;return;}
  if(garden.depth>=DECOR){decorBack();return;}
  if(garden.depth>=PC_HOME&&garden.depth<=PC_CONFIRM){pcBack();return;}
  if(garden.depth==GRADUATE){garden.depth=VISIT;return;}
@@ -80,11 +95,14 @@ static void returnGarden(void){
 static void gardenPress(bool yes){
  int z=garden.z,n=z<8?population(z):0,m=n?n:1,k=garden.focus;
  garden.tour=false;garden.flash=0;
+ if(garden.depth==ENCOUNTER){explorePress(yes);return;}
+ if(garden.depth==PERSONALITY||garden.depth==TASTING){palPress(yes);return;}
  if(garden.depth>=DECOR){decorInput(yes);return;}
  if(garden.depth>=PC_HOME&&garden.depth<=PC_CONFIRM){pcPress(yes);return;}
  if(n&&k<n&&wlAwaySlot(z,k)&&garden.depth>=CARE&&garden.depth!=RECALL){garden.depth=VISIT;return;}
  if(garden.depth==GRADUATE){if(yes)pcDepositSlot(k);else garden.depth=VISIT;return;}
  if(garden.depth==SUMMARY||garden.depth==GOALS){
+  if(yes&&garden.branch==inspectPages(atHome(z,k))-1&&pinPartner){pinPartner(colony.home[z][k]);return;}
   if(yes){garden.depth=CARE;garden.action=5;}else {
    garden.branch=(garden.branch+1)%inspectPages(atHome(z,k));
    garden.depth=garden.branch?GOALS:SUMMARY;
@@ -112,18 +130,20 @@ static void gardenPress(bool yes){
  if(garden.depth==BROWSE){
   if(!yes){garden.wait=garden.cry=garden.singing=0;garden.z=(z+1)%9;}
   else if(z==8)campAt(GARDEN);
+  else if(habitatEvent(z))exploreSign();
   else {garden.depth=VISIT;garden.focus=0;}
  }else if(garden.depth==VISIT){
-  if(!yes)garden.focus=(k+1)%(m+5);
+  if(!yes)garden.focus=(k+1)%(m+5+(habitatEvent(z)!=0));
   else if(k<m){
    if(!n){garden.depth=CARE;garden.action=0;return;}
    if(wlAwaySlot(z,k)){walkRequested=true;return;}
-   garden.depth=CARE;garden.action=raised(atHome(z,k))?3:attention[z][k]>=5?desire(z,k):1;
+   garden.depth=CARE;garden.action=attention[z][k]>=5?desire(z,k):5;
   }else if(k==m){habitatAt(z);}
   else if(k==m+1){
    pcOpen();
   }else if(k==m+2){openDecor();}
   else if(k==m+3){garden.depth=BROWSE;garden.focus=0;garden.tour=true;garden.clock=0;}
+  else if(k==m+4&&habitatEvent(z))exploreSign();
   else returnGarden();
  }else if(garden.depth==RECALL){
   int id=reserveId(z,garden.recall);
@@ -153,9 +173,10 @@ static void gardenPress(bool yes){
    }
    garden.depth=VISIT;garden.flash=48;garden.reply=3;gardenCall(0,false);return;
   }
-  if(!yes){garden.action=(garden.action+1)%10;return;}
+  if(!yes){garden.action=careOrder(garden.action,1);return;}
   int a=garden.action;
-  if(a==9){returnGarden();return;}
+  if(a==10){returnGarden();return;}
+  if(a==9){garden.depth=PERSONALITY;garden.branch=0;garden.status=0;return;}
   if(a==8){garden.depth=CANDY;return;}
   if(a==7){if(wlTrain(z,k))garden.depth=VISIT;return;}
   if(a==5){garden.branch=0;garden.depth=SUMMARY;return;}

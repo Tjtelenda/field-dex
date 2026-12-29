@@ -9,7 +9,7 @@ static struct {
 static bool pcEligible(int i){
  if(i<1||i>colony.used||(unsigned)pc.z>=8)return false;
  Individual *p=&colony.member[i];
- if(!p->serial||!p->species||p->species>1025||nativeArea[p->species]!=pc.z||wlAway(p))return false;
+ if((((p->flags&224)==32||(p->flags&224)==96))||!p->serial||!p->species||p->species>1025||nativeArea[p->species]!=pc.z||wlAway(p))return false;
  for(int k=0;k<3;k++)if(colony.home[pc.z][k]==i)return false;
  return true;
 }

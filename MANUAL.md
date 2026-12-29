@@ -1,5 +1,7 @@
 # Telenda Labs · Field Dex for AIPI Lite
 
+**[Victory Road and Partner Station](Victory-Road.md)** · One user-supplied English Red, Blue or Yellow ROM on first install. Change games on your computer. Hold both buttons during play for the game overlay.
+
 **Double R for options.** From a Dex entry this opens the menu on Find by name. On Home it opens shortcuts and audio controls. In the guide reader, Trainer Card overview, Settings, Voice Lab menu or Trainer Park, choose instructions or a local action. Double R again closes options. Pause first in active Skyline Run, Tide Line, Safari and Type Blitz so rapid gameplay taps remain immediate. The keyboard, walkthrough, picker screens, recording, transfers and confirmation dialogs keep their displayed controls.
 
 ## Navigation edition
@@ -74,7 +76,7 @@ The active partition table is at 0x10000. Ignore the obsolete table at 0x8000. T
 
 | Region | Location | Purpose |
 |---|---|---|
-| OTA0 | 0x020000–0x41FFFF | Trainer Park art pack, 1,962,835 bytes at the start. Still marked as an app slot in the table |
+| OTA0 | 0x020000–0x41FFFF | Trainer Park art pack, 1,962,835 bytes at the start. Voice Lab at 0x220000 through 0x376FFF. Team library at 0x377000. Keep OTA0 inactive |
 | OTA1 | 0x420000–0x81FFFF | Active Field Dex, 4 MiB |
 | Field archive | 0x830000–0xC2FFFF | Includes colony snapshots at 0xBB0000 and the save journal at 0xC20000 |
 | MultiNet | 0xD00000–0xFFFFFF | Speech model |
@@ -122,7 +124,7 @@ The original egg poses and crack effects are credited in Egg-Credits.md. The bal
 
 **Home companion.** Home stays steady. A watch trip takes priority and shows pending trip XP or egg progress. Next comes a hatch-ready egg, then your selected partner with level and XP to the next level, then a warming egg. An empty team and tray show your raised count and trainer rank. The lab normally replaces the last egg automatically. Study and Full on the Trainer Card track one or all three study marks per species. Reading a Dex entry alone earns none.
 
-**Trainer Park.** Habitat Park opens first. Tap L for the next station or hold L for about half a second and release to skip to the next section. Care → Outdoors → Quizzes → Progress → Home. R opens a station. Holding either button for 1.1 seconds goes back. On the idle tour L wakes the previous screen and R visits the most visible habitat.
+**Trainer Park.** Safari Zone opens first. Tap L for the next station or hold L for about half a second and release to skip to the next section. Care → Outdoors → Quizzes → Progress → Home. R opens a station. Holding either button for 1.1 seconds goes back. On the idle tour L wakes the previous screen and R visits the most visible habitat.
 
 **Companion XP.** From Care choose Inspect, or open Trainer Card → Team Record and press R with a partner. L turns pages through goals and each possible evolution. R returns. Inspect never spends coins. Choose Evolution from Care to confirm a form.
 

@@ -1,5 +1,6 @@
 #pragma once
 #include "egg_sprite.h"
+#include "link_badge.h"
 // Palette rows: sky, horizon, distant terrain, hill, shadow, light, soil.
 static const uint16_t terrain[][7]={
  {0x1231,0x772f,0x252e,0x138d,0x09a8,0xcfe7,0x29c7},
@@ -216,7 +217,7 @@ static void reportDraw(void){
   pr(66,PAPER_INK,"%d OBSTACLES",tr.progress);
   pr(77,PAPER_SEA,"+%d COINS",tr.coins);
   if(tr.recruits)pr(88,PAPER_RED,"+%d %.13s",tr.recruits,quizName(tr.guest));
-  else if(tr.coins>=5)pr(88,PAPER_RED,"+%d HABITAT FRUIT",capi(tr.coins/5,0,6));
+  else if(tr.coins>=5)pr(88,PAPER_RED,"+%d SAFARI FRUIT",capi(tr.coins/5,0,6));
   else pr(88,PAPER_RED,"BEST SCORE %u",(unsigned)book.score[m]);
  }else if(m==SAFARI&&tr.good){
   fieldFront(tr.target,64,45,50,30,false);prizePaper(48,SUN);
@@ -241,7 +242,8 @@ static void journalDraw(void){
   pr(21,SUN,"%s %d",grade[capi((rankNo()-1)/4,0,7)],rankNo());
   gauge(9,34,110,book.xp%120,120,TEAL);
   pr(45,IVORY,"LOGGED %d/1025",indexed(1));pr(57,TEAL,"MASTERED %d",indexed(3));
-  pr(69,IVORY,"MEDALS %d/24",badgeSum());pr(81,TEAL,"HATCHED %d/442",book.hatches>442?442:(int)book.hatches);
+  int hatched=0;for(int j=0;j<442;j++)hatched+=labDiscovered(j);
+  pr(69,IVORY,"MEDALS %d/24",badgeSum());pr(81,TEAL,"HATCHED %d/442",hatched);
   pr(93,IVORY,"CONTRACTS %u",(unsigned)book.missions);
  }else if(tr.sel==1){
   bool got=book.badges[i/8]&(1<<(i%8));
@@ -257,7 +259,7 @@ static void journalDraw(void){
   }else{pr(54,DIM,"? ? ?");pr(87,IVORY,"HATCH MORE EGGS");}
  }else if(tr.sel==4){
   pr(25,SUN,"AREA %d / 8",i+1);pr(42,IVORY,"%s",zone[i]);pr(63,TEAL,"%d XP NEEDED",i*220>(int)book.xp?i*220-book.xp:0);
-  pr(84,IVORY,"HABITAT LV %d",book.garden[i]);pr(97,TEAL,"RARE SHOTS %d",book.rare[i]);
+  pr(84,IVORY,"AREA LV %d",book.garden[i]);pr(97,TEAL,"RARE SHOTS %d",book.rare[i]);
  }else if(tr.sel==6){
   pr(21,TEAL,"SURVEY %d / 1025",i+1);encounter(i+1,64,60,tr.tick,1);
   pr(67,SUN,"%s",species_name(i+1));gauge(10,81,108,marks(i+1),3,TEAL);

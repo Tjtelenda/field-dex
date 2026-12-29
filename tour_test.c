@@ -60,6 +60,6 @@ int main(int argc,char **argv){
  buttonEvent(2);assert(page==HOME&&homeCursor==HOME_INFO);
  for(int i=0;i<HOME_COUNT;i++){int old=homePos(homeCursor);buttonEvent(1);assert(homePos(homeCursor)==(old+1)%HOME_COUNT);}
  assert(homeCursor==HOME_INFO);
- printf("Tour OK: %d frames, %d pages, all 7 apps and 14 Park activities, back/exit, line fit, no save or Walk changes\n",frames,lessons);
+ printf("Tour OK: %d frames, %d pages, all 11 apps and 14 Park activities, back/exit, line fit, no save or Walk changes\n",frames,lessons);
  if(shots)fclose(shots);
 }

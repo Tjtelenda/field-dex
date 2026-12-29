@@ -61,6 +61,8 @@ static void settleCare(void){
 }
 #include "life_tables.h"
 #include "raised.h"
+#include "social.h"
+#include "trail_badges.h"
 static int partnerBonus(void){
  Individual *p=partner();if(!p->species)return 0;
  int b=p->bond/32;for(int k=0;k<3;k++)b+=needAge(p,k)<90;
@@ -68,6 +70,7 @@ static int partnerBonus(void){
 }
 static void partnerReward(int mode,int xp){
  Individual *p=partner();if(!p->species||mode<0||mode>5||xp<1)return;
+ socialGame(p,mode);trailGame(colony.selected,mode);
  if(p->games<65535)p->games++;
  awardXP(p,(unsigned)xp+bondXP(p));
  if(p->bond<255)p->bond++;
@@ -91,7 +94,7 @@ static void nextIdentity(void){
 }
 static bool seatMember(int z,int index){
  if(z<0||z>7||index<=0||index>colony.used||homeIndex[z][2])return false;
- if(!storedInPC(&colony.member[index])||wlAway(&colony.member[index]))return false;
+ if(((colony.member[index].flags&224)==32||(colony.member[index].flags&224)==96)||!storedInPC(&colony.member[index])||wlAway(&colony.member[index]))return false;
  int id=colony.member[index].species,code=residentIndex(id);
  if(!code||nativeArea[id]!=z)return false;
  settleCare();
@@ -134,6 +137,7 @@ static void carePartner(int z,int k,int a){
  if((unsigned)z>=8||(unsigned)k>=3||(unsigned)a>=3)return;
  Individual *p=atHome(z,k);if(!p->species||wlAway(p))return;
  settleCare();
+ socialCare(z,k,a);
  if(creditCare(p,a)){
   awardXP(p,6+bondXP(p));
   p->bond=capi(p->bond+4,0,255);decorBond(p,z,1);

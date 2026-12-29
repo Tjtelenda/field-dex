@@ -27,7 +27,7 @@ static uint16_t panoShade(uint16_t pixel,int amt){
  return __builtin_bswap16(blend565(__builtin_bswap16(pixel),BG,amt));
 }
 static void panoramaPaint(int z,int t){
- vista(z,t);
+ vista(z,t);gardenAir(z,t);
  // Extend the sky and foreground in the original palette. Sample before
  // painting the actors so neither a resident nor its thoughts are repeated.
  for(int j=0;j<14;j++)for(int i=0;i<128;i++)
@@ -42,7 +42,7 @@ static void panoramaPaint(int z,int t){
   rect(x-2,130-h,2,4,BG);rect(x+2,131-h,2,2,BG);
   if(k%5==2)rect(x+sway,124-h,2,2,terrain[z][5]);
  }
- clearing(z,t);
+ gardenActors(z,t);
 }
 #include "clouds.h"
 static void panoramaDraw(uint32_t elapsedMs){

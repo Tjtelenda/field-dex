@@ -28,6 +28,34 @@ static void inspectDraw(int slot,int tab){
  const Individual *p=&colony.member[slot];
  int pages=inspectPages(p),lv=lifeLevel(p);
  if(tab<0||tab>=pages)tab=0;
+ if(tab==pages-1){
+  bool pinned=partnerPinned&&partnerPinned(slot);
+  header("FAVORITE");residentTint(p->species,64,63,tr.tick/8%2,1,p->flags&1);
+  text(-1,72,memberName(slot),1,IVORY);
+  text(-1,92,pinned?"PINNED":"NOT PINNED",1,pinned?SUN:TEAL);
+  keysBar("Summary",pinned?"Unpin":"Pin");return;
+ }
+ if(tab==pages-2){
+  header("RIBBONS");
+  unsigned won=ribbonMask(slot);
+  const TrailBadges *b=&extras.trail.badge[slot];
+  for(int i=0;i<6;i++){
+   bool got=(won>>i)&1;int y=22+i*15;
+   int c=got?SUN:DIM;
+   rect(5,y+4,3,7,c);rect(10,y+4,3,7,c);orb(9,y+2,4,c);
+   if(got)twinkle(9,y+2,2,IVORY);
+   text(17,y,ribbonName[i],1,got?SUN:IVORY);
+   char tip[24];
+   if(got)strcpy(tip,"OK");
+   else if(!i)snprintf(tip,sizeof tip,"%u/100K",(unsigned)(p->steps/1000));
+   else if(i==1)snprintf(tip,sizeof tip,"%u/255",p->bond);
+   else if(i==2)snprintf(tip,sizeof tip,"%u/50",b->fish);
+   else if(i==3)snprintf(tip,sizeof tip,"%d/6+P",ribbonCount(b->season));
+   else snprintf(tip,sizeof tip,"%d/6",ribbonCount(i==4?b->routes:b->games));
+   text(126-6*(int)strlen(tip),y,tip,1,got?SUN:TEAL);
+  }
+  keysBar("Pin","Back");return;
+ }
  header(tab>1?"EVOLUTION":memberName(slot));
  int width=(120-(pages-1)*2)/pages;
  for(int i=0;i<pages;i++)rect(4+i*(width+2),16,width,2,tab==i?SUN:DIM);
@@ -36,8 +64,9 @@ static void inspectDraw(int slot,int tab){
   rect(8,50,34,2,DIM);rect(13,52,24,1,DIM);
   residentTint(p->species,25,50,tr.tick/8%2,1,p->flags&1);
   if(p->flags&1)twinkle(6,26,3,SUN);
-  snprintf(b,sizeof b,"LV %d",lv);text(47,23,b,1,SUN);
-  if(raised(p))raisedStar(109,22);
+  snprintf(b,sizeof b,"LV %d",lv);text(42,23,b,1,SUN);
+  editionTag(126,20,p->species);
+  if(raised(p))raisedStar(4,20);
   snprintf(b,sizeof b,"%u XP",(unsigned)p->xp);text(47,34,b,1,IVORY);
   int next=lifeNext(p);
   if(next)snprintf(b,sizeof b,"NEXT LV %d XP",next);
@@ -60,12 +89,12 @@ static void inspectDraw(int slot,int tab){
   pr(48,IVORY,"BOND %d / %u GAMES",p->bond,p->games);
   pr(60,IVORY,"%u STEPS",(unsigned)(p->steps>999999999?999999999:p->steps));
   rect(5,72,118,1,DIM);
-  if(pages>2){
+  if(pages>4){
    unsigned age=book.tides-p->born;
    bool fit=wellness(p,0)>=25&&wellness(p,1)>=25&&wellness(p,2)>=25;
    pr(78,age>=30?TEAL:SUN,"GROWTH %u/30 MIN",age>30?30:age);
    pr(90,fit?TEAL:SUN,"EACH NEED 25+");
-   pr(102,IVORY,"%d PATH%s / NEXT >",pages-2,pages==3?"":"S");
+   pr(102,IVORY,"%d PATH%s / NEXT >",pages-4,pages==5?"":"S");
   }else if(raised(p)){
    pr(80,TEAL,"XP COMPLETE");pr(98,IVORY,"CARE STILL COUNTS");
   }else{
@@ -95,10 +124,10 @@ static void inspectDraw(int slot,int tab){
    stoneStatus(r,y+2);y+=24;
   }else if(r.price){
    pr(y,IVORY,"%s",inspectItem(id));y+=11;
-   pr(y,book.coins>=r.price?TEAL:IVORY,"COST %d COINS",r.price);y+=11;
+   pr(y,book.coins>=evolutionPrice(r)?TEAL:IVORY,"COST %d C%s",evolutionPrice(r),extras.trail.log.stones?" + ORE":"");y+=11;
   }
   if(y==58){pr(64,TEAL,"%s",gardenName[nativeArea[id]]);pr(82,IVORY,"NO EXTRA CONDITION");}
   rect(4,100,120,12,DIM);pr(102,ready?TEAL:SUN,"%s",ready?"READY / EVOLUTION":why);
  }
- keysBar(tab==pages-1?"Summary":tab?"Next":"Goals","Back");
+ keysBar(tab==pages-3?"Ribbons":tab?"Next":"Goals","Back");
 }

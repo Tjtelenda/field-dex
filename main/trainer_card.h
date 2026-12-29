@@ -72,5 +72,5 @@ static void trainerCard(int tab){
   if(partnerSpecies()){pr(83,TEAL,"%.16s",memberName(colony.selected));pr(98,IVORY,"%u GAMES / %u BOND",partner()->games,partner()->bond);}
   else pr(89,IVORY,"SOLO");
  }
- keysBar("Next",tab==1?"Badges":tab==2&&partnerSpecies()?"Inspect":"Home");
+ keysBar("Next",tab==1?"Badges":tab==2&&partnerSpecies()?"Status":"Home");
 }

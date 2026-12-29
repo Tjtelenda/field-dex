@@ -3,6 +3,8 @@ build/
 rebuilt/
 node_modules/
 *.fdx
+*.fdxs
+*.fdxu
 *.raw
 *.log
 .DS_Store
@@ -19,3 +21,9 @@ __pycache__/
 /wizard/Install.html
 /wizard/*-test.mjs
 *.zip
+
+*.gb
+*.gbc
+*.sav
+*.fdxgame
+*.pk1

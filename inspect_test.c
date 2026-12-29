@@ -10,14 +10,14 @@ int main(){
  int slot=recruitResident(133);assert(slot);colony.selected=slot;
  Individual *p=partner();assert(partnerSpecies()==133);
  p->xp=lifeUnit(p)*9+lifeUnit(p)*2/3;p->games=18;p->bond=148;p->steps=840;
- book.coins=100;book.tides=44;assert(partnerPages()==10);
+ book.coins=100;book.tides=44;assert(partnerPages()==12);
  campAt(GARDEN);goBrief();garden.z=nativeArea[133];garden.focus=0;garden.depth=CARE;garden.action=5;capture();
  gardenPress(true);assert(garden.depth==SUMMARY);capture();
  gardenPress(false);assert(garden.depth==GOALS);capture();
  for(int i=0;i<8;i++){gardenPress(false);assert(garden.branch==i+2);if(i==0||i==3||i==4)capture();}
- gardenPress(false);assert(garden.depth==SUMMARY);gardenPress(true);assert(garden.depth==CARE&&garden.action==5);
+ gardenPress(false);assert(garden.branch==10);capture();gardenPress(false);assert(garden.branch==11);capture();gardenPress(false);assert(garden.depth==SUMMARY);gardenPress(true);assert(garden.depth==CARE&&garden.action==5);
  page=CARD;cardPage=2;snap();dexPress(false,1);assert(page==CARD&&cardPage==4);
- for(int i=0;i<10;i++){assert(cardPage==4+i);dexPress(true,1);}
+ for(int i=0;i<12;i++){assert(cardPage==4+i);dexPress(true,1);}
  assert(cardPage==4);dexPress(false,1);assert(cardPage==2);
  p->species=196;p->flags|=RAISED_BIT;p->xp=29*lifeUnit(p);dexPress(false,1);assert(cardPage==4);snap();
  dexPress(false,2);assert(cardPage==2);
@@ -27,7 +27,7 @@ int main(){
   p->species=i;p->flags=0;
   for(int tab=0;tab<inspectPages(p);tab++){
    inspectDraw(slot,tab);
-   if(tab>1){
+   if(tab>1&&tab<inspectPages(p)-2){
     int id=growTo[i][tab-2];Rule r=growthRule[id];
     assert(!!r.games+!!r.steps+!!r.phase+!!r.bond+2*!!r.price<=4);
     if(stoneRule(r)){

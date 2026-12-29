@@ -7,6 +7,7 @@ static struct {int mode,pos,ch,leaf;bool full;} reader;
 typedef struct {uint16_t pos[53][2];} Bookmarks;
 static Bookmarks readerMarks;
 _Static_assert(sizeof editions/sizeof *editions==53,"guide map");
+#include "next_guide.h"
 static int nextEdition(int g,int direction){
  do g=(g-1+direction+53)%53+1;while(!editions[g-1].n);
  return g;
@@ -27,13 +28,13 @@ static void readerMenu(bool full){
  page=READER;reader.mode=full?CONTENTS:ASK_LAST;reader.full=full;reader.pos=0;
 }
 static int menuSize(void){
- return editions[game-1].n+!!bookmark(reader.full)+(reader.full?1:2);
+ return editions[game-1].n+hasJourney()+!!bookmark(reader.full)+(reader.full?1:2);
 }
 static void readerPress(int count){
  const Edition *e=&editions[game-1];int mark=bookmark(reader.full);
  if(count>=3){
   if(reader.mode==READ_PAGE){
-   readerMenu(reader.full);reader.pos=reader.ch+!!mark+!reader.full;
+   readerMenu(reader.full);reader.pos=reader.ch+hasJourney()+!!mark+!reader.full;
   }else if(reader.full)readerMenu(false);
   else guidePicker();
   return;
@@ -49,7 +50,8 @@ static void readerPress(int count){
   return;
  }
  if(count==1){reader.pos=(reader.pos+1)%menuSize();return;}
- int k=reader.pos-!!mark;
+ if(hasJourney()&&!reader.pos){readerMenu(true);readHere(lastJourney.ch,0);return;}
+ int k=reader.pos-!!mark-hasJourney();
  if(k<0){readHere((mark>>4)-1,mark&15);return;}
  if(!reader.full&&k==0){readerMenu(true);return;}
  k-=!reader.full;
@@ -57,7 +59,8 @@ static void readerPress(int count){
  readHere(k,0);
 }
 static const char *menuName(int i){
- int k=i-!!bookmark(reader.full);
+ if(hasJourney()&&!i)return "WHAT'S NEXT";
+ int k=i-!!bookmark(reader.full)-hasJourney();
  if(k<0)return reader.full?"RESUME FULL":"RESUME QUICK";
  if(!reader.full&&k==0)return "WHOLE GUIDE";
  k-=!reader.full;
@@ -76,7 +79,8 @@ static void readerDraw(void){
    text(-1,62+j*14,menuName((reader.pos+j+n)%n),1,j?IVORY:BG);
   }
   int m=bookmark(reader.full);
-  if(!reader.pos&&m)text(-1,102,e->chapters[(m>>4)-1].name,1,SUN);
+  if(!reader.pos&&hasJourney())text(-1,102,e->chapters[lastJourney.ch].name,1,SUN);
+  else if(reader.pos==hasJourney()&&m)text(-1,102,e->chapters[(m>>4)-1].name,1,SUN);
   else{snprintf(label,sizeof label,"%d/%d  2R MENU",reader.pos+1,n);text(-1,102,label,1,SUN);}
   keysBar("Next","Open");return;
  }

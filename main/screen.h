@@ -44,6 +44,7 @@ static void raisedStar(int x,int y){
  static const unsigned bits[]={16,16,56,511,254,124,108,198,130};
  for(int j=0;j<9;j++)for(int i=0;i<9;i++)if(bits[j]&(1u<<i))rect(x+i,y+j,1,1,SUN);
 }
+#include "link_badge.h"
 static void header(const char *s){
  rect(0,0,128,128,BG);rect(0,0,128,3,0xe926);
  text(5,6,s,1,IVORY);
@@ -147,7 +148,18 @@ static void (*profileOpen)(void);
 static void (*storyHome)(void);
 #include "guide.h"
 static bool standby;
-enum {VOICE_LAB=27,QUICK=28,INFO_TOUR=29,APP_MENU=31};
+enum {VOICE_LAB=27,QUICK=28,INFO_TOUR=29,APP_MENU=31,TEAM_VIEW=34,PIN_VIEW=35};
+static void (*drawTeam)(int),(*keyTeam)(int),(*openTeam)(int),(*invokeTeam)(int);
+static bool (*pinCurrent)(int,bool);
+static void (*openPins)(void),(*drawPins)(int),(*keyPins)(int);
+static int dexShift(int choice,int delta){
+ // Action IDs are stable. Keep name and pin first, then search, entry,
+ // reference, navigation and device controls in one shared ordering.
+ static const uint8_t ids[]={16,17,3,14,12,2,0,1,6,7,4,5,15,19,18,9,8,13,10,11};
+ for(int i=0;i<20;i++)if(ids[i]==choice)return ids[(i+20+delta)%20];
+ return 16;
+}
+static int dexOption(int i){return i==17?19:i>17?i-1:i;}
 static void (*optionsDraw)(void),(*optionsPress)(int),(*optionsOpen)(void);
 static bool (*optionsAllowed)(void);
 static void (*infoStart)(void);
@@ -164,6 +176,8 @@ static bool (*jumpHabitat)(void);
 static void (*parkResume)(void);
 #include "preferences_ui.h"
 static void render(int t,const char *notice){
+ if(page==PIN_VIEW&&drawPins){drawPins(t);if(notice)footer(notice);return;}
+ if(page==TEAM_VIEW&&drawTeam){drawTeam(t);if(notice)footer(notice);return;}
  if(page==VOICE_LAB&&voiceLabDraw){voiceLabDraw(t);if(notice)footer(notice);return;}
  if(page==APP_MENU&&optionsDraw){optionsDraw();return;}
  if(page==DEX_MATCH){drawMatches();return;}
@@ -177,8 +191,10 @@ static void render(int t,const char *notice){
  if(page>=11){guideDraw();if(notice)footer(notice);return;}
  if(page==8){power_screen(0);return;}
  const uint8_t *r=record(number),*ch=chart(number);
- char buf[64];snprintf(buf,sizeof buf,"#%04d   GEN %d",number,gen);header(buf);
+ char buf[64];snprintf(buf,sizeof buf,"#%04d   GEN %d",number,gen);if(!page&&gameAvailability(number))snprintf(buf,sizeof buf,"#%04d G1",number);
+ header(buf);
  if(page==0){
+  editionTag(101,4,number);
   const uint8_t *art=body_pixels+body_offset[number-1];
   // A single 5:6 conversion for all 96 px source canvases. Feet at y=96.
   rect(24,17,80,80,0xbef9);
@@ -265,9 +281,9 @@ static void render(int t,const char *notice){
   const char *help[]={"L     NEXT ENTRY","R     NEXT PAGE","2X R  MENU","3X R  MENU / BACK","R HOLD  SAY NAME","L 2 SEC  POWER","SAY GENERATION TWO","SAY PLAY CRY"};
   for(int i=0;i<8;i++)text(6,23+i*11,help[i],1,i==3?SUN:IVORY);
  }else{
-  for(int i=-2;i<=2;i++){int y=59+18*i;int k=(choice+i+19)%19;
+  for(int i=-2;i<=2;i++){int y=59+18*i;int k=dexOption(dexShift(choice,i));
    if(!i)rect(4,y-4,120,15,TEAL);
-   text(-1,y,k==8?soundRowLabel():options[k],1,!i?BG:IVORY);}
+   text(-1,y,k==19?(pinCurrent&&pinCurrent(0,false)?"Unpin Pokemon":"Pin Pokemon"):k==8?soundRowLabel():options[k],1,!i?BG:IVORY);}
   text(-1,105,"2R CLOSE",1,SUN);
  }
  if(notice)footer(notice);

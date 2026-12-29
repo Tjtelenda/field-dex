@@ -134,7 +134,9 @@ static void resultDraw(void){
   prizePaper(43,tr.passed||tr.practice?0x97f3:0xfe73);
   if(schoolGame(m))pr(47,PAPER_INK,"%s / %s",leagueName(m,k),tr.practice?"CORRECT":tr.passed?"PASSED":"TRY AGAIN");
   else pr(47,PAPER_INK,"%s",leagueName(m,k));
-  pr(61,PAPER_INK,"SCORE %d",tr.score);
+  if(tr.passed&&!(schoolGame(m)&&tr.practice)&&tr.score<100000)
+   pr(61,PAPER_INK,"%d PTS / %d STAMPS",tr.score,extras.trade.stamps);
+  else pr(61,PAPER_INK,"SCORE %d",tr.score);
   if(schoolGame(m))pr(73,PAPER_INK,"BEST STREAK %d",tr.comboBest);
   else if(m==RUN)pr(73,PAPER_INK,"BEST %u GOAL %d",progress.seconds[k],outdoorTimeGoal(k));
   else pr(73,PAPER_INK,"%u/%d %s",progress.clears[m][k],outdoorQuota(m,k),m==FISH?"AT PIER":"PHOTOS");
@@ -164,9 +166,9 @@ static void resultDraw(void){
   case JOB_CLEAR:
    pr(52,PAPER_INK,"%s",taskLabel(m,stage));
    pr(66,PAPER_SEA,"+%d COINS +%d XP",taskCoins(stage),taskXP(stage));
-   pr(78,PAPER_INK,"%s",stage%2?"+2 FRUIT / +1 CANDY":"+2 HABITAT FRUIT");
+   pr(78,PAPER_INK,"%s",stage%2?"+2 FRUIT / +1 CANDY":"+2 SAFARI FRUIT");
    if(!stage){
-    pr(90,PAPER_RED,"%s",decorBasicName(m+1));pr(101,PAPER_INK,"HABITAT > DECOR");
+    pr(90,PAPER_RED,"%s",decorBasicName(m+1));pr(101,PAPER_INK,"SAFARI ZONE > DECOR");
    }else{
     pr(90,PAPER_RED,"%d/8 JOBS DONE",stage+1);
     pr(101,PAPER_INK,"%s",stage%2?"CANDY > CARE MENU":"FRUIT > FEED");

@@ -2850,4 +2850,5 @@ static const struct {unsigned short id;unsigned char bank;const char *text;} voc
 {1142,10,"back"},
 {1142,10,"name mode"},
 {1107,10,"show entry"},
+#include "team_voice.inc"
 };

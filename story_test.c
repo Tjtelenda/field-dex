@@ -9,7 +9,7 @@ static void typeA(void){dexPress(false,1);dexPress(false,1);for(int i=0;i<5;i++)
 int main(){
  FILE *f=fopen("field.bin","rb");assert(f&&fread(data,1,sizeof data,f)==sizeof data);fclose(f);rom=data;fb=display;cardDraw=trainerCard;
  shots=fopen("private/story.raw","wb");assert(shots);
- initTest();setupInfoTour();setupStory();assert(page==STORY&&story.state==S_PROF);scenePic();clicks(2);scenePic();clicks(2);assert(story.pos==2);scenePic();clicks(2);assert(story.pos==3);scenePic();clicks(2);assert(story.state==S_ART);scenePic();clicks(1);scenePic();clicks(2);assert(page==NAME_ENTRY);scenePic();typeA();assert(!strcmp(trainerName,"A")&&story.state==S_READY);scenePic();clicks(2);
+ initTest();setupInfoTour();setupStory();assert(page==STORY&&story.state==S_PROF);scenePic();clicks(2);scenePic();clicks(2);assert(story.pos==2);scenePic();clicks(2);assert(story.pos==3);scenePic();for(int i=4;i<OAK_PAGES;i++){clicks(2);assert(story.pos==i);scenePic();}clicks(2);assert(story.state==S_ART);scenePic();clicks(1);scenePic();clicks(2);assert(page==NAME_ENTRY);scenePic();typeA();assert(!strcmp(trainerName,"A")&&story.state==S_READY);scenePic();clicks(2);
  for(int i=0;i<10;i++){assert(story.state==S_QUIZ);if(i<2)scenePic();clicks(2);}
  assert(story.state==S_MATCH);scenePic();clicks(2);assert(story.state==S_NICK);scenePic();clicks(1);assert(story.state==S_DONE&&starterIndex==1&&partnerSpecies()==story.id&&colony.used==1);scenePic();
  assert(journalRead()&&trainerChoice==1&&onboardingDone&&starterIndex==1);

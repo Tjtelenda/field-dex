@@ -1,8 +1,18 @@
 # Field Dex
 
+**[Victory Road and Partner Station](Victory-Road.md)** · One user-supplied English Red, Blue or Yellow ROM on first install. Change games on your computer. Hold both buttons during play for the game overlay.
+
 A pocket Pokémon reference, game collection and virtual habitat for the original AIPI Lite. Search by voice or with two buttons, look up a type matchup, and pick up an old save with a guide that remembers where you stopped. The Dex runs offline.
 
-**[Get the installer](https://github.com/Tjtelenda/field-dex/releases/tag/v0.1.0-preview.3)** · [About the project](ABOUT.md) · [Button guide](AIPI-Buttons.md) · [Manual](MANUAL.md) · [Voice Lab](Voice-Lab.md)
+## In this build
+
+[Team Builder and Move Dex](Team-Builder.md) · [Walking expeditions](Walking-Expeditions.md) · [Habitat guide](Habitat-Guide.md) · [Favorites and USB saves](Trainer-Saves.md)
+
+Use the installer bundled with this build or run `cd wizard && python3 build.py` from the extracted source.  Keep the matching recovery file for downgrades.
+
+![Team planner screens rendered by the host](docs/Dex-Team.png)
+
+**[Download the installer](https://github.com/Tjtelenda/field-dex/releases/tag/v0.1.0-preview.4)** · [About the project](ABOUT.md) · [Button guide](AIPI-Buttons.md) · [Manual](MANUAL.md) · [Voice Lab](Voice-Lab.md)
 
 ![Simulated Dex search and offline voice enrollment](docs/Dex-tour.png)
 
@@ -13,7 +23,7 @@ A pocket Pokémon reference, game collection and virtual habitat for the origina
 3. Read the detected operation and save the recovery file on a private local drive. A first installation **replaces Muse**. Keep that backup off GitHub.
 4. Install, leave USB connected until verification finishes and check the display. On a fresh profile the professor introduces the controls, trainer setup, partner quiz and optional tour. An upgrade keeps existing saves.
 
-**Preview release.** The AIPI firmware was flashed and boot-verified by a separate USB updater. Browser install, upgrade and recovery paths have been tested in simulation. The wizard still needs a first install and restore on a second physical unit. [Supported layouts and recovery instructions](wizard/START-HERE.txt). Never use a generic full-chip erase or the default AIPI build flash command.
+**Preview release.** Yellow passed app readback and a boot smoke test on an AIPI Lite. The browser installer, party exports and switching were tested with simulated flash. No game ROM or personal save is bundled.
 
 Double R on Home opens Sound, Volume, Info Tour, Sleep and Power Down. L advances and R selects. Double R closes. Cries Only skips music and both power cues. Power Down has a separate animation after a three-second hold and release. Voice Lab stays on Home and Legends stays in Trainer Park.
 

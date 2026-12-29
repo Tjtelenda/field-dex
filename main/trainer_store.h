@@ -35,3 +35,28 @@ static inline bool setNickname(int slot,const char *name){
  char value[NICK_WIDTH]={0};memcpy(value,name,strlen(name));
  memcpy(dexProfile.nick[slot-1],value,sizeof value);return true;
 }
+
+#include "trail_data.h"
+// Fixed-size regions allow independent versioning without moving any previous saves.
+typedef struct {
+ union {TrailData trail;uint8_t trailRegion[4096];};
+ _Alignas(4) uint8_t social[4096];
+ #define TRADE_WALLET 1
+ union {uint8_t team[4096];struct{uint8_t teamPad[4004];
+ struct {uint32_t tx;uint16_t stamps;uint8_t wins[6],gift[7],tick,visitors,visitorsY,visitorsR;uint32_t txY,txR;} trade;};};
+ uint8_t pins[1536];
+} FieldExtras;
+_Static_assert(sizeof(FieldExtras)==13824,"fixed profile extension");
+#ifdef ESP_PLATFORM
+static FieldExtras *extraRam;
+#define extras (*extraRam)
+static bool extrasInit(void){
+ if(!extraRam)extraRam=heap_caps_calloc(1,sizeof *extraRam,MALLOC_CAP_SPIRAM|MALLOC_CAP_8BIT);
+ return extraRam!=NULL;
+}
+#else
+static FieldExtras extras;
+static bool extrasInit(void){return true;}
+#endif
+static void (*pinPartner)(int slot);
+static bool (*partnerPinned)(int slot);

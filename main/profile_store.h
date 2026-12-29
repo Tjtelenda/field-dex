@@ -65,15 +65,21 @@ static void profileWarm(EggStore *tray,uint32_t now){
   tray->heat[i]=heat>limit?limit:heat;
  }
 }
+enum { EXTRA_START=12288 };
+_Static_assert(LEAGUE_START+sizeof(LeagueSave)<=EXTRA_START&&EXTRA_START+sizeof(FieldExtras)<=CSTRIDE,"extension overlap");
 static uint32_t profileHash(const EggStore *tray){
  uint32_t pair[]={checkBytes((const uint8_t*)&dexProfile,sizeof dexProfile),checkBytes((const uint8_t*)tray,sizeof *tray)};
+ if(dexProfile.version==2){
+  uint32_t fields[]={pair[0],pair[1],checkBytes((const uint8_t*)&extras,sizeof extras)};
+  return checkBytes((const uint8_t*)fields,sizeof fields);
+ }
  return checkBytes((const uint8_t*)pair,sizeof pair);
 }
 static void profileReset(void){
  memset(&progress,0,sizeof progress);loadedLeagueCRC=leagueCRC();
  memset(&readerMarks,0,sizeof readerMarks);loadedMarkCRC=0;
  memset(&dexProfile,0,sizeof dexProfile);memset(&eggStore,0,sizeof eggStore);
- dexProfile.version=1;profileSlot=-1;profileCRC=0;
+ memset(&extras,0,sizeof extras);dexProfile.version=1;profileSlot=-1;profileCRC=0;
 }
 static int nextPrimary(void){
  int i=(lastColony+1)%PRIMARY_COUNT;
@@ -119,6 +125,7 @@ static bool profileWrite(int slot,uint32_t crc){
    esp_partition_write(archivePart,address+PROFILE_START,&dexProfile,sizeof dexProfile)!=ESP_OK||
    esp_partition_write(archivePart,address+EGGS_START,&eggStore,sizeof eggStore)!=ESP_OK||
    esp_partition_write(archivePart,address+LEAGUE_START,&league,sizeof league)!=ESP_OK||
+   esp_partition_write(archivePart,address+EXTRA_START,&extras,sizeof extras)!=ESP_OK||
    esp_partition_write(archivePart,address+MARK_START,&tail,sizeof tail)!=ESP_OK)return false;
 #else
  if(lifeFault==4)return false;
@@ -127,19 +134,23 @@ static bool profileWrite(int slot,uint32_t crc){
  if(lifeFault==5)return false;
  memcpy(base+PROFILE_START,&dexProfile,sizeof dexProfile);
  if(lifeFault==6)return false;
+ if(lifeFault==7)return false;
+ memcpy(base+EXTRA_START,&extras,sizeof extras);
  memcpy(base+LEAGUE_START,&league,sizeof league);
  memcpy(base+EGGS_START,&eggStore,sizeof eggStore);memcpy(base+MARK_START,&tail,sizeof tail);
 #endif
- return profileCompare(slot,LEAGUE_START,&league,sizeof league)&&profileCompare(slot,MARK_START,&tail,sizeof tail)&&profileCompare(slot,0,&h,sizeof h)&&profileCompare(slot,PROFILE_START,&dexProfile,sizeof dexProfile)&&profileCompare(slot,EGGS_START,&eggStore,sizeof eggStore);
+ return profileCompare(slot,EXTRA_START,&extras,sizeof extras)&&profileCompare(slot,LEAGUE_START,&league,sizeof league)&&profileCompare(slot,MARK_START,&tail,sizeof tail)&&profileCompare(slot,0,&h,sizeof h)&&profileCompare(slot,PROFILE_START,&dexProfile,sizeof dexProfile)&&profileCompare(slot,EGGS_START,&eggStore,sizeof eggStore);
 }
 static bool profileLoad(int slot,const uint8_t *stamp){
  if(slot<PRIMARY_COUNT||slot>=COLONY_BLOCKS||slot==lastColony)return false;
  CHeader h;
  if(!lifeRead(slot,0,&h,sizeof h)||h.magic!=CMAGIC||h.size!=sizeof colony||
     !lifeRead(slot,PROFILE_START,&dexProfile,sizeof dexProfile)||
-    !lifeRead(slot,EGGS_START,&eggStore,sizeof eggStore)||h.crc!=profileHash(&eggStore))return false;
- if(dexProfile.version!=1||onboardingDone>1||starterIndex>colony.used||pendingHatch>colony.used||
+    !lifeRead(slot,EGGS_START,&eggStore,sizeof eggStore)||
+    (dexProfile.version==2&&!lifeRead(slot,EXTRA_START,&extras,sizeof extras))||h.crc!=profileHash(&eggStore))return false;
+ if((dexProfile.version!=1&&dexProfile.version!=2)||onboardingDone>1||starterIndex>colony.used||pendingHatch>colony.used||
     eggStore.active>=8||eggStore.uses>9)return false;
+ if(dexProfile.version==2&&!trailValid())return false;
  for(int i=0;i<8;i++){
   Individual *e=&eggStore.egg[i];
   if(eggStore.shell[i]>64||eggStore.boost[i]>2||
@@ -163,6 +174,7 @@ static bool profileReadStamp(const uint8_t *stamp){
  onboardingDone=1;return catchVerify(stamp);
 }
 static bool profilePublish(uint8_t *stamp,int *newSlot,uint32_t *newCRC){
+ dexProfile.version=2;
  uint16_t tag=leagueTag(leagueCRC());memcpy(dexProfile.pad,&tag,2);
  EggStore projected=profileEggs;int slot=profileSlot;
  if(slot>=0)profileWarm(&projected,book.tides);

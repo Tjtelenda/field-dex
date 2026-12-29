@@ -61,7 +61,7 @@ static void rankDraw(void){
    int id=legendaryDecorSpecies(item);
    pr(78,PAPER_INK,"INVITE %s",species_name(id));
    pr(90,PAPER_RED,"PLACE IN %s",gardenName[nativeArea[id]]);
-   pr(101,PAPER_INK,"HABITAT > DECOR");
+   pr(101,PAPER_INK,"SAFARI ZONE > DECOR");
   }else{
    pr(79,PAPER_RED,"RANK %d CLAIMED",r);
    pr(91,PAPER_INK,"%s",r==1?"STONES UNLOCKED":r==2?"HATCH LAB > EQUIP":"CARE > CANDY");

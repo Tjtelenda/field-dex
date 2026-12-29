@@ -1,25 +1,23 @@
-# About Field Dex
+# Field Dex
 
-I wanted a Pokédex I could set next to a handheld game. If I had one hand on the game and couldn't remember where to go after a gym, I wanted a hint without picking up my phone. If I saw a Pokémon I hadn’t encountered before, I wanted to say its name and see the entry.
+**Embedded C · ESP-IDF · ESP32-S3 · Offline speech recognition · Web Serial**
 
-That became **Field Dex**, an offline companion built around an AIPI Lite with a 128 × 128 screen, two buttons and a microphone. The little screen turned out to be a useful design constraint. It made me decide which question each screen should answer.
+I restored a Game Boy Advance SP and started playing FireRed again. Then I put it down for a few days. When I picked it up I had a party of six and absolutely no idea why I was standing in that town.
 
-![Home, professor invitation and tour screens rendered in the simulator](docs/Dex-Home.png)
+I had a few ESP32 devices lying around. I figured I could turn one into a Pokédex that remembered where I left off. I also know myself. I love a gadget, but if all it does is answer the occasional question, it’s going in a drawer.
 
-## Three ways to use it
+## What fits on two buttons?
 
-**Look something up.** Search 1,025 entries by name, number or voice. Check type advantages or a game-specific encounter location where the data is available. If speech comes back with several plausible answers, choose one. Typing just the first few letters works too.
+The AIPI Lite has a 128 × 128 screen, two buttons and 16 MB of flash. L moves and R chooses. I used that same idea for a keyboard, a guide with bookmarks and a practice room where you can learn the controls without touching your save.
 
-**Return to a game.** Pick the edition and the last milestone you remember. You can get a short next step or read through a chapter. Separate bookmarks mean a quick lookup won't lose your place in the walkthrough.
+I wanted to look up a Pokémon by saying its name. Getting a confident wrong answer was worse than having to type. I added a shortlist for close matches and a Voice Lab where you can teach the device how you pronounce a name. It keeps patterns locally and discards the recording.
 
-**Raise a team.** A branching quiz picks a starting partner. Hatching eggs, caring for residents and playing games feed into the same collection. A trainer card tracks progress. A fully raised resident can stay with you or move into PC storage without losing its history.
+## Why I keep picking it up
 
-![Runner, fishing and reward screens from the simulator](docs/Dex-rewards.png)
+I spent time researching progression and what makes a short game worth coming back to. The Safari Zone became the place where those decisions meet. A partner you hatch can go fishing with you, react to its neighbors, earn XP or leave for a walk on an Artemis watch. Contracts give a five-minute session a purpose. Longer goals unlock new fishing locations, tougher challenges and legendary visitors.
 
-## The part I kept coming back to
+## Getting back into the game
 
-When I asked for Pikachu and Meowth, the device suggested Muk both times. That taught me more about the interface than a successful demo would have. I added a way to teach the device how I pronounce an individual name, a choice screen when recognition is uncertain and a keyboard when I want to skip speech entirely. Each path gets me back to the same entry.
+Victory Road runs a game you supply through Peanut-GB, with audio from MiniGB APU. I added a reader for English Red, Blue and Yellow saves. It checks the map, badges and key items to suggest the next guide chapter. That’s the feature I wish I’d had the afternoon I picked up my SP again.
 
-Field Walk extends that idea beyond the handheld. A compatible watch can carry an egg or partner, count steps while disconnected and settle the trip on the next sync. The protocol has passed host simulations. A real round trip with both devices is still on the hardware checklist.
-
-Built by Trent Telenda under Telenda Labs, with Codex assisting implementation and testing. [Start here](README.md) · [Implementation and evidence](docs/ENGINEERING.md)
+The harder problem was letting a party member leave the game, train in the Safari Zone and come back. I tied the game save and the collection together with a transaction number so the device can recognize an interrupted transfer. The desktop installer also checks the flash layout, saves a recovery file and reads back its writes. You can [see the controls, test procedures and emulator credits here](Victory-Road.md).

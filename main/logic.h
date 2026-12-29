@@ -16,11 +16,13 @@ static void search(void){
  int id=0;for(int i=0;i<4;i++)id=id*10+digits[i];
  if(id>=1&&id<=1025)enter(id);else {digitsStart();notify="USE 0001 TO 1025";}
 }
-static int bank(void){return page==9||page==10?10:gen;}
+static bool launchCart;
+static int bank(void){return page==TEAM_VIEW?11:page==9||page==10?10:gen;}
 static bool act(int id){
  notify=NULL;
+ if(id>=9000){if(invokeTeam)invokeTeam(id);return false;}
  if(id>=6000){
-  if(id==6001){queryCursor=0;guidePicker();}
+  if(id==6001){queryCursor=0;guidePicker();if(refreshJourney){refreshJourney();if(lastJourney.edition)gameCursor=lastJourney.edition;}}
   else if(id==6000){page=11;locationIndex=0;}
   else if(id==6002){
    if(page!=13)gameOrigin=(page==11||page==12)?page:0;
@@ -80,6 +82,7 @@ static bool clicks(int count){
    else cardPage=18;
   }else if(cardPage==18){legendFrom=18;cardPage=count==1?16:19;}
   else if(cardPage>=16)cardPage=count==1?cardPage+1:1;
+  else if(cardPage>=4&&pages&&cardPage==3+pages&&count==2&&pinPartner)pinPartner(0);
   else if(cardPage>=4)cardPage=(count==1&&pages)?4+(cardPage-4+1)%pages:2;
   else if(count==1)cardPage=(cardPage+1)%4;
   else if(cardPage==1&&count==2)cardPage=16;
@@ -89,7 +92,7 @@ static bool clicks(int count){
   return false;
  }
  if(page==HOME){
-  if(count>=3){priorPage=HOME;choice=18;page=7;}
+  if(count>=3){priorPage=HOME;choice=19;page=7;}
   else if(count==1)moveHome(1);
   else if(homeCursor==0)page=0;
   else if(homeCursor==1)page=15;
@@ -98,6 +101,9 @@ static bool clicks(int count){
   else if(homeCursor==4){quickWalk=true;page=15;}
   else if(homeCursor==HOME_VOICE){if(voiceLabOpen)voiceLabOpen(HOME);}
   else if(homeCursor==HOME_INFO){if(infoStart)infoStart();}
+  else if(homeCursor==HOME_PINS){if(openPins)openPins();}
+  else if(homeCursor==HOME_GB)launchCart=true;
+  else if(homeCursor>=HOME_TEAM){if(openTeam)openTeam(homeCursor-HOME_TEAM);}
   else settingsOpen(HOME);
   return false;
  }
@@ -137,12 +143,13 @@ static bool clicks(int count){
   priorPage=page;choice=16;page=7;return false;
  }
  if(page==7){
-  if(count==1){choice=(choice+1)%19;return false;}
+  if(count==1){choice=dexShift(choice,1);return false;}
   static const int actions[]={1107,1137,1102,1110,1108,1109,1100,1101,1111,1113,0};
   page=priorPage==HOME?0:priorPage;
+  if(choice==17){if(pinCurrent)pinCurrent(0,true);return false;}
   if(choice==16){editName(true);finishName=finishSearch;foundCount=-1;return false;}
-  if(choice==17){homeIcon=number;openIndex();return false;}
-  if(choice==18){page=15;return false;}
+  if(choice==18){homeIcon=number;openIndex();return false;}
+  if(choice==19){page=15;return false;}
   if(choice==13){settingsOpen(7);return false;}
   if(choice>=13)return act(choice==13?6002:choice==14?6000:6001);
   if(choice==12)return act(3500);
@@ -160,6 +167,8 @@ static bool clicks(int count){
 }
 // Translate physical buttons once. Logical clicks(1) moves, clicks(2) confirms.
 static bool dexPress(bool left,int taps){
+ if(page==PIN_VIEW&&keyPins){keyPins(left?1:taps==1?2:3);return false;}
+ if(page==TEAM_VIEW&&keyTeam){keyTeam(left?1:taps==1?2:3);return false;}
  if(page==APP_MENU&&optionsPress){optionsPress(left?1:taps==1?2:3);return false;}
  if(!left&&taps==2){
   if(page>=0&&page<=4)return clicks(3);
@@ -214,7 +223,7 @@ static bool dexPress(bool left,int taps){
  return act(1137);
 }
 static bool scrollingList(void){
- return (page==VOICE_LAB&&labRepeats&&labRepeats())||page==HOME||page==QUICK||page==7||page==SETTINGS||page==13||page==14||
+ return (page==VOICE_LAB&&labRepeats&&labRepeats())||page==TEAM_VIEW||page==HOME||page==QUICK||page==7||page==SETTINGS||page==13||page==14||
   (page==CARD&&cardPage==19)||(page==READER&&reader.mode!=READ_PAGE);
 }
 // One press owns its repeat timer. Separate taps never undo each other.

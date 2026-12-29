@@ -12,5 +12,6 @@ static bool enterIdleArea(bool left,bool right,int area){
  fromLegend=false;if(dropTakes)dropTakes();
  if(storyHome)storyHome();
  runningGame=true;campAt(GARDEN);goBrief();garden.z=area;garden.tour=false;garden.depth=VISIT;garden.focus=0;page=15;
+ if(habitatEvent(area))exploreSign();
  return true;
 }

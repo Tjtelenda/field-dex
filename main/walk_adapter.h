@@ -1,5 +1,6 @@
 #pragma once
 #include "walk_state.h"
+#include "trail_rewards.h"
 static bool wlRecall(void);
 #ifdef ESP_PLATFORM
 #include "../walklink/link.h"
@@ -40,7 +41,10 @@ static bool wlCommit(WlBinding next,uint64_t oldId,uint32_t delta){
  for(int j=1;j<=colony.used;j++)if(oldId&&lifeID(&colony.member[j])==oldId)old=&colony.member[j];
  if(!found||(oldId&&!old))return false;
  // The watch still counts while home. Advance its high-water mark but never award these steps.
- bool returning=wlTraining()&&next.id==oldId;
+ bool training=wlTraining(),returning=training&&next.id==oldId;
+ int slot=training&&old&&old!=&colony.egg?(int)(old-colony.member):0;
+ int activeRoute=trailCurrent();
+ TrailUndo undo;trailRemember(&undo,slot);
  if(!wlTraining())delta=0;
  if(old&&UINT64_MAX-old->steps<delta)return false;
  unsigned minutes=tripMinutes(),bonus=tripXP();tripSet(0);
@@ -61,7 +65,11 @@ static bool wlCommit(WlBinding next,uint64_t oldId,uint32_t delta){
  // Reconcile only a resident's accepted delta on return or swap. Egg
  // heat, ignored home steps and replayed packets never generate XP.
  if(old&&old!=&colony.egg&&(bonus||delta))awardXP(old,bonus+(unsigned)(old->steps/100-backup.steps/100));
+ if(training&&old)trailAward(activeRoute,slot,&backup,delta,old->xp-backup.xp,book.heat>=heat?book.heat-heat:0);
+ extras.trail.log.active=!returning;
+ if(!returning){extras.trail.log.trip=next.trip;extras.trail.log.route=trailChoice<ROUTES?trailChoice:0;}
  if(journalAppend()){pending=false;return true;}
+ trailUndo(&undo);
  colony.walking=previous.id;colony.trip=previous.trip;colony.credited=previous.credited;
  colony.reserved=flags;tripSet(minutes);
  if(old)*old=backup;
@@ -75,8 +83,9 @@ static bool wlRecall(void){
  Individual *old=NULL,backup={0};
  if(bonus)for(int i=1;i<=colony.used;i++)if(wlAway(&colony.member[i])){old=&colony.member[i];break;}
  settleCare();colony.reserved|=WL_HOME;tripSet(0);
+ unsigned active=extras.trail.log.active;extras.trail.log.active=0;
  if(old){backup=*old;awardXP(old,bonus);}
  if(journalAppend()){pending=false;return true;}
  if(old)*old=backup;
- tripSet(minutes);colony.reserved&=~WL_HOME;storageFault=true;return false;
+ extras.trail.log.active=active;tripSet(minutes);colony.reserved&=~WL_HOME;storageFault=true;return false;
 }

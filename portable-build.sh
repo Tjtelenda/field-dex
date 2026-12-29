@@ -9,6 +9,6 @@ cp dist/field.bin .
 idf.py -DIDF_TARGET=esp32s3 build
 cmp build/partition_table/partition-table.bin dist/check-table.bin
 mkdir -p rebuilt
-cp build/telenda_field.bin build/srmodels/srmodels.bin field.bin dist/kit-art.bin dist/check-table.bin rebuilt/
+cp build/telenda_field.bin build/srmodels/srmodels.bin field.bin dist/kit-art.bin dist/team.bin dist/check-table.bin rebuilt/
 (cd rebuilt;shasum -a 256 *.bin >SHA256SUMS)
 echo "Rebuilt app, data and model in rebuilt. No flash performed."

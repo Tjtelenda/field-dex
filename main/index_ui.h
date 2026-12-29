@@ -52,8 +52,8 @@ static bool usbHost;
 static void openIndex(void){page=HOME;homeCursor=0;}
 static void (*showHomePartner)(int);
 // Keep app IDs stable for existing return paths and the tour.
-enum {HOME_VOICE=6,HOME_INFO=7,HOME_COUNT=8};
-static const uint8_t homeOrder[HOME_COUNT]={0,1,HOME_VOICE,HOME_INFO,2,3,4,5};
+enum {HOME_VOICE=6,HOME_INFO=7,HOME_TEAM=8,HOME_GYM,HOME_MOVES,HOME_PINS,HOME_GB,HOME_ID_COUNT,HOME_COUNT=12};
+static const uint8_t homeOrder[HOME_COUNT]={0,HOME_GB,1,HOME_PINS,2,HOME_TEAM,HOME_GYM,HOME_MOVES,3,HOME_VOICE,HOME_INFO,5};
 static int homePos(int id){
  for(int i=0;i<HOME_COUNT;i++)if(homeOrder[i]==id)return i;
  return 0;
@@ -63,13 +63,15 @@ static void moveHome(int delta){
 }
 static void drawIndexMode(int t,const char *notice,bool lesson){
 
- header(usbHost?"FIELD DEX / USB":"FIELD DEX");
+ int pos=homePos(homeCursor),group=pos/4;
+ const char *tabs[]={"ADVENTURE","GUIDES","TRAINER"};
+ char title[20];snprintf(title,sizeof title,"%s%s",tabs[group],usbHost?" / USB":"");header(title);
  if(showHomePartner)showHomePartner(t);
  else miniature(homeIcon,6,21);
- const char *rows[]={"National Dex","Trainer Park","Game Guide","Trainer Card","Walk Sync","Settings","Voice Lab","Info Tour"};
- int pos=homePos(homeCursor);
+ const char *rows[]={"National Dex","Trainer Park","Game Guide","Trainer Card","Walk Sync","Settings","Voice Lab","Info Tour","My Team","Gym Help","Move Dex","Favorites","Victory Road"};
+ const int base[]={0,4,8};
  for(int i=0;i<4;i++){
-  int row=homeOrder[pos/4*4+i];
+  int row=homeOrder[base[group]+i];
   int yy=54+13*i;
   bool on=row==homeCursor;
   rect(4,yy,120,12,on?SUN:DIM);
@@ -80,7 +82,7 @@ static void drawIndexMode(int t,const char *notice,bool lesson){
   rect(0,106,128,9,BG);text(-1,107,"INFO TOUR / 2R EXIT",1,TEAL);
   keysBar("Next",homeCursor==HOME_INFO?"Exit":"Learn");return;
  }
- for(int i=0;i<2;i++)rect(5+i*20,109,17,3,i==pos/4?SUN:DIM);
+ for(int i=0;i<3;i++)rect(5+i*20,109,17,3,i==group?SUN:DIM);
  text(72,107,"2R MENU",1,TEAL);
  if(notice)footer(notice);else homeKeys();
 }

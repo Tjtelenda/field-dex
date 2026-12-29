@@ -167,6 +167,9 @@ static bool init_model(void){
  model=mn->create(name,6000);
  if(!model||mn->get_samp_rate(model)!=16000||esp_mn_commands_alloc(mn,model)!=ESP_OK)return false;
  mn->set_det_threshold(model,0.35f);
+ if(dexProfile.version==1){
+  int prev=page;page=TEAM_VIEW;load_bank();page=prev;
+ }
  return load_bank();
 }
 // Synthetic, read-only decoding check. Never calls the microphone or applies commands.
@@ -287,6 +290,14 @@ static int listen(void){
  }
  if(!notify&&result!=-2){
   speechLevel(capture,samples,NULL);
+  if(bank()==11){
+   result=0;optionCount=optionIndex=0;
+   if(found&&confidence>=.70f)result=votes[0];
+   else if(found){
+    for(int i=0;i<found;i++)voiceOption(votes[i]);
+    if(optionCount){page=14;result=-1;}
+   }
+  }else{
   result=nearest(capture,samples,bank());
   // Silence/flat noise produces no fingerprint. Score a complete utterance
   // before accepting any network result. Disagreement goes to the chooser.
@@ -304,6 +315,7 @@ static int listen(void){
     else if(optionCount==1&&(reliable||(scores[0]<4600&&scores[1]>scores[0]+1800)))result=optionsId[0];
    }
   }
+ }
  }
  memset(capture,0,samples*2);free(capture);
  if(!result&&!notify)notify="RETRY / CHECK GEN";
@@ -349,21 +361,37 @@ static bool off_hold(bool left){
 #include "reset.h"
 #include "tour.h"
 #include "context.h"
+#include "favorites.h"
+#include "team_pack.h"
+static const uint8_t *teamData;
+#include "team.h"
+#include "pocket_ui.h"
 void app_main(void){
  resetAction=resetDialog;showHomePartner=showCompanion;
  gpio_deep_sleep_hold_dis();gpio_hold_dis(GPIO_NUM_3);gpio_hold_dis(GPIO_NUM_9);
  panel();srand(esp_random());
  colonyMemory=heap_caps_calloc(1,sizeof(Colony),MALLOC_CAP_SPIRAM);
- if(!profileInit()||!colonyMemory||!mountKitArt()||!archive()){footer("ASSET ERROR");flush();puts("FIELD ASSET FAIL");return;}
+ if(!profileInit()||!extrasInit()||!voiceBuffers()||!colonyMemory||!mountKitArt()||!archive()){footer("ASSET ERROR");flush();puts("FIELD ASSET FAIL");return;}
  puts("FIELD ASSETS OK");
+ {
+  int rows=0;
+  for(int k=0;k<sizeof voiceIndex/sizeof voiceIndex[0];k++){rows+=unpackVoice(k);if(k%10==0)WAIT(1);}
+  printf("FIELD PATTERNS %d\n",rows);
+ }
  dexRaised=raisedSpecies;cardDraw=trainerCard;companionPages=partnerPages;batteryInit();storageFault=!journalRead();loadPreferences();panoramaInit();researchInit(esp_random());clockResearch();
  printf("FIELD SETTINGS MUTE %d VOLUME %d MUSIC %d\n",quiet,volume,dexProfile.options[5]);
  printf("FIELD JOURNAL %d\n",!storageFault);
- studioInit();setupInfoTour();setupContext();
+ studioInit();setupInfoTour();setupContext();setupPins();
+ _Static_assert(TEAM_SIZE<=0xa9000,"team pack size");
+ teamData=kitArt+0x357000;
+ if(esp_rom_crc32_le(0,teamData,TEAM_SIZE)!=TEAM_CRC)teamData=NULL;
+ printf("FIELD TEAM %d\n",!!teamData);
+ refreshJourney=refreshSavedGuide;readParty=importCart;drawTeam=teamDraw;keyTeam=teamKey;openTeam=teamOpen;invokeTeam=teamVoice;
  bool audio=init_audio();printf("FIELD CODEC %d\n",audio);
  ident(false,audio);
  bool voice=init_model();printf("FIELD VOICE %d\n",voice);
  if(voice)soundcheck();
+ installedEdition=cartEdition();if(usb_serial_jtag_is_connected())pocketCheck();
  openIndex();setupStory();loggedCount=indexed(1);masterCount=indexed(3);
  if(!audio||!voice)notify="BROWSE ONLY";else notify=NULL;
  uint32_t bootReady=now();bool dockReported=false;
@@ -373,6 +401,8 @@ void app_main(void){
  while(1){
   uint32_t t=now();bool b=button();
   clockResearch();
+  if(launchPractice){launchPractice=false;playLesson();dirty=true;active=now();was=consumed=leftArmed=false;taps=0;continue;}
+  if(launchCart){launchCart=false;checkpoint();notify=playPocket();page=HOME;dirty=true;active=now();was=consumed=leftArmed=false;taps=0;continue;}
   if(!storageFault&&!onboardingDone&&page!=STORY&&page!=NAME_ENTRY&&page!=8){storyStart();dirty=true;}
   if(prefDirty&&t-active>(page==READER?15000:1500)&&!b&&!was){pending=true;prefDirty=false;checkpoint();if(storageFault){notify="SAVE FAILED";dirty=true;}}
   if(batteryPoll(t)||(!dockReported&&t-bootReady>=34000)){
@@ -400,7 +430,7 @@ void app_main(void){
     uint32_t start=now();
     clockResearch();batteryPoll(start);
     panoramaDraw(start-begin);shown=prominentArea(start-begin);
-    keysBar("Wake",idleResumeGame()?"Game":onboardingDone?"Visit":"Wake");
+    keysBar("Wake",idleResumeGame()?"Game":onboardingDone?(habitatEvent(shown)?"Explore":"Visit"):"Wake");
     rect(40,115,42,13,BG);
     for(int j=0;j<8;j++)rect(42+j*5,120,3,j==shown?5:3,j==shown?SUN:DIM);
     flush();frames++;
@@ -431,6 +461,7 @@ void app_main(void){
     if(!linking){wlStop();resetPad(now());}
    }
    if(linking){
+    if(wlLocalPanel()&&bothKeys()){wlStop();linking=false;goto handleHome;}
     if(homeWalkMask(left_key(),button())){walkPanel.released=false;walkPanel.last=t;}
     if(!wlFrame(t)){linking=false;resetPad(now());active=now();}
     WAIT(8);continue;
@@ -490,7 +521,7 @@ void app_main(void){
   if(page==8&&t-active>10000){page=powerFrom;dirty=true;active=now();}
   trialClock=t;
   if(b&&!was){downAt=t;active=t;consumed=false;}
-  if(b&&!consumed&&(page!=VOICE_LAB||(trainingActive&&trainingActive()))&&page!=APP_MENU&&page!=INFO_TOUR&&page!=DEX_MATCH&&page!=QUICK&&page!=STORY&&page!=NAME_ENTRY&&page!=SETTINGS&&t-downAt>=310){
+  if(b&&!consumed&&(page!=VOICE_LAB||(trainingActive&&trainingActive()))&&page!=PIN_VIEW&&page!=APP_MENU&&page!=INFO_TOUR&&page!=DEX_MATCH&&page!=QUICK&&page!=STORY&&page!=NAME_ENTRY&&page!=SETTINGS&&t-downAt>=310){
    consumed=true;taps=0;notify=NULL;
    notify=NULL;int id=listen();if(id==-2||bothKeys())goto handleHome;
    if(id>0&&act(id))play();
@@ -520,10 +551,14 @@ void app_main(void){
    if(codec)esp_codec_dev_close(codec);
    if(!left_key())gpio_wakeup_enable(1,GPIO_INTR_LOW_LEVEL);
    gpio_wakeup_enable(42,GPIO_INTR_LOW_LEVEL);esp_sleep_enable_gpio_wakeup();
-   if(docked){
-    while(!button()&&!left_key()&&dockUpdate(now(),usb_serial_jtag_is_connected()))WAIT(40);
+   // Re-sample after LCD shutdown. A host can attach while the display is closing.
+   uint32_t detached=now();
+   while(!button()&&!left_key()){
+    bool connected=dockUpdate(now(),usb_serial_jtag_is_connected());
+    if(connected)detached=now();
+    else if(now()-detached>=500){esp_light_sleep_start();break;}
+    WAIT(25);
    }
-   if(!button()&&!left_key())esp_light_sleep_start();
    gpio_wakeup_disable(42);gpio_wakeup_disable(1);esp_sleep_disable_wakeup_source(ESP_SLEEP_WAKEUP_GPIO);
    if(codec){esp_codec_dev_sample_info_t fs={.sample_rate=16000,.channel=2,.bits_per_sample=16};
     if(esp_codec_dev_open(codec,&fs)!=0)codec=NULL;else {esp_codec_dev_set_in_gain(codec,30);i2s_channel_disable(rx);}}

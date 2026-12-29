@@ -1,11 +1,13 @@
 #pragma once
+#ifndef WL_LOCAL_TEST
 #include "radio.h"
+#endif
 #include "Transfer.h"
 #include "dex_actor.h"
-enum {WL_SCAN,WL_CODE,WL_READY,WL_ASK,WL_SAVED,WL_ERROR,WL_RECALL,WL_HOME_OK};
+enum {WL_SCAN,WL_CODE,WL_READY,WL_ASK,WL_SAVED,WL_ERROR,WL_RECALL,WL_HOME_OK,WL_ROUTES,WL_REPORT};
 static struct {
  uint32_t born,draw,last,delta,done;
- int stage,flight;uint32_t arrival;bool received;
+ int stage,flight,reportPage;uint32_t arrival;bool received;
  bool released,returning,training;
  uint64_t preferred;
  unsigned count;
@@ -14,13 +16,16 @@ static struct {
  WlBinding before,next;
  const char *error;
 } walkPanel;
+#ifdef WL_EXPEDITIONS
+#include "../main/trail_ui.h"
+#endif
 static inline void wlStop(void){wlRadioOff();memset(&walkPanel,0,sizeof walkPanel);}
 static void wlFail(const char *why){
  wlRadioOff();walkPanel.stage=WL_ERROR;walkPanel.error=why;
 }
 static bool wlStart(uint32_t ms){
  memset(&walkPanel,0,sizeof walkPanel);
- walkPanel.born=ms;walkPanel.draw=ms-140;
+ walkPanel.born=walkPanel.last=ms;walkPanel.draw=ms-140;
  walkPanel.count=wlRoster(walkPanel.roster);
  walkPanel.before=wlCurrent();
  walkPanel.preferred=wlPreferred?wlPreferred:walkPanel.before.id;wlPreferred=0;
@@ -28,7 +33,14 @@ static bool wlStart(uint32_t ms){
  if(walkPanel.count<=25)for(unsigned i=0;i<walkPanel.count;i++)
   if(walkPanel.roster[i].id==walkPanel.before.id)walkPanel.previous=walkPanel.roster[i];
  if(!walkPanel.count||walkPanel.count>25)wlFail("NO ROSTER");
+#ifdef WL_EXPEDITIONS
+ else{
+  trailChoice=walkPanel.training?trailCurrent():extras.trail.log.route<ROUTES?extras.trail.log.route:0;
+  walkPanel.stage=WL_ROUTES;
+ }
+#else
  else if(!wlRadioOn(0,ms))wlFail("RADIO BUSY");
+#endif
  return true;
 }
 static void wlReply(int action,unsigned index){
@@ -86,7 +98,7 @@ static void wlPaint(uint32_t ms){
   text(-1,24,f.returning?"TO FIELD DEX":"TO ARTEMIS",1,TEAL);
   if(f.actor)dexActor(subject->species,subject->egg,subject->shiny,f.foot,f.phase);
   text(-1,92,subject->egg?"FIELD EGG":subject->name,1,IVORY);
-  keysBar("Back","Done");flush();return;
+  text(-1,116,"IN TRANSIT",1,TEAL);flush();return;
  }
  for(int j=0;j<12;j++)rect(5+j*10,19,8,2,j==phase||mode==WL_SAVED?TEAL:DIM);
  if(mode==WL_SCAN||mode==WL_READY){
@@ -115,12 +127,48 @@ static void wlPaint(uint32_t ms){
   unsigned elapsed=ms-walkPanel.born;
   snprintf(line,sizeof line,"%u S",(unsigned)(45-elapsed/1000));text(-1,99,line,1,TEAL);
  }else if(mode==WL_SAVED)text(-1,99,walkPanel.received?"SYNC COMPLETE":airWalk.air?"WAIT FOR WATCH":"CHECK WATCH",1,TEAL);
- if(mode==WL_RECALL)keysBar("Cancel","Confirm");
+ if(mode==WL_SAVED&&airWalk.air)text(-1,116,"SYNCING",1,TEAL);
+ else if(mode==WL_RECALL)keysBar("Cancel","Confirm");
  else if((mode==WL_SCAN||mode==WL_ERROR)&&wlTraining())keysBar("Back","Recall");
  else keysBar(mode>=WL_SAVED?"Back":"Cancel",mode==WL_CODE?"Match":mode==WL_ASK?"Save":mode>=WL_SAVED?"Done":"-");
  flush();
 }
 static bool wlFrame(uint32_t ms){
+#ifdef WL_EXPEDITIONS
+ if(walkPanel.stage==WL_SAVED&&walkPanel.received&&walkPanel.training&&walkPanel.flight&&
+    ms-walkPanel.arrival>=flightLength(walkPanel.flight)){
+  walkPanel.stage=WL_REPORT;walkPanel.last=ms;walkPanel.released=false;
+ }
+ if(wlLocalPanel()){
+  bool l=left_key(),r=button();
+  if(!l&&!r&&ms-walkPanel.last>=110)walkPanel.released=true;
+  if(ms-walkPanel.last>=60000){wlStop();return false;}
+  if((l||r)&&walkPanel.released){
+   walkPanel.last=ms;walkPanel.released=false;
+   if(walkPanel.stage==WL_REPORT){
+    if(r){wlStop();return false;}
+    walkPanel.reportPage^=1;
+   }else if(l){
+    trailChoice=(trailChoice+1)%(TRAIL_EXIT+1);
+    if(trailChoice==TRAIL_REPORT&&!extras.trail.log.report.partnerSerial)trailChoice=TRAIL_EXIT;
+   }else if(trailChoice==TRAIL_REPORT)walkPanel.stage=WL_REPORT;
+   else if(trailChoice==TRAIL_EXIT){wlStop();return false;}
+   else{
+    walkPanel.born=ms;walkPanel.stage=WL_SCAN;
+    if(!wlRadioOn(0,ms))wlFail("RADIO BUSY");
+    return true;
+   }
+   walkPanel.draw=ms-120;
+  }
+  if(ms-walkPanel.draw>=100){
+   walkPanel.draw=ms;
+   if(walkPanel.stage==WL_REPORT)trailReportDraw((ms/100)%1000);
+   else trailMenuDraw((ms/100)%1000);
+   flush();
+  }
+  return true;
+ }
+#endif
  if(ms-walkPanel.born>=45000&&walkPanel.stage<WL_SAVED)wlFail("LINK TIMEOUT");
  if(walkPanel.stage==WL_SAVED&&airWalk.air&&ms-walkPanel.done>=5000)wlRadioOff();
  if(ms-walkPanel.born>=52000&&(!walkPanel.received||ms-walkPanel.arrival>=flightLength(walkPanel.flight))){wlStop();return false;}
@@ -128,6 +176,9 @@ static bool wlFrame(uint32_t ms){
  if(wlPoll(ms,&m))wlPacket(&m,ms);
  if(airWalk.keyed&&walkPanel.stage==WL_SCAN){walkPanel.stage=WL_CODE;walkPanel.released=false;}
  bool l=left_key(),r=button();
+ if(walkPanel.stage==WL_SAVED&&(airWalk.air||(walkPanel.received&&ms-walkPanel.arrival<flightLength(walkPanel.flight)))){
+  walkPanel.released=false;walkPanel.last=ms;
+ }
  if(!l&&!r&&ms-walkPanel.last>=110)walkPanel.released=true;
  if((l||r)&&walkPanel.released){
   walkPanel.released=false;walkPanel.last=ms;

@@ -1,5 +1,7 @@
 # Field Dex · AIPI Lite button card
 
+**[Victory Road and Partner Station](Victory-Road.md)** · One user-supplied English Red, Blue or Yellow ROM on first install. Change games on your computer. Hold both buttons during play for the game overlay.
+
 **Double R for options.** From a Dex entry this opens the menu on Find by name. On Home it opens shortcuts and audio controls. In the guide reader, Trainer Card overview, Settings, Voice Lab menu or Trainer Park, choose instructions or a local action. Double R again closes options. Pause first in active Skyline Run, Tide Line, Safari and Type Blitz so rapid gameplay taps remain immediate. The keyboard, walkthrough, picker screens, recording, transfers and confirmation dialogs keep their displayed controls.
 
 **Trainer journey.** This card describes the revised firmware. The simulator checks button logic. It cannot confirm the physical switches, microphone, power latch or watch connection.
@@ -16,8 +18,8 @@ Hold both buttons together for 1.1 seconds and release to go Home. This leaves a
 
 **L moves. R chooses.** The labels at the bottom of the screen sit beside their matching physical buttons. Tap and release one button at a time. Live games show their own action words.
 
-- **Start a game.** At the home index, tap L once to highlight Trainer Park. Tap R to enter Camp. Habitat Park is first. Tap L three times for Skyline Run. Tap R for its briefing, then R to play.
-- **Visit a resident.** From Camp, tap L until Habitat Park is highlighted, then R. Tap R to visit the displayed area. Tap L to move the highlight, then R to care for that resident.
+- **Start a game.** At the home index, tap L twice to highlight Trainer Park. Tap R to enter Camp. Safari Zone is first. Tap L three times for Skyline Run. Tap R for its briefing, then R to play.
+- **Visit a resident.** From Camp, tap L until Safari Zone is highlighted, then R. Tap R to visit the displayed area. Tap L to move the highlight, then R to care for that resident.
 - **Get back.** In Trainer Park, hold either button for 1.1 seconds. From Camp the same hold returns to the home index. In the Dex, tap R twice to open the menu, L once to highlight Home index, then R.
 - **Talk.** From Home or a Dex entry, hold R for about a third of a second. Wait for LISTENING, speak and release. Set the generation before asking for a species. The microphone stops after about five seconds.
 
@@ -99,7 +101,7 @@ In Camp, L cycles through stations and R opens one. In menus, a slower R tap sti
 | Safari Trails | Turn clockwise | Step forward |
 | Safari focus | Shoot | Shoot |
 | Hatch Lab | Next egg or action | Choose, feed, equip, sync or hatch |
-| Habitat Park | Next | Visit or use the displayed action |
+| Safari Zone | Next | Visit or use the displayed action |
 | Field Journal | Next item in the section | Next section |
 | Contracts | Next game or badge page | Play or review prestige |
 | Workshop | Next upgrade | Buy the highlighted upgrade |
@@ -126,7 +128,7 @@ Field Detective rotates among silhouettes, cries and clues. L moves through thre
 4. After the shell opens, L replays the hatch. R skips the animation or continues when Name appears. Use L to skip a nickname or R to type one. Confirm placement to return to the Lab. New arrivals go to a compatible habitat or the PC if all three places are taken.
 5. When you hatch the last egg, a new one appears. Each qualifying game reward has an 8% chance of an extra egg if there is room and a 2.5% chance of three more uses if you have six or fewer. The limits are eight eggs, nine uses and 960 total individuals across habitats and the PC. Deposit does not free collection capacity.
 
-## Habitat Park
+## Safari Zone
 
 1. The area tour advances every 12 seconds while the screen stays awake. Pressing either button immediately freezes it. L steps through eight areas and a return-to-Camp choice. R visits the displayed area.
 2. Use L to highlight an outlined resident and R to open Care. For a visitor, choose Meet → Invite to stay to unlock care or Say hello to simply greet it. Inviting opens the menu on Pick as partner. Use L to scroll, R to choose. The save holds 960 individuals including the PC, with three active spots in each of eight areas.
@@ -138,7 +140,7 @@ Field Detective rotates among silhouettes, cries and clues. L moves through thre
 
 ## Habitat PC and stars
 
-Open Trainer Park → Habitat Park. Visit the area, tap L past the residents and the planting action to PC, then press R. Choose Withdraw, Deposit or Back. Inside Care, Deposit goes straight to confirmation for that resident.
+Open Trainer Park → Safari Zone. Visit the area, tap L past the residents and the planting action to PC, then press R. Choose Withdraw, Deposit or Back. Inside Care, Deposit goes straight to confirmation for that resident.
 
 - **Withdraw.** Only compatible individuals are listed, newest first. On a full habitat, L moves the gold outline and R proposes a resident to store. Pick the incoming individual, then R Swap. Until confirmation, nothing moves. L cancels the review. Holding either button backs up one level.
 - **Big collections.** Select a range first when more than ten choices are available. Use the ID to distinguish two individuals of the same species. The eight habitats have three slots each, including any reserved for a walk. The overall 960 limit includes PC residents. There is no automatic deletion.
@@ -154,7 +156,7 @@ Open Trainer Park → Habitat Park. Visit the area, tap L past the residents and
 
 Field Walk requires compatible firmware on both devices. A user confirmed an outbound transfer on the previous firmware. The revised visuals, XP and return need a physical check. No phone, account, hotspot or Bluetooth pairing menu is needed.
 
-1. Open Walk Sync on the second page of the AIPI home index. Alternatively choose Train on watch in a resident’s Care menu to highlight that resident first.
+1. Open Walk Sync in Trainer Park under Care. Alternatively choose Train on watch in a resident’s Care menu to highlight that resident first.
 2. On the updated Artemis, open Instruments → Field Walk → Select to open → Select to sync. Bring the devices together during the 45-second radio window.
 3. Check the six digits on both devices. Cancel on mismatch. Press AIPI R and watch Select for a match. Rock to choose a resident or the active incubated egg and press Select.
 4. Review the AIPI destination and step credit, then R to save or L to cancel. Wait for acknowledgement on both devices. Retry both on timeout.
@@ -190,4 +192,4 @@ From the first Home row, tap L seven times and R. In Settings, L advances and R 
 
 **Recovery.** Keep the old app and matching save backup together before updating. Three of the fourteen rotating save blocks now hold profile and egg data. Returning to the old app after saving in this release requires restoring its matching save as well. Later progress will be lost.
 
-**Trainer Park.** Habitat Park opens first. Tap L for the next station or hold L for about half a second and release to skip to the next section. Care → Outdoors → Quizzes → Progress → Home. R opens a station. Holding either button for 1.1 seconds goes back. On the idle tour L wakes the previous screen and R visits the most visible habitat.
+**Trainer Park.** Safari Zone opens first. Tap L for the next station or hold L for about half a second and release to skip to the next section. Care → Outdoors → Quizzes → Progress → Home. R opens a station. Holding either button for 1.1 seconds goes back. On the idle tour L wakes the previous screen and R visits the most visible habitat.

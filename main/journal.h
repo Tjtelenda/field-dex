@@ -41,7 +41,7 @@ static bool validSlot(const Block *s){
  return s->entry.magic==JMAGIC&&s->words[127]==JCOMMIT&&s->entry.checksum==checkBytes(s->raw,sizeof(Entry)-4)&&b->biome<8&&b->filter<=9&&b->egg>=1&&b->egg<=64&&gardenOK(s);
 }
 static bool journalRead(void){
- if(!profileInit())return false;
+ if(!profileInit()||!extrasInit())return false;
  previousPrimary=previousProfile=-1;
  Block block;lastSlot=-1;lastSeq=0;lastColony=-1;lastColonyCRC=0;
  bool unknown=false;uint32_t seq[JSLOTS]={0};uint8_t ok[JSLOTS]={0};

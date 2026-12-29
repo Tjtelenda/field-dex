@@ -54,7 +54,7 @@ static void storyChoose(int count){
  switch(story.state){
  case S_PROF:
   if(!yes){if(story.pos)story.pos--;return;}
-  if(story.pos<3){story.pos++;return;}
+  if(story.pos<OAK_PAGES-1){story.pos++;return;}
   storyStep(S_ART);story.pos=trainerChoice;return;
  case S_PROFILE:
   if(!yes){story.pos=(story.pos+1)%3;return;}
@@ -105,7 +105,7 @@ static void storyChoose(int count){
 static void storyDraw(int tick){
  int state=story.state;
  if(state==S_QUIZ){partnerQuizDraw(tick);return;}
- if(state==S_OFFER){introOakPage(4,tick);return;}
+ if(state==S_OFFER){introOakPage(-1,tick);return;}
  if(state==S_PROF){introOakPage(story.pos,tick);return;}
  if(state==S_ART){introTrainers(story.pos,tick);return;}
  if(state==S_DONE&&story.setup){introAdventure(story.id,tick);return;}

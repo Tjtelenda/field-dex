@@ -71,7 +71,7 @@ static void decorDraw(int z){
  int home=decorLocation(id);
  vista(z,tr.tick);
  if(!id){
-  rect(3,44,122,31,BG);pr(48,TEAL,"%s",gardenName[z]);pr(60,IVORY,"BACK TO HABITAT");keysBar("Next","Back");return;
+  rect(3,44,122,31,BG);pr(48,TEAL,"%s",gardenName[z]);pr(60,IVORY,"BACK TO SAFARI ZONE");keysBar("Next","Back");return;
  }
  rect(4,16,120,13,DIM);pr(19,IVORY,"%s",decorName(show));
  int x=relic?33:64;
@@ -84,7 +84,7 @@ static void decorDraw(int z){
  rect(0,74,128,41,BG);
  if(shelf.confirm){
   if(id==DECOR_PACK){pr(78,SUN,"REMOVE ITEM?");pr(90,TEAL,"KEEP IN COLLECTION");}
-  else if(here){pr(78,SUN,"INVITE %s?",species_name(legendaryDecorSpecies(id)));pr(90,TEAL,"%s",population(z)>=3?"FULL / GOES TO PC":"JOIN THIS HABITAT");}
+  else if(here){pr(78,SUN,"INVITE %s?",species_name(legendaryDecorSpecies(id)));pr(90,TEAL,"%s",population(z)>=3?"FULL / GOES TO PC":"JOIN SAFARI ZONE");}
   else{
    if(home>=0)pr(78,SUN,"FROM %s",gardenName[home]);
    else pr(78,SUN,"PLACE HERE?");

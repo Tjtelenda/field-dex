@@ -30,6 +30,7 @@ static void describe(int id,char *buf){
  else if(id>=4000&&id<4324){int a=(id-4000)/18,b=(id-4000)%18;snprintf(buf,30,"%s%s%s",types[a],a==b?"":"/",a==b?"":types[b]);}
  else if(id>6100&&id<=6153)snprintf(buf,30,"%.18s",games[id-6101].name);
  else if(id>=7010&&id<7540){int n=(id-7000)/10;snprintf(buf,30,"%.7s %.10s",games[n-1].name,routes[games[n-1].route][id%10].town);}
+ else if(id>=9000){snprintf(buf,30,"Team");for(int i=0;i<sizeof vocabulary/sizeof *vocabulary;i++)if(vocabulary[i].id==id){snprintf(buf,30,"%.20s",vocabulary[i].text);break;}}
  else if(id>=8000)snprintf(buf,30,"Emerald %.10s",routes[2][id==8010?3:id%10].town);
  else if(id>=6000&&id<=6004){const char *o[]={"Where to catch","Game guide","Choose game","Next step","Previous step"};snprintf(buf,30,"%s",o[id-6000]);}
  else {snprintf(buf,30,"Type mode");for(int i=0;i<sizeof vocabulary/sizeof *vocabulary;i++)if(vocabulary[i].id==id){snprintf(buf,30,"%.18s",vocabulary[i].text);break;}}
@@ -78,7 +79,7 @@ static void guideDraw(void){
     int y=58+i*17;if(!i)rect(2,y-4,124,15,TEAL);
     text(-1,y,games[g-1].name,1,i?IVORY:BG);g=nextEdition(g,1);
    }
-   text(-1,105,"HOLD L TO SCROLL",1,SUN);keysBar("Next","Open");return;
+   text(-1,105,lastJourney.edition==gameCursor?"GAME SAVE FOUND":"HOLD L TO SCROLL",1,SUN);keysBar("Next","Open");return;
   }
   for(int i=-2;i<=2;i++){int y=60+i*17;
    if(!i)rect(2,y-4,124,15,TEAL);
@@ -94,7 +95,7 @@ static void guideDraw(void){
   else{
    int k=ranges[r].start+locationIndex%ranges[r].count;
    linepair(labels[spots[k][0]],47,IVORY);linepair(labels[spots[k][1]],70,SUN);
-   snprintf(b,sizeof b,"%d/%d  2X R EXIT",locationIndex+1,ranges[r].count);text(-1,100,b,1,TEAL);
+   snprintf(b,sizeof b,"%d/%d  2R MENU",locationIndex+1,ranges[r].count);text(-1,100,b,1,TEAL);
   }
  }else{
   int g=games[game-1].route;

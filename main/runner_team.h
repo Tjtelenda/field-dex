@@ -2,7 +2,9 @@
 // The recruitment namespace is disjoint from egg ordinals. Keep the entire
 // first hatch cycle possible even when the run log grows for hundreds of km.
 static bool roomForGuest(void){
- unsigned reserved=book.hatches<442?442-book.hatches:1;
+ unsigned ordinary=trailHatched();
+ unsigned reserved=ordinary<442?442-ordinary:1;
+ for(int i=0;i<8;i++)if((labEgg(i)->serial&0xffff0000u)==TRAIL_SPECIAL)reserved++;
  unsigned eggs=labCount();if(eggs>reserved)reserved=eggs;
  return colony.used+reserved+unclaimedGuests()<MAX_PARTNERS;
 }

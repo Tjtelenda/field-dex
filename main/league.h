@@ -96,6 +96,15 @@ static void leagueBegin(int m){
  tr.oldTour=book.tourLeg;tr.oldMissions=book.missions;tr.oldCounts=openCount(m);
  tr.oldMedals=(unsigned)book.badges[0]|(unsigned)book.badges[1]<<8|(unsigned)book.badges[2]<<16;
 }
+static void tradeWin(int m){
+ if((unsigned)m>=6)return;
+ __typeof__(extras.trade)*w=&extras.trade;
+ if(w->stamps<999)w->stamps++;
+ if(w->wins[m]<25)w->wins[m]++;
+ if(++w->tick>=4){w->tick=0;if(w->gift[m]<99)w->gift[m]++;}
+ for(int i=0;i<6;i++)if(w->wins[i]<5)return;
+ if(w->gift[6]<99){w->gift[6]++;for(int i=0;i<6;i++)w->wins[i]-=5;}
+}
 static void leagueEnd(int m,bool won){
  int level=progress.tier[m];
  if(m==RUN){
@@ -104,6 +113,7 @@ static void leagueEnd(int m,bool won){
   won=sec>=outdoorTimeGoal(level);
  }
  tr.passed=won;
+ if(won&&!(schoolGame(m)&&tr.practice))tradeWin(m);
  if(progress.rounds[m]!=UINT32_MAX)progress.rounds[m]++;
  if(won&&!(schoolGame(m)&&tr.practice)&&progress.clears[m][level]<65535)progress.clears[m][level]++;
  gameChallenge(m,won);
@@ -134,7 +144,7 @@ static void boardInput(bool confirm){
  }
  if(tr.stage){
   if(confirm&&leagueBadges()==8&&progress.prestige<255){
-   progress.prestige++;prestigeReward();if(progress.prestige>=4)addCandy(6);memset(progress.tally,0,sizeof progress.tally);
+   trailPrestige();progress.prestige++;prestigeReward();if(progress.prestige>=4)addCandy(6);memset(progress.tally,0,sizeof progress.tally);
    memset(progress.board,0,sizeof progress.board);
    pending=true;tr.sel=0;
   }

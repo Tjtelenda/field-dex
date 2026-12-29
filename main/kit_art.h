@@ -5,7 +5,7 @@ static bool mountKitArt(void){
  if(!p||p->address!=0x20000||p->size!=0x400000)return false;
  static esp_partition_mmap_handle_t handle;
  const void *data=NULL;
- if(esp_partition_mmap(p,0,1962835,ESP_PARTITION_MMAP_DATA,&data,&handle)!=ESP_OK)return false;
+ if(esp_partition_mmap(p,0,0x400000,ESP_PARTITION_MMAP_DATA,&data,&handle)!=ESP_OK)return false;
  kitArt=data;
  return !memcmp(kitArt,"TLKIT03!",8)&&esp_rom_crc32_le(0,kitArt,1962835)==0x4efc803fu;
 }

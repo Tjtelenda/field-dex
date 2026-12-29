@@ -3,9 +3,11 @@
 enum {TRY_NONE,TRY_OFFER,TRY_ACTIVE,TRY_DONE,TRY_MISS};
 static struct {int state,choice,row,col,step;char buf[19];uint32_t start,jump;bool jumping;} trial;
 static uint32_t trialClock;
+static bool launchPractice;
+static bool cartLesson(void){return !info.park&&info.app==HOME_GB;}
 static int trialMode(void){return info.park?info.mode:-1;}
 static bool trialHere(void){
- if(!info.park)return !info.app&&info.leaf==1;
+ if(!info.park)return (!info.app&&info.leaf==1)||(cartLesson()&&info.leaf==0);
  switch(info.mode){
  case SAFARI:return info.leaf==1;
  case RUN:case FISH:case PROF:case DETECT:case BLITZ:case GARDEN:return info.leaf==0;
@@ -41,6 +43,7 @@ static bool trialTimed(void){
 }
 static int trialScan(void){int p=(trialClock-trial.start)%2400;return (p<1200?p:2400-p)/12;}
 static void trialStart(void){
+ if(cartLesson())launchPractice=true;
  trial=(typeof(trial)){.state=TRY_ACTIVE,.col=-1,.start=trialClock};
 }
 static void trialKey(int k){
@@ -68,6 +71,15 @@ static void trialKey(int k){
 }
 static void trialPaint(void){
  int m=trialMode();
+ if(cartLesson()){
+  header(trial.state==TRY_DONE?"WELL DONE!":"VICTORY ROAD");
+  if(trial.state==TRY_DONE){pr(40,SUN,"YOU WALKED AND");pr(55,SUN,"OPENED START!");pr(85,TEAL,"READY TO EXPLORE");keysBar("Again","Next");}
+  else{
+   pr(30,SUN,"%s",trial.state==TRY_MISS?"CHECK CARTRIDGE":"PRACTICE ONLY");
+   pr(48,IVORY,"L TO FACE RIGHT");pr(61,IVORY,"HOLD R TO WALK");pr(79,IVORY,"HOLD L FOR START");pr(96,TEAL,"NO SAVE CHANGES");keysBar("Skip","Try");
+  }
+  return;
+ }
  const char *task=m<0?"Type HI and Send":m==RUN?"Jump the rock":m==FISH?"Land a fish":m==SAFARI?"Find the target":m==GARDEN?"Help a hungry pal":m==DETECT?"Name the shadow":m==BLITZ?"Pick an attack":"Answer one question";
  uint32_t dt=trialClock-trial.start;
  if(m==RUN&&trial.state==TRY_ACTIVE){

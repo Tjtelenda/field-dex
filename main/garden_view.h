@@ -75,10 +75,10 @@ static void vista(int z,int t){
 static void thought(int x,int y,int symbol){
  static const unsigned char masks[][7]={
  {6,8,62,127,127,62,28},{28,34,65,127,65,34,28},{126,4,8,16,32,64,126},
- {54,127,127,62,28,8,0},{28,28,28,8,0,28,28},{15,9,9,9,57,59,3},{62,65,1,14,8,0,8}};
+ {54,127,127,62,28,8,0},{28,28,28,8,0,28,28},{15,9,9,9,57,59,3},{62,65,1,14,8,0,8},{34,20,99,0,99,20,34},{42,42,42,42,10,0,0}};
  for(int k=0;k<2;k++){int c=k?IVORY:BG;rect(x-7+k,y-5+k,15-2*k,11-2*k,c);rect(x-5+k,y-7+k,11-2*k,15-2*k,c);}
  rect(x-1,y+6,3,3,IVORY);rect(x,y+9,1,1,BG);
- for(int j=0;j<7;j++)for(int i=0;i<7;i++)if(masks[symbol][j]&(64>>i))rect(x-3+i,y-3+j,1,1,(symbol==0||symbol==3||symbol==4)?0xd126:BG);
+ for(int j=0;j<7;j++)for(int i=0;i<7;i++)if(masks[symbol][j]&(64>>i))rect(x-3+i,y-3+j,1,1,(symbol==0||symbol==3||symbol==4||symbol==7)?0xd126:BG);
 }
 static int meadowX(int k,int count,int dx){
  return 64+(2*k-count+1)*(count==3?15:16)+dx/2;
@@ -95,12 +95,21 @@ static void traceResident(const uint8_t *p,int phase,int x,int foot){
  }
 }
 #include "decor_view.h"
-static void clearing(int z,int t){
+#include "habitat_air.h"
+#include "habitat_views.h"
+#include "safari_mood.h"
+#include "habitat_scenes.h"
+static void gardenActors(int z,int t){
  int n=population(z),count=n?n:1;
  int item=decorAt(z),actor=n?(t/140+z)%n:0;
+ PalScene social=palScene(z,n,t);
  int pulse=t%140;
  int anchor=decorX(z,count);
- bool use=item&&n&&garden.depth<=VISIT&&!wlAwaySlot(z,actor)&&attention[z][actor]<5&&!garden.wait;
+ if(item&&n)for(int i=0;i<n;i++){
+  int candidate=(actor+i)%n;
+  if(!wlAwaySlot(z,candidate)&&palDecor(atHome(z,candidate))==item&&t/140%2){actor=candidate;break;}
+ }
+ bool use=item&&n&&!social.kind&&garden.depth<=VISIT&&!wlAwaySlot(z,actor)&&attention[z][actor]<5&&!garden.wait;
  for(int k=0;k<count;k++){
   if(n&&wlAwaySlot(z,k))continue;
   int id=n?resident(z,k):guestOf(z);
@@ -124,6 +133,8 @@ static void clearing(int z,int t){
   if(motion==2)foot=58+waveTri(t/4+7*k,9)+k*4;
   if(motion==3)foot=84-k*3;
   if(motion==4)foot=53+waveTri(t/6,2);
+  int pose=n&&!picked&&!reacting&&!playing?palPose(&social,k,z,count,t,&x,&foot,&frame):-1;
+  social.x[k]=x;social.foot[k]=foot;
   if(motion==0||motion==1||motion==3){
    int base=motion==1?ground:foot;
    if(motion==1){rect(x-4,base,9,1,BG);rect(x-2,base-1,5,1,DIM);}
@@ -160,6 +171,7 @@ static void clearing(int z,int t){
   else if(mood>=5)sym=desire(z,k);
   else if(garden.singing&&garden.singer==k)sym=5;
   else if(playing&&pulse>=36&&pulse<79)sym=item==2?5:item==5?0:3;
+  else if(pose>=0)sym=pose;
   else if((t+k*73)%235<32)sym=k%2?3:6;
   if(reacting&&garden.reply==0&&garden.flash>25){
    int bx=x+11,by=foot-9-(garden.flash-25)/2;
@@ -171,7 +183,9 @@ static void clearing(int z,int t){
    thought(bx,by,sym);
   }
  }
+ palParcel(&social);
  if(item)decorPlace(z,item,count,t,use&&pulse<80);
+ int sign=habitatEvent(z);if(sign)signArt(z,sign-1,t,sign-1>=SIGN_GUEST?palVisitor(z):guestOf(z));
  if(garden.wait&&n>=2){
   int u=40-garden.wait;
   int gap=z==4?16:19;int x=64+(2*garden.singer-n+1)*gap+2*gap*(garden.answer-garden.singer)*u/40;
@@ -179,6 +193,7 @@ static void clearing(int z,int t){
   orb(x,y,4,BG);orb(x,y,3,SUN);rect(x-1,y-2,2,2,IVORY);
  }
 }
+static void clearing(int z,int t){gardenAir(z,t);gardenActors(z,t);}
 #include "pc_view.h"
 #include "inspect.h"
 static void showLife(int z,int k){
@@ -202,15 +217,17 @@ static void showLife(int z,int k){
  text(58,32,">",2,SUN);pr(55,SUN,"%s",species_name(id));
  pr(68,TEAL,"%s",gardenName[nativeArea[id]]);
  if(stoneRule(r))stoneStatus(r,78);
- else if(r.price)pr(80,IVORY,"%.13s %d C",r.item,r.price);
+ else if(r.price)pr(80,IVORY,"%.11s %d C%s",r.item,evolutionPrice(r),extras.trail.log.stones?"+ORE":"");
  else pr(80,IVORY,"%s",r.games?"PARTNER TRAINING":"NATURAL GROWTH");
  if(garden.depth==CONFIRM_GROWTH){pr(103,SUN,"EVOLVE NOW?");keysBar("Cancel","Evolve");}
  else{pr(103,ready?TEAL:SUN,"%s",why);keysBar("Next",ready?"Review":"Back");}
 }
 static void drawGarden(void){
  int z=garden.z;
- if(z==8){rect(0,0,128,128,BG);header("POCKET HABITAT");pr(47,TEAL,"RETURN TO CAMP");pr(70,IVORY,"L CONTINUES TOUR");keysBar("Next","Back");return;}
+ if(z==8){rect(0,0,128,128,BG);header("SAFARI ZONE");pr(47,TEAL,"RETURN TO CAMP");pr(70,IVORY,"L CONTINUES TOUR");keysBar("Next","Back");return;}
  int n=population(z),m=n?n:1,k=garden.focus;
+ if(garden.depth==ENCOUNTER){signDraw(z,tr.tick);return;}
+ if(garden.depth==PERSONALITY||garden.depth==TASTING){palDraw(z,k);return;}
  if(garden.depth>=DECOR){decorDraw(z);return;}
  if(garden.depth>=PC_HOME&&garden.depth<=PC_CONFIRM){drawPC(z);return;}
  if(garden.depth>=GROWTH){showLife(z,k);return;}
@@ -221,11 +238,13 @@ static void drawGarden(void){
  if(garden.depth==BROWSE){
   if(garden.tour)rect(0,97,128*garden.clock/300,1,SUN);
   int away=0;for(int i=0;i<n;i++)away+=wlAwaySlot(z,i);
+  int sign=habitatEvent(z);
+  if(sign){pr(103,SUN,"%s",signName(sign-1));keysBar("Next","Explore");return;}
   if(away)pr(103,TEAL,"%d HOME / 1 TRAINING",n-away);
   else if(n)pr(103,IVORY,"%d HOME / LV %d",n,book.garden[z]);else pr(103,IVORY,"GUEST %.13s",species_name(guestOf(z)));
   keysBar("Next","Visit");return;
  }
- const char *action[]={"Feed","Play","Rest","Deposit","Partner","Inspect","Evolve","Train","Candy","Back"};
+ const char *action[]={"Feed","Play","Rest","Deposit","Partner","Status","Evolve","Train","Candy","Likes","Back"};
  if(garden.depth==CARE){
   int a=garden.action;
   if(!n){
@@ -239,16 +258,24 @@ static void drawGarden(void){
   }
   rect(2,17,124,81,0x1329);rect(3,18,122,79,BG);
   pr(21,TEAL,"%.14s LV %d",memberName(colony.home[z][k]),lifeLevel(atHome(z,k)));
-  const char *items[]={"Feed berry","Play together","Take a nap","Deposit in PC","Pick as partner","Inspect","Evolution","Train on watch","Rare Candy","Back to area"};
-  for(int i=-2;i<=2;i++){
-   int y=61+i*13;
+  const char *items[]={"Feed berry","Play together","Take a nap","Deposit in PC","Pick as partner","Status","Evolution","Train on watch","Rare Candy","Likes and pals","Back to area"};
+  bool talking=a==5||(attention[z][k]>=5&&a==desire(z,k));
+  for(int i=talking?-1:-2;i<=(talking?1:2);i++){
+   int y=60+i*13;
    if(!i)rect(6,y-2,116,11,SUN);
-   text(-1,y,items[(a+i+10)%10],1,i?IVORY:BG);
+   text(-1,y,items[careOrder(a,i)],1,i?IVORY:BG);
+  }
+  
+  if(talking){
+   char first[22],second[22],hint[22];int sym=moodLines(z,k,first,second);
+   thought(112,36,sym);snprintf(hint,sizeof hint,"L NEXT   R %s",a==5?"STATS":action[a]);
+   introBox(first,second,hint);return;
   }
   if(!a&&!book.berry)pr(103,RED,"OUT OF BERRIES");
   else if(!a)pr(103,IVORY,"BERRIES %d",book.berry);
   else if(a==4)pr(103,TEAL,"BOND %u / LV %d", (unsigned)atHome(z,k)->bond,lifeLevel(atHome(z,k)));
   else if(a==3)pr(103,IVORY,"DEPOSIT IN PC");
+  else if(a==9)pr(103,TEAL,"%s",palKind(atHome(z,k)));
   else if(a==8)pr(103,TEAL,"%d CANDY",candyCount());
   else pr(103,IVORY,"%s",memberName(colony.home[z][k]));
   keysBar("Next",action[a]);return;
@@ -262,6 +289,7 @@ static void drawGarden(void){
  if(k<m){
   int id=n?resident(z,k):guestOf(z);
   if(n&&wlAwaySlot(z,k)){pr(103,TEAL,"%.10s TRAINING",species_name(id));keysBar("Next","Sync");return;}
+  editionTag(126,18,id);
   if(n&&raised(atHome(z,k)))raisedStar(3,102);
   if(n&&garden.flash&&garden.reply==6)pr(103,TEAL,"PARTNER SET");
   else if(n&&attention[z][k]>=5)pr(103,SUN,"%.12s / %s",memberName(colony.home[z][k]),action[desire(z,k)]);
@@ -273,7 +301,8 @@ static void drawGarden(void){
   else pr(103,SUN,"EGG +20 / 1 BERRY");
   keysBar("Next",book.garden[z]<5?"Plant":"Warm");
  }else if(k==m+1){pr(103,TEAL,"PC / %d OF 3 HOME",n);keysBar("Next","Open");}
- else if(k==m+2){int id=decorAt(z);pr(103,SUN,"%s",id?decorName(id):"HABITAT DECOR");keysBar("Next","Decor");}
+ else if(k==m+2){int id=decorAt(z);pr(103,SUN,"%s",id?decorName(id):"SAFARI ZONE DECOR");keysBar("Next","Decor");}
  else if(k==m+3){pr(103,TEAL,"AUTO TOUR");keysBar("Next","Start");}
+ else if(k==m+4&&habitatEvent(z)){pr(103,SUN,"%s",signName(habitatEvent(z)-1));keysBar("Next","Explore");}
  else{pr(103,IVORY,"ALL AREAS");keysBar("Next","Back");}
 }

@@ -79,6 +79,7 @@ static void labAfterHatch(void){
 // A generation position is earned once the corresponding egg is no longer
 // waiting in the tray. Later evolutions never hide an earned hatch entry.
 static bool labDiscovered(unsigned ordinal){
+ if(ordinal<442&&(extras.trail.log.discovered[ordinal/8]&(1u<<(ordinal%8))))return true;
  if(!eggStore.nextSerial)return ordinal<book.hatches;
  if(ordinal>=eggStore.ordinal)return false;
  for(int k=0;k<8;k++)if(labEgg(k)->serial==ordinal+1)return false;

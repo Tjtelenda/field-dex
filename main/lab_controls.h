@@ -39,7 +39,7 @@ static void hatch(void){
  pendingHatch=colony.last=slot;tr.catchId=colony.member[slot].species;
  bool first=!(book.species[id/8]&(1u<<(id%8)));
  book.species[id/8]|=1u<<(id%8);book.pet[book.biome]=id+1;
- tr.kind=book.egg;book.hatches++;
+ tr.kind=book.egg;trailEggHatched(&colony.egg);book.hatches++;
  labAfterHatch();rewards(-1,first?22:8,0,0);
  tr.stage=LAB_REVEAL;tr.scene=BRIEF;tr.age=0;pending=true;
 }

@@ -18,6 +18,7 @@ static bool eraseProfile(void){
  return true;
 }
 static void resetDialog(void){
+ if(extras.trade.visitors||extras.trade.visitorsY||extras.trade.visitorsR){header("RETURN VISITORS");text(-1,55,"PARTNER STATION FIRST",1,SUN);flush();WAIT(2000);return;}
  bool armed=false,confirmed=false,prev=false;
  uint32_t start=now(),press=start;
  while(now()-start<15000&&!left_key()){

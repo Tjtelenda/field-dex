@@ -44,14 +44,14 @@ static bool creditCare(Individual *p,int a){
  p->flags|=CARE_BASE<<a;return true;
 }
 static void checkRaised(Individual *p){
- if(raised(p)||!fullyEvolved(p)||p==&colony.egg||!p->serial||wlAway(p)||storedInPC(p))return;
+ if(((p->flags&224)==64)||raised(p)||!fullyEvolved(p)||p==&colony.egg||!p->serial||wlAway(p)||storedInPC(p))return;
  if(lifeLevel(p)<RAISE_LEVEL)return;
  p->flags|=RAISED_BIT;pending=true;
 }
 // Existing XP (including old totals beyond the current cap) never shrinks.
 static unsigned awardXP(Individual *p,unsigned amount){
  if(!amount||!p||!p->serial||!p->species||p==&colony.egg||raised(p)||wlAway(p)||storedInPC(p))return 0;
- unsigned cap=(fullyEvolved(p)?RAISE_LEVEL-1:99)*lifeUnit(p);
+ unsigned cap=(fullyEvolved(p)&&!((p->flags&224)==64)?RAISE_LEVEL-1:99)*lifeUnit(p);
  unsigned credit=p->xp>=cap?0:cap-p->xp;
  if(credit>amount)credit=amount;
  if(credit){p->xp+=credit;pending=true;}

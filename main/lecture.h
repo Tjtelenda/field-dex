@@ -29,14 +29,47 @@ static void introBox(const char *first,const char *second,const char *keys){
   introBlit(introCorner,i?126:1,j?126:91,i?-1:1,j?-1:1);
  introLine(96,first,0x2966);introLine(106,second,0x2966);introLine(116,keys,0x124b);
 }
+#include "oak_photos.inc"
+static void oakPhoto(const uint16_t*src,int height){
+ int run=0;uint16_t ink=0;
+ int offset=src==oakRoom?10:src==oakMenu?10:src==oakStation?16:src==oakSend?18:0;
+ if(height==64&&src==oakRoom)offset=20;
+ for(int y=0;y<128;y++)for(int x=0;x<128;x++){
+  if(!run){run=*src++;ink=*src++;}
+  run--;
+  if(y>=offset&&y<height+offset)rect(x,y-offset,1,1,ink);
+ }
+}
+static const char *const oakTalk[][2]={
+ {"HELLO THERE!","I'M PROF. OAK!"},
+ {"THIS FIELD DEX","IS YOURS TO KEEP!"},
+ {"SEE THAT ROOM?","THAT'S YOUR HOME!"},
+ {"OPEN VICTORY ROAD","TO START YOUR TRIP."},
+ {"USE START TO SAVE","YOUR ADVENTURE!"},
+ {"LOST? WHAT'S NEXT","READS YOUR SAVE."},
+ {"A HINT IS ALL YOU","NEED SOMETIMES!"},
+ {"NOW, WHICH PAL","NEEDS TRAINING?"},
+ {"PARTNER STATION","LETS A PAL VISIT"},
+ {"THE SAFARI ZONE!","KEEP ONE FIT PAL."},
+ {"YOUR VISITOR LEAVES","THE GAME FOR NOW."},
+ {"PLAY! TAKE A WALK!","THEN BRING IT BACK."},
+ {"WHY, IT MAY RETURN","A LEVEL STRONGER!"},
+ {"HATCHED A NEW PAL?","WIN STAMPS TO SEND"},
+ {"IT INTO YOUR GAME.","CHECK ITS LEVEL!"},
+ {"SEE THAT LINK MARK?","A TRADE CAN HELP"},
+ {"FILL A GAP IN YOUR","POKEDEX! NOW THEN..."},
+ {"LET'S MEET YOUR","FIRST PARTNER!"}
+};
+#define OAK_PAGES ((int)(sizeof oakTalk/sizeof *oakTalk))
 static void introOakPage(int pos,int tick){
  introStage();introStamp(introWide,64,76);introStamp(introOak,64,1);
- if(pos)introStamp(introBall,43,38-waveTri(tick/2,3));
- if(!pos)introBox("PROF. OAK HERE!","SEARCH YOUR DEX.","R NEXT");
- else if(pos==1)introBox("HATCH EGGS AND","RAISE A TEAM!","L BACK    R NEXT");
- else if(pos==2)introBox("MEET YOUR PARTNER.","THEN I CAN HELP!","L BACK    R BEGIN");
- else if(pos==3)introBox("TAP R TWICE FOR","APP MENUS.","R NEXT");
- else introBox("TAKE MY INFO TOUR?","TRY THE CONTROLS.","L SKIP     R TOUR");
+ if(pos<0){introBox("TAKE MY INFO TOUR?","TRY VICTORY ROAD!","L SKIP     R TOUR");return;}
+ if(pos>=OAK_PAGES)return;
+ const uint16_t*shot=pos==2||pos==3?oakRoom:pos==4?oakMenu:pos==7||pos==10?oakParty:pos==8||pos==9?oakStation:pos>=13&&pos<=15?oakSend:NULL;
+ if(shot){
+  rect(0,0,128,91,0x1928);rect(18,0,92,91,SUN);oakPhoto(shot,90);
+ }else if(pos)introStamp(introBall,43,38-waveTri(tick/2,3));
+ introBox(oakTalk[pos][0],oakTalk[pos][1],!pos?"R NEXT":pos==OAK_PAGES-1?"L BACK    R BEGIN":"L BACK    R NEXT");
 }
 static void introTrainers(int pos,int tick){
  introStage();

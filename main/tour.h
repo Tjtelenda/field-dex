@@ -8,36 +8,60 @@ static const InfoTopic infoApps[]={
  "Tap R twice\non a Dex entry. Open\nFind by Name. Type\na few letters.",
  "L moves. R picks a\nrow, then a letter.\nChoose FIND. L goes\nto the next match.",
  "R opens a match.\nDouble R to edit.\nOn an entry, R goes\nthrough its pages.",
+ "IN GAME includes\ngifts and evolution.\nLINK needs a trade.\nEVENT marks Mew.",
  "Hold R on Home to\nsay a name. Try\nVoice Lab if it\noften hears wrong."}},
  {"Trainer Park",{
  "In the Park, L goes\nto the next game.\nHold L briefly to\nskip a whole group.",
- "2R opens options.\nIn action games,\npause first. Hold\nboth for Home."}},
+ "Care has Walk Sync.\nPause games for 2R\noptions. Hold both\nfor Home."}},
  {"Game Guide",{
  "Pick your edition,\nthen the last thing\nyou did. The guide\nshows the next step.",
+ "Red, Blue, Yellow\nuse your game save.\nWhat's Next suggests\na chapter to read.",
  "Or open Whole Guide\nand pick an area.\nL turns back a page.\nR turns forward.",
  "2R opens the menu.\nPick Back. Quick\nand Full keep their\nown bookmarks."}},
  {"Trainer Card",{
  "Trainer XP raises\nyour rank. Spend\ncoins on tools at\nthe Park Workshop.",
  "Tap L for skills,\nthen R for badges.\nOn Team Record, R\ninspects a partner.",
- "A partner earns XP\nfrom care and play.\nInspect shows what\nit needs to evolve."}},
+ "A partner earns XP\nfrom care and play.\nStatus shows what\nit needs to evolve."}},
  {"Walk Sync",{
- "Open Field Walk on\nArtemis nearby and\nWalk Sync here. R\nchecks a match.",
+ "Choose a route. L\nbrowses. R starts\nsync. On Artemis\nopen Field Walk.",
+ "Already away? Use\nBank Trip to sync.\nL for a swap or\nlast report.",
  "Match both codes\nbefore accepting.\nPick a traveler on\nthe watch and save.",
  "Sync again to bring\nback steps. They\nwarm an egg or give\na partner XP."}},
  {"Settings",{
  "Currently Playing\nsets your edition\nfor catch locations\nand type matchups.",
  "2R on Home opens\nSound. Choose On,\nCries Only or Off.\nVolume is separate.",
- "USB idle can show\nyour habitats. Tap\nL to wake or R to\nvisit that area."}},
+ "USB idle can show\nSafari Zone. Tap\nL to wake or R to\nvisit that area."}},
  {"Voice Lab",{
  "Choose a name. Hold\nR, say it, release.\nRepeat for three\ngood samples.",
- "R saves a pattern.\nL tries again. No\nrecordings leave\nyour device."}}
+ "R saves a pattern.\nL tries again. No\nrecordings leave\nyour device."}},
+ [HOME_TEAM]={"My Team",{
+ "Choose a game. Fill\nsix slots. L moves\nand R selects. 2R\ngoes back.",
+ "IN GAME means you\ncan get it there.\nLINK needs a trade.\nEVENT marks Mew.",
+ "Review weaknesses\nand coverage. Hold\nR in the app for\nvoice commands."}},
+ [HOME_GYM]={"Gym Help",{
+ "Pick your next gym\nto see how your\nteam matches up.\n2R goes back."}},
+ [HOME_MOVES]={"Move Dex",{
+ "Look up attacks\nand who learns\nthem in your game.\nL moves. R opens."}},
+ [HOME_PINS]={"Favorites",{
+ "On a Dex entry tap\nR twice. L to Pin\nPokemon. R saves\nit to Favorites.",
+ "Pin guide pages or\ncatch spots with\n2R. For a partner\nuse Status.",
+ "R opens a pin menu.\nL switches between\nOpen and Remove.\n2R goes back."}},
+ [HOME_GB]={"Victory Road",{
+ "Tap L to turn. Hold\nR to walk. Tap R to\npress A. Tap both\nfor B.",
+ "Hold L for Start,\nSelect and taps.\nHold both to check\nWhat's Next or save.",
+ "Save in your game.\nIn Victory Road pick\nPartner Station.\nEdits end resume.",
+ "Send a party pal\nto Safari Zone for\nfree. Keep one fit\npal on your team.",
+ "Wins earn stamps.\nNew pals cost 4 if\ncaught, 8 if seen,\n12 if unknown.",
+ "Collect bag items\nevery 4 wins. Win 5\nin each game for a\nRare Candy."}}
 };
 static const InfoTopic infoPark[STATIONS]={
  [GARDEN]={NULL,{
  "L picks an area. R\nvisits. L moves the\noutline. R opens\ncare for that pal.",
+ "Status tells you\nhow your pal feels.\nR shows stats. L\nbrowses actions.",
+ "LINK means your\ngame needs a trade.\nUse Partner Station\nin Victory Road.",
  "Feed, play or nap\nto meet its needs.\nPick as Partner for\na score bonus.",
  "L past the team for\nPC or Decor. The PC\nkeeps progress when\nyou swap residents.",
- "Inspect shows your\nevolution goal. The\nfinal form earns a\nstar at level 30."}},
+ "Status shows your\nevolution goal. The\nfinal form earns a\nstar at level 30."}},
  [EGG]={NULL,{
  "Find Egg Tray with\nL. Pick an egg with\nR. Time warms it\neven without gear.",
  "Use fruit for heat\nor equip a limited\nincubator to speed\nthings up.",
@@ -78,7 +102,7 @@ static const InfoTopic infoPark[STATIONS]={
  "Check Areas to see\nhow much trainer XP\nyou still need for\nthe next area."}},
  [LEGENDS]={NULL,{
  "L browses guests.\nLook for the relic,\nits home area and\nthe rank you need.",
- "Once unlocked, use\nVisit. In Decor,\nplace the relic in\nthe named habitat.",
+ "Once unlocked, use\nVisit. In Decor,\nplace the relic in\nthe marked area.",
  "Pick Invite there.\nIf all three places\nare full, your guest\ngoes to the PC."}}
 };
 #undef INFO_EXAM
@@ -149,8 +173,12 @@ static void infoPaint(int tick){
   if(!leaf)rect(55,56,73,6,BG);
   else if(leaf==1)rect(0,52,128,10,BG);
  }
- else if(app==HOME_VOICE){
-  int prev=homeCursor;homeCursor=HOME_VOICE;drawIndex(tick,NULL);infoCrop(17,26);homeCursor=prev;
+ else if(app==HOME_GB){
+  const uint16_t *shot=leaf==0?oakRoom:leaf==1?oakMenu:leaf==2||leaf==5?oakStation:leaf==3?oakParty:oakSend;
+  rect(0,0,128,64,BG);oakPhoto(shot,64);
+ }
+ else if(app==HOME_VOICE||app>=HOME_TEAM){
+  int prev=homeCursor;homeCursor=app;drawIndex(tick,NULL);infoCrop(17,26);homeCursor=prev;
  }else{
   int prev=settingRow;settingRow=leaf==0?0:3;if(leaf==1){int q=quickRow;quickRow=0;drawQuick();quickRow=q;}else drawSettings();settingRow=prev;
  }

@@ -68,7 +68,7 @@ static void labReveal(void){
   }
  }
  if(a<38)pr(99,SUN,"%s",a<15?"IT'S MOVING":"THE SHELL OPENS");
- else pr(99,shiny?SUN:IVORY,"%.20s",species_name(id));
+ else {pr(99,shiny?SUN:IVORY,"%.20s",species_name(id));editionTag(127,20,id);}
  keysBar("Replay",a<LAB_READY_AT?"Skip":hatchNaming?"Name":"Home");
 }
 static void labDraw(void){
