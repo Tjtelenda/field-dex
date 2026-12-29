@@ -19,6 +19,26 @@ static void cartRelease(void){
  while(left_key()||button())WAIT(10);
  cartActive=now();
 }
+// Pause emulation during a chord. Lifting either key locks in the duration.
+static uint32_t cartHold(void){
+ uint32_t start=now(),elapsed=0,last=0;
+ while(left_key()&&button()){
+  elapsed=now()-start;
+  if(elapsed>=100&&(!last||elapsed-last>=24||(last<850&&elapsed>=850))){
+   last=elapsed;
+   int fill=elapsed>=850?112:elapsed*112/850;
+   rect(0,101,128,27,BG);
+   text(-1,104,elapsed>=850?"RELEASE FOR DEX MENU":"HOLD FOR DEX MENU",1,elapsed>=850?SUN:IVORY);
+   rect(8,117,112,6,DIM);
+   rect(8,117,fill,5,elapsed>=850?SUN:TEAL);
+   for(int x=15;x<120;x+=8)rect(x,117,1,6,BG);
+   flush();
+  }
+  WAIT(6);
+ }
+ cartRelease();
+ return elapsed;
+}
 static int cartPicker(bool resume){
  int choice=0;
  for(;;){
@@ -28,11 +48,11 @@ static int cartPicker(bool resume){
   for(int i=0;i<6;i++)rect(51+5*i,52,3,6,SUN);
   text(-1,65,CART_NAME,1,IVORY);
   rect(6,80,116,15,SUN);
-  text(-1,84,choice==3?"BACK TO DEX":choice==2?"PARTNER STATION":choice?"FROM GAME SAVE":resume?"RESUME":"PLAY",1,BG);
-  text(-1,101,"BOTH TO GO BACK",1,TEAL);keysBar("Next","Pick");flush();
+  text(-1,84,choice==2?"PARTNER STATION":choice?"FROM GAME SAVE":resume?"RESUME":"PLAY",1,BG);
+  text(-1,101,"TAP BOTH / BACK",1,TEAL);keysBar("Next","Pick");flush();
   int key=cartEvent();
-  if(key==1)choice=(choice+(choice||resume?1:2))%4;
-  else return key==2&&choice!=3?(choice==2?2:choice==0&&resume?1:0):-1;
+  if(key==1)choice=choice==2?0:resume?choice+1:2;
+  else return key==2?(choice==2?2:choice==0&&resume?1:0):-1;
  }
 }
 static void cartTeam(void){

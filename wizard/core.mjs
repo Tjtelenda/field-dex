@@ -9,6 +9,7 @@ const regions=[[app,0x400000],[archive,0x380000],[speech,0x300000],[select,4096]
 const boot='c69672e510a27680029c54665ac088dbf6abb24080685f026233c533e6c41293'
 const prior='deaa9cb16bf058ed8c0e214464b8c670c06a306bcebefd759392a29acd23294f'
 async function previous(data){
+ if(await sha(data.subarray(0,4034528))==='3c6699aab51965ba6172410d9750a0f181db7c141982de32b238e52d9aa1159e')return true
  if(await sha(data.subarray(0,4034032))==='c784af7ec3fa1c24af3331cd8d1f0fd83e5d42fc5ab6e50a3e36e9a94ad4de4d')return true
  if(await sha(data.subarray(0,3969328))==='153ea9bf3af96d80db9c26f0675ba5e0020c672a29b900e75c7185ce23668687')return true
  if(await sha(data.subarray(0,4030848))==='4da8977eccb190d99890df2c841b1b4deaf8ce4673703771b3193af1ac46f9bd')return true

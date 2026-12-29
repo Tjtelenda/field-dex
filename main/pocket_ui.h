@@ -40,14 +40,14 @@ static bool pocketInflate(uint8_t *dst){
 #include "cart_menu.h"
 #include "trade_view.h"
 static void pocketMenu(int choice){
- const char *item[]={"Resume","Start","Select","B / Back","A / Confirm","Tap Up","Tap Right","Tap Down","Tap Left","Game Menu"};
+ const char *item[]={"Resume","Start","Select","B / Back","A / Confirm","Tap Up","Tap Right","Tap Down","Tap Left"};
  header("GAME BOY");
  for(int i=0;i<5;i++){
-  int p=(choice+8+i)%10,y=24+i*15;
+  int p=(choice+7+i)%9,y=24+i*15;
   rect(4,y-3,120,14,i==2?SUN:DIM);
   text(10,y,item[p],1,i==2?BG:IVORY);
  }
- text(-1,102,"BOTH / GAME MENU",1,TEAL);keysBar("Next","Pick");flush();
+ text(-1,102,"HOLD BOTH / DEX MENU",1,TEAL);keysBar("Next","Pick");flush();
 }
 static const char *playPocket(void){
  uint8_t *cart=heap_caps_malloc(CART_SIZE,MALLOC_CAP_SPIRAM|MALLOC_CAP_8BIT);
@@ -82,8 +82,21 @@ picker:
    break;
   }
   int wasMenu=pad.menu,prev=pad.choice;
+  if(keys==3&&!saved){
+   if(amp){gpio_set_level(9,0);amp=false;}
+   uint32_t elapsed=cartHold();
+   activity=now();due=esp_timer_get_time();
+   pad.last=pad.pulse=0;pad.skip=false;
+   if(elapsed>=850)pad.quit=true;
+   else if(elapsed>=15){
+    if(pad.menu)pad.menu=0;
+    else if(typ.visible){typ.action=2;typ.taps=typ.row=typ.col=typ.prev=0;typ.letters=false;}
+    else{pad.held=2;pad.pulse=5;}
+   }
+   wasMenu=1;prev=-1;keys=0;ms=activity;
+  }
   int grid=pocketGrid();
-  int mask=(grid>=0||typ.visible)?typePoll(&typ,&pad,keys,ms,grid):pocketPoll(&pad,keys,ms);
+  int mask=pad.quit?0:(grid>=0||typ.visible)?typePoll(&typ,&pad,keys,ms,grid):pocketPoll(&pad,keys,ms);
   if(pad.quit||saved){
    gpio_set_level(9,0);amp=false;
    int dest=cartOverlay(ram,saved);saved=false;

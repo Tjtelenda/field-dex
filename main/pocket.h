@@ -13,10 +13,10 @@ typedef struct {
  bool chord,skip,quit;
 } PocketKeys;
 // tap L rotates clockwise. Hold L pauses. R taps A or moves in the selected direction.
-// Tap both for B. Hold both to quit. Menu entries provide every Game Boy button.
+// Tap both for B. Hold both for Dex menu. Menu entries provide every Game Boy button.
 static inline int pocketPoll(PocketKeys *s,int input,uint32_t ms){
  static const int map[]={64,16,128,32};
- static const int menu[]={0,8,4,2,1,64,16,128,32,0};
+ static const int menu[]={0,8,4,2,1,64,16,128,32};
  if(input==3&&!s->chord){s->chord=true;s->chordAt=ms;s->pulse=0;}
  if(s->chord){
   s->last=0;
@@ -33,9 +33,8 @@ static inline int pocketPoll(PocketKeys *s,int input,uint32_t ms){
  }
  if(!input&&s->last&&!s->skip&&ms-s->at>=15){
   if(s->menu){
-   if(s->last==1)s->choice=(s->choice+1)%10;
+   if(s->last==1)s->choice=(s->choice+1)%9;
    else{
-    if(s->choice==9)s->quit=true;
     s->held=menu[s->choice];s->pulse=5;s->menu=0;
    }
   }else if(s->last==1)s->dir=(s->dir+1)%4;

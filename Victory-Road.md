@@ -4,6 +4,8 @@ Install one English 1 MiB Red, Blue or Yellow .gb file you provide. The desktop 
 
 ## On the AIPI
 
+Tap both together to leave the Victory Road picker or Partner Station. In the Game Boy button picker, tap both to resume. During play a short tap of both buttons sends B. Hold both for 850 ms until the bar changes color, then release to open the Dex menu.
+
 Home starts with National Dex, Victory Road, Trainer Park and Favorites. Pick Victory Road to play the installed game. The desktop manager handles game changes.
 
 | Gesture | While playing |
@@ -13,7 +15,7 @@ Home starts with National Dex, Victory Road, Trainer Park and Favorites. Pick Vi
 | Tap R | A |
 | Tap both | B |
 | Hold L | Choose a Game Boy button. Use L to reach Start and R to send it |
-| Hold both | Continue, What's Next, Team Dex, Volume, Victory Road or Save and Quit |
+| Hold both, release when the bar fills | Continue, What's Next, Team Dex, Volume, Victory Road or Save and Quit |
 
 ![Victory Road menu](docs/Victory-Road-Menu.png)
 

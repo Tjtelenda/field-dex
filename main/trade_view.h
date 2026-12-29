@@ -39,12 +39,13 @@ static int stationNext(int dir,int from,int n){
  return -1;
 }
 static void stationMenu(int row){
- static const char*const labels[]={"Visit Safari Zone","Join my team","Pick up supplies","Stamp card","Back"};
+ static const char*const labels[]={"Visit Safari Zone","Join my team","Pick up supplies","Stamp card"};
  header("PARTNER STATION");
- for(int i=0;i<5;i++){
+ for(int i=0;i<4;i++){
   int y=25+15*i;
   if(row==i)stationLine(y,labels[i]);else text(-1,y,labels[i],1,IVORY);
  }
+ text(-1,87,"TAP BOTH / BACK",1,TEAL);
  int n=0;for(int i=0;i<7;i++)n+=extras.trade.gift[i];
  pr(102,TEAL,"%d STAMPS / %d PKG",extras.trade.stamps,n);keysBar("Next","Pick");
 }
@@ -92,8 +93,8 @@ static void tradeView(const uint8_t*c,uint8_t*s,bool resume){
  int row=0;
  for(;;){
   stationMenu(row);flush();int key=cartEvent();
-  if(key==1){row=(row+1)%5;continue;}
-  if(key!=2||row==4)return;
+  if(key==1){row=(row+1)%4;continue;}
+  if(key!=2)return;
   if(row==3){stampCard();flush();if(cartEvent()<0)return;continue;}
   if(storageFault||!blueOK(c,s)){
    stationAsk("GAME SAVE","SAVE IN THE GAME","THEN COME BACK","NO CHANGES");return;
