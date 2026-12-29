@@ -15,9 +15,15 @@ Home starts with National Dex, Victory Road, Trainer Park and Favorites. Pick Vi
 | Tap R | A |
 | Tap both | B |
 | Hold L | Choose a Game Boy button. Use L to reach Start and R to send it |
-| Hold both, release when the bar fills | Continue, What's Next, Team Dex, Volume, Victory Road or Save and Quit |
+| Hold both, release when the bar fills | Continue, What's Next, Team Dex, ROM sound, Sleep, Victory Road or Save and Quit |
 
-![Victory Road menu](docs/Victory-Road-Menu.png)
+## Sound and Sleep
+
+Victory Road starts muted each time you launch or resume a game. Hold both buttons until the bar fills, release, then select ROM sound. Tap R to cycle through Off and levels 1–5. Tap both to return. Music and effects share that control. The Dex sound settings still apply.
+
+Sleep writes and verifies a resume snapshot before deep sleep. Tap L to wake. If a cold boot opens Home, use Victory Road → Resume. Keep using Start → Save for durable game progress. New games on blank storage start with Fast text. Existing save preferences stay yours.
+
+The audio fix was confirmed on an AIPI Lite running Yellow. Sleep duration, wake behavior and battery draw still need physical testing.
 
 Start → Save records game progress. Save and Quit captures quick resume. Use the game's own Save before switching, exporting or visiting Partner Station. What's Next uses the last valid game save. Map, badges and key items suggest a chapter. A detour or an unfinished conversation can fool it. Tap both to return to play.
 

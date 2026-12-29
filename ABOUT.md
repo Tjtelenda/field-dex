@@ -21,3 +21,9 @@ I spent time researching progression and what makes a short game worth coming ba
 Victory Road runs a game you supply through Peanut-GB, with audio from MiniGB APU. I added a reader for English Red, Blue and Yellow saves. It checks the map, badges and key items to suggest the next guide chapter. That’s the feature I wish I’d had the afternoon I picked up my SP again.
 
 The harder problem was letting a party member leave the game, train in the Safari Zone and come back. I tied the game save and the collection together with a transaction number so the device can recognize an interrupted transfer. The desktop installer also checks the flash layout, saves a recovery file and reads back its writes. You can [see the controls, test procedures and emulator credits here](Victory-Road.md).
+
+## The screen was competing with the speaker
+
+Yellow sounded choppy on my AIPI. At 20 MHz, sending a 128 × 128 frame to the display takes about 13 milliseconds. The emulator has about 17 milliseconds to get the next batch of audio ready. I changed the firmware so the display can finish a transfer while the processor works on the next frame. I also fixed how the mixer handles a waveform that changes partway through a sample.
+
+I tested it on my own device with Yellow. I kept sound optional because I usually care more about how the game plays. When it’s off, the emulator skips generating the samples altogether.

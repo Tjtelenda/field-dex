@@ -6,13 +6,15 @@ A pocket Pokémon reference, game collection and virtual habitat for the origina
 
 ## In this build
 
+Victory Road starts muted each time you launch or resume a game. Hold both buttons until the bar fills, release, then select ROM sound. Tap R to cycle through Off and levels 1–5. Tap both to return. Music and effects share that control. The Dex sound settings still apply. The audio fix was confirmed on Yellow. This build also adds Sleep and Fast text for fresh games.
+
 [Team Builder and Move Dex](Team-Builder.md) · [Walking expeditions](Walking-Expeditions.md) · [Habitat guide](Habitat-Guide.md) · [Favorites and USB saves](Trainer-Saves.md)
 
 Use the installer bundled with this build or run `cd wizard && python3 build.py` from the extracted source.  Keep the matching recovery file for downgrades.
 
 ![Team planner screens rendered by the host](docs/Dex-Team.png)
 
-**[Download the installer](https://github.com/Tjtelenda/field-dex/releases/tag/v0.1.0-preview.5)** · [About the project](ABOUT.md) · [Button guide](AIPI-Buttons.md) · [Manual](MANUAL.md) · [Voice Lab](Voice-Lab.md)
+**[Download the installer](https://github.com/Tjtelenda/field-dex/releases/tag/v0.1.0-preview.6)** · [About the project](ABOUT.md) · [Button guide](AIPI-Buttons.md) · [Manual](MANUAL.md) · [Voice Lab](Voice-Lab.md)
 
 ![Simulated Dex search and offline voice enrollment](docs/Dex-tour.png)
 

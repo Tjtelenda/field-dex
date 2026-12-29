@@ -16,6 +16,8 @@ This release has simulated flash tests only. Keep your backup even after success
    partner, L skips or R starts Info Tour. Existing Voice Lab profiles go to Home.
    Open National Dex and tap R twice for Find by name.
 
+Victory Road starts muted each time you launch or resume a game. Hold both buttons until the bar fills, release, then select ROM sound. Tap R to cycle through Off and levels 1–5. Tap both to return. Music and effects share that control. The Dex sound settings still apply.
+
 Supported paths only
 • Factory Muse in OTA0 with the known bootloader, exact active table and original selector,
   unused alternate app, archive, saves and speech ranges. This removes Muse and clears
