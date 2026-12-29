@@ -110,12 +110,14 @@ picker:
    if(!wasMenu||prev!=pad.choice)pocketMenu(pad.choice);
    WAIT(12);due=esp_timer_get_time();continue;
   }
+  if(linked){clubPump(false,0,NULL,0);if(linkLost){msg="LINK LOST";break;}}
   bool draw=wasMenu||!(frames&1);
   if(!pocketFrame(mask,draw)){msg="GAME STOPPED";break;}
   if(codec&&cartLevel&&!quiet){
    if(!amp){esp_codec_dev_set_out_vol(codec,volume*cartLevel/5);gpio_set_level(9,1);amp=true;}
    if(esp_codec_dev_write(codec,(void*)pocketPCM(),pocketBytes())!=ESP_OK){gpio_set_level(9,0);amp=false;cartLevel=0;}
   }
+  if(linkLost){msg="LINK LOST";break;}
   if(draw){
    if(typ.visible){
     const char *pick=typ.letters?"Type":typ.row<5?"Row":typ.row==5?"Delete":typ.row==6?"Done":"Case";
@@ -132,7 +134,7 @@ picker:
     unsigned sum=0;for(int i=0x2598;i<=0x3523;i++)sum+=ram[i];
     if((sum&255)==255&&ram[0x2f2c]>=1&&ram[0x2f2c]<=6){
      if(!pocketCommit(ram)){msg="SAVE WRITE ERROR";break;}
-     saved=true;
+     saved=!linked;
     }
     changed=0;
    }
@@ -143,6 +145,7 @@ picker:
  }
  printf("FIELD POCKET FRAMES %d\n",frames);
 done:
+ clubStop();
  gpio_set_level(9,0);
  if(codec)esp_codec_dev_set_out_vol(codec,volume);
  free(quickPoint);quickPoint=NULL;

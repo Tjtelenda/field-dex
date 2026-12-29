@@ -1,5 +1,7 @@
 # Field Dex
 
+**Experimental source branch** · [Link Club test instructions and limitations](Link-Club.md). The installer contains the verified navigation release only.
+
 **[Victory Road and Partner Station](Victory-Road.md)** · One user-supplied English Red, Blue or Yellow ROM on first install. Change games on your computer. Hold both buttons during play for the game overlay.
 
 A pocket Pokémon reference, game collection and virtual habitat for the original AIPI Lite. Search by voice or with two buttons, look up a type matchup, and pick up an old save with a guide that remembers where you stopped. The Dex runs offline.

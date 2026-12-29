@@ -107,3 +107,13 @@ int pocketLessonState(void){
  static const uint8_t item[]={136,147,132,140};
  return 1+(p[1]>3)+2*(!memcmp(core->vram+0x1c8c,item,4));
 }
+
+static bool (*linkByte)(bool,uint8_t,uint8_t*);
+static enum gb_serial_rx_ret_e linkRx(struct gb_s*g,uint8_t*value){
+ return linkByte&&linkByte((g->hram_io[IO_SC]&1)!=0,g->hram_io[IO_SB],value)?
+  GB_SERIAL_RX_SUCCESS:GB_SERIAL_RX_NO_CONNECTION;
+}
+void pocketCable(bool (*fn)(bool,uint8_t,uint8_t*)){
+ linkByte=fn;
+ if(core)gb_init_serial(core,NULL,fn?linkRx:NULL);
+}

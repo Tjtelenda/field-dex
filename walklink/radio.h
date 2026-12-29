@@ -35,11 +35,12 @@ typedef struct {
  mbedtls_gcm_context cipher;
 } WlRadio;
 static WlRadio airWalk;
+static bool wlClub;
 static QueueHandle_t wlQueue;
 static const uint8_t wlAny[6]={255,255,255,255,255,255};
 static int wlRandom(void *ctx,unsigned char *out,size_t n){(void)ctx;esp_fill_random(out,n);return 0;}
 static void wlReceive(const esp_now_recv_info_t *info,const uint8_t *data,int len){
- if(len!=(int)sizeof(WlPacket)||!info||!data||memcmp(data,"FW01",4)||!wlQueue)return;
+ if(len!=(int)sizeof(WlPacket)||!info||!data||memcmp(data,(wlClub?"LC01":"FW01"),4)||!wlQueue)return;
  WlRx r;memcpy(r.address,info->src_addr,6);memcpy(&r.packet,data,sizeof r.packet);
  xQueueSend(wlQueue,&r,0);
 }
@@ -87,6 +88,7 @@ static bool wlAgree(const WlRx *r){
  mbedtls_ecp_point other;mbedtls_ecp_point_init(&other);
  mbedtls_mpi shared;mbedtls_mpi_init(&shared);
  uint8_t secret[32],digest[32],transcript[134]={'F','W','0','1'};
+ if(wlClub)memcpy(transcript,"LC01",4);
  memcpy(transcript+4+65*a->role,a->pub,65);
  memcpy(transcript+4+65*(1-a->role),r->packet.payload,65);
  bool ok=!mbedtls_ecp_point_read_binary(&a->group,&other,r->packet.payload,65)&&
@@ -106,14 +108,14 @@ static bool wlAgree(const WlRx *r){
 static void wlSend(const WlMsg *m){
  WlRadio *a=&airWalk;
  if(!a->air||!a->confirmed||!a->keyed||a->tx==UINT32_MAX)return;
- WlPacket p;memset(&p,0,sizeof p);memcpy(p.marker,"FW01",4);p.role=a->role;p.kind=1;p.seq=++a->tx;
+ WlPacket p;memset(&p,0,sizeof p);memcpy(p.marker,(wlClub?"LC01":"FW01"),4);p.role=a->role;p.kind=1;p.seq=++a->tx;
  if(!mbedtls_gcm_crypt_and_tag(&a->cipher,MBEDTLS_GCM_ENCRYPT,sizeof *m,(const uint8_t*)&p,12,NULL,0,(const uint8_t*)m,p.payload,16,p.tag))
   esp_now_send(a->peer,(const uint8_t*)&p,sizeof p);
 }
 static bool wlPoll(uint32_t ms,WlMsg *m){
  WlRadio *a=&airWalk;if(!a->air)return false;
  if(!a->rx&&ms-a->lastHello>=600){
-  WlPacket p;memset(&p,0,sizeof p);memcpy(p.marker,"FW01",4);p.role=a->role;memcpy(p.payload,a->pub,65);
+  WlPacket p;memset(&p,0,sizeof p);memcpy(p.marker,(wlClub?"LC01":"FW01"),4);p.role=a->role;memcpy(p.payload,a->pub,65);
   esp_now_send(wlAny,(const uint8_t*)&p,sizeof p);a->lastHello=ms;
  }
  WlRx r;

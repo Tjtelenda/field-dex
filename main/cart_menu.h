@@ -98,26 +98,29 @@ static void journeyOverlay(uint8_t*ram){
  }
  readerMarks.pos[ed-1][1]=mark;prefDirty=dirty;reader=old;game=g;page=prev;gameOrigin=origin;gameCursor=cursor;
 }
+#include "link_club.h"
 static int cartOverlay(uint8_t *ram,bool saved){
  int row=0;
- const char *choices[]={"Continue","What's Next","Team Dex","Volume","Victory Road","Save and Quit"};
+ const char *choices[]={"Continue","What's Next","Team Dex","Volume",linked?"Disconnect":"Link Club","Victory Road","Save and Quit"};
  const char *levels[]={"OFF","1","2","3","4","5"};
  cartRelease();
  for(;;){
-  header(saved?"GAME SAVED":"VICTORY ROAD");
-  for(int i=0;i<6;i++){
-   int y=22+i*13;rect(4,y-2,120,12,i==row?SUN:DIM);
+  header(linked?"LINK ACTIVE":saved?"GAME SAVED":"VICTORY ROAD");
+  for(int i=0;i<7;i++){
+   int y=19+i*12;rect(4,y-2,120,12,i==row?SUN:DIM);
    text(9,y,choices[i],1,i==row?BG:IVORY);
    if(i==3)text(98,y,levels[cartLevel],1,i==row?BG:TEAL);
   }
-  text(-1,102,quiet?"DEX SOUND OFF":CART_NAME,1,TEAL);keysBar("Next",row==3?"Change":"Pick");flush();
+  text(-1,104,quiet?"DEX SOUND OFF":CART_NAME,1,TEAL);keysBar("Next",row==3?"Change":"Pick");flush();
   int k=cartEvent();
   if(k==3||(k==2&&!row))return 0;
-  if(k==1){row=(row+1)%6;continue;}
+  if(k==1){row=(row+1)%7;continue;}
   if(k==2&&row==1){journeyOverlay(ram);return 0;}
   if(k==2&&row==2){cartTeam();return 0;}
   if(k==2&&row==3){cartLevel=(cartLevel+1)%6;continue;}
-  if(cartFreeze(ram))return row==4&&k==2?1:2;
+  if(k==2&&row==4){clubMenu();return 0;}
+  clubStop();
+  if(cartFreeze(ram))return row==5&&k==2?1:2;
   footer("WRITE ERROR / RETRY");flush();WAIT(1100);cartActive=now();
  }
 }
